@@ -1,5 +1,10 @@
 # Mudanças
 
+## 3.11.0 — 2026-12-02
+
+- O plugin passa a se chamar `gabinete-digilex`, no manifesto de cada ambiente, no marketplace e no repositório (`spirla/gabinete-digilex`). Os agentes do Claude Code passam a `gabinete-digilex:executor` e `gabinete-digilex:advisor`.
+- As skills mantêm os nomes `gabinete-*`, a raiz continua em `~/.config/gabinete/raiz` e a pasta-fonte conserva o nome `plugin-gabinete`. Quem tinha `gabinete` instalado remove o antigo e instala o novo.
+
 ## 3.10.1 — 2026-12-02
 
 - O construtor de pacotes roda a partir de um clone do Git: `.git/` e `.gitignore` deixam de ser recusados.

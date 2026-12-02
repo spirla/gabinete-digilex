@@ -68,7 +68,7 @@ def _ler_inventario(caminho: Path) -> Tuple[Mapping[str, Any], bytes]:
         raise DistributionError(f"inventário JSON inválido: {caminho}") from erro
     if not isinstance(dados, dict) or dados.get("schema_version") != 1:
         raise DistributionError("schema de inventário incompatível")
-    if dados.get("package_name") != "gabinete" or not re.fullmatch(r"\d+\.\d+\.\d+", str(dados.get("plugin_version", ""))):
+    if dados.get("package_name") != "gabinete-digilex" or not re.fullmatch(r"\d+\.\d+\.\d+", str(dados.get("plugin_version", ""))):
         raise DistributionError("inventário deve declarar gabinete e versão semântica válida")
     return dados, bruto
 
@@ -178,7 +178,7 @@ def _validar_manifesto(conteudo: bytes, alvo: str, versao: str) -> None:
         dados = json.loads(conteudo.decode("utf-8"))
     except (UnicodeDecodeError, json.JSONDecodeError) as erro:
         raise DistributionError(f"manifesto {alvo} inválido") from erro
-    if not isinstance(dados, dict) or dados.get("name") != "gabinete":
+    if not isinstance(dados, dict) or dados.get("name") != "gabinete-digilex":
         raise DistributionError(f"manifesto {alvo} não declara o pacote gabinete")
     if dados.get("version") != versao:
         raise DistributionError(f"manifesto {alvo} diverge da versão {versao}")
@@ -190,7 +190,7 @@ def _validar_marketplace_claude(conteudo: bytes, versao: str) -> None:
     except (UnicodeDecodeError, json.JSONDecodeError) as erro:
         raise DistributionError("marketplace Claude inválido") from erro
     plugins = dados.get("plugins") if isinstance(dados, dict) else None
-    gabinete = [item for item in plugins or [] if isinstance(item, dict) and item.get("name") == "gabinete"]
+    gabinete = [item for item in plugins or [] if isinstance(item, dict) and item.get("name") == "gabinete-digilex"]
     if len(gabinete) != 1 or gabinete[0].get("version") != versao:
         raise DistributionError(f"marketplace Claude diverge da versão {versao}")
 
@@ -235,7 +235,7 @@ def _recibo(pacote: Path, alvo: str, inventario_hash: str) -> Dict[str, Any]:
     }
     return {
         "schema_version": 1,
-        "package_name": "gabinete",
+        "package_name": "gabinete-digilex",
         "plugin_version": json.loads((pacote / ("plugin.json" if alvo == "antigravity" else f".{alvo}-plugin/plugin.json")).read_text(encoding="utf-8"))["version"],
         "target": alvo,
         "inventory_sha256": inventario_hash,
@@ -302,7 +302,7 @@ def build_distributions(
     contagens: Dict[str, int] = {}
     try:
         for alvo in targets:
-            pacote = estagio / alvo / "gabinete"
+            pacote = estagio / alvo / "gabinete-digilex"
             for origem, destino in planos[alvo]:
                 caminho = pacote.joinpath(*PurePosixPath(destino).parts)
                 caminho.parent.mkdir(parents=True, exist_ok=True)

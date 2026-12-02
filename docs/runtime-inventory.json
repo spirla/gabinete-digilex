@@ -96,8 +96,8 @@
     "O inventário não incorpora autos, PDFs, outputs, biblioteca de modelos, legislação ou corpus do vault.",
     "Compatibilidade nativa do host depende da validação própria; o build prova apenas composição, links locais e hashes."
   ],
-  "package_name": "gabinete",
-  "plugin_version": "3.10.1",
+  "package_name": "gabinete-digilex",
+  "plugin_version": "3.11.0",
   "purpose": "Allowlist explícita para materializar distribuições isoladas do gabinete por host, sem acervo, testes, históricos ou registros de execução.",
   "schema_version": 1,
   "source_exclusions": {

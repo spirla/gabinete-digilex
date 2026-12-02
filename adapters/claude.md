@@ -15,9 +15,9 @@ Os papéis e quando delegar estão em `./orquestracao.md`, `## Delegação`. Nes
 | Papel | Onde roda | Modelo | Esforço |
 |---|---|---|---|
 | redator | conversa principal | Claude Opus 5.5 (`claude-opus-5-5`) | médio |
-| advisor | agente `gabinete:advisor`, somente leitura | Claude Opus 5.5 (`claude-opus-5-5`) | alto |
-| mecânico | agente `gabinete:executor` | Claude Haiku 5.5 (`claude-haiku-5-5`) | alto |
-| prosa final | agente `humanizer:revisor-de-prosa`, da skill `humanizer` | Claude Opus 5.5 (`claude-opus-5-5`) | baixo |
+| advisor | agente `gabinete-digilex:advisor`, somente leitura | Claude Opus 5.5 (`claude-opus-5-5`) | alto |
+| mecânico | agente `gabinete-digilex:executor` | Claude Haiku 5.5 (`claude-haiku-5-5`) | alto |
+| prosa final | agente `humanizar-digilex:revisor-de-prosa`, da skill `humanizer` | Claude Opus 5.5 (`claude-opus-5-5`) | baixo |
 
 Chame o agente pelo nome e passe o modelo na chamada; o esforço vem da definição do agente em `agents/`. Instrução do usuário no ambiente prevalece sobre esta tabela.
 

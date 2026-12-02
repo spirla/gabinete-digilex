@@ -46,13 +46,13 @@ Cada uma dispara por linguagem natural e também se invoca direto pelo nome qual
 - **O seu modelo manda.** A posição jurídica que o modelo aprovado adota não é reaberta no caso concreto, e o texto do modelo só muda onde o caso exige.
 - **A escolha é sua.** Ponto controvertido que os autos e o acervo não resolvem vira pergunta ao magistrado, com o trabalho já feito e uma recomendação.
 - **Atos protegidos ficam com você.** Assinatura, publicação, expedição e movimentação processual não são feitas pelo assistente.
-- **Prosa revisada.** Todo texto entregue passa por uma fase final de prosa, feita pela skill [`humanizer`](https://github.com/spirla/humanize).
+- **Prosa revisada.** Todo texto entregue passa por uma fase final de prosa, feita pela skill [`humanizer`](https://github.com/spirla/humanizar-digilex).
 
 ## O que você precisa
 
 - Um dos assistentes: Claude Code, Codex, Cursor ou Antigravity.
 - Python 3 para os scripts do plugin.
-- A skill [`humanizer`](https://github.com/spirla/humanize) instalada no mesmo assistente.
+- A skill [`humanizer`](https://github.com/spirla/humanizar-digilex) instalada no mesmo assistente.
 - Os seus modelos, em Word ou em texto, numa pasta do seu computador. O plugin não traz modelos de ninguém.
 - Para a rotina do PJe: o Codex, com o PJe aberto e autenticado por você no navegador.
 
@@ -61,10 +61,10 @@ Cada uma dispara por linguagem natural e também se invoca direto pelo nome qual
 ### Claude Code
 
 ```text
-/plugin marketplace add spirla/plugin-gabinete
-/plugin install gabinete@gabinete
-/plugin marketplace add spirla/humanize
-/plugin install humanizer@humanizer
+/plugin marketplace add spirla/gabinete-digilex
+/plugin install gabinete-digilex@gabinete-digilex
+/plugin marketplace add spirla/humanizar-digilex
+/plugin install humanizar-digilex@humanizar-digilex
 ```
 
 Abra uma conversa nova depois de instalar.
@@ -74,8 +74,8 @@ Abra uma conversa nova depois de instalar.
 Cada assistente recebe um pacote próprio, gerado a partir deste repositório:
 
 ```bash
-git clone https://github.com/spirla/plugin-gabinete.git
-cd plugin-gabinete
+git clone https://github.com/spirla/gabinete-digilex.git
+cd gabinete-digilex
 python3 scripts/build_distribution.py --output-dir ~/gabinete-dist
 ```
 
@@ -149,7 +149,7 @@ Autos, peças, modelos, legislação coletada e jurisprudência não fazem parte
 No Claude Code:
 
 ```text
-/plugin marketplace update gabinete
+/plugin marketplace update gabinete-digilex
 ```
 
 Nos demais, gere o pacote de novo e reinstale. Abra uma conversa nova depois de atualizar; as suas orientações e os seus modelos ficam na raiz do gabinete e não são tocados.
@@ -170,7 +170,7 @@ O corte entre as modalidades vizinhas está escrito na `description` de cada ski
 
 As skills que entregam texto encerram o trabalho pela fase final de prosa de `referencias/fase-final-de-prosa.md`, no alcance definido ali, que aciona a skill `humanizer`. A `humanizer` não integra este pacote e precisa estar instalada no host; sem ela, a fase para e avisa.
 
-A delegação tem três papéis: o redator, que é a conversa principal; o mecânico, para volume verificável; e o advisor, consultado só em dúvida técnica decisiva, em somente leitura. Os papéis estão em `referencias/orquestracao.md`, `## Delegação`; o modelo de cada papel em cada harness está em `adapters/`, que o construtor grava como `referencias/ambiente.md`. No Claude Code, os agentes são `gabinete:executor` e `gabinete:advisor`; no Codex, o pacote traz exemplos em `codex-agents/` para copiar em `~/.codex/agents/`; no Cursor não há delegação.
+A delegação tem três papéis: o redator, que é a conversa principal; o mecânico, para volume verificável; e o advisor, consultado só em dúvida técnica decisiva, em somente leitura. Os papéis estão em `referencias/orquestracao.md`, `## Delegação`; o modelo de cada papel em cada harness está em `adapters/`, que o construtor grava como `referencias/ambiente.md`. No Claude Code, os agentes são `gabinete-digilex:executor` e `gabinete-digilex:advisor`; no Codex, o pacote traz exemplos em `codex-agents/` para copiar em `~/.codex/agents/`; no Cursor não há delegação.
 
 ## As seis matérias
 
@@ -211,7 +211,7 @@ Caminho relativo dentro do plugin: de `skills/<x>/SKILL.md` usa-se `../../refere
 
 ## Distribuição e instalação
 
-O diretório-fonte conserva o nome legado `plugin-gabinete`. O construtor materializa um diretório `gabinete` separado para cada host, com apenas seu manifesto, seu adaptador de ambiente e os arquivos enumerados na allowlist. Testes, fixtures, caches, históricos, registros de execução e acervo jurídico não entram.
+O diretório-fonte conserva o nome legado `plugin-gabinete`. O construtor materializa um diretório `gabinete-digilex` separado para cada host, com apenas seu manifesto, seu adaptador de ambiente e os arquivos enumerados na allowlist. Testes, fixtures, caches, históricos, registros de execução e acervo jurídico não entram.
 
 Os hashes determinísticos ficam em recibos externos ao pacote, para que o recibo não se inclua no próprio cálculo. A instalação manual dos pacotes está em `docs/INSTALACAO.md`.
 

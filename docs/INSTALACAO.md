@@ -5,10 +5,10 @@ A versão declarada nos manifestos e no inventário é preparada como quatro pac
 ## Pacotes esperados
 
 ```text
-<saida>/codex/gabinete/
-<saida>/claude/gabinete/
-<saida>/cursor/gabinete/
-<saida>/antigravity/gabinete/
+<saida>/codex/gabinete-digilex/
+<saida>/claude/gabinete-digilex/
+<saida>/cursor/gabinete-digilex/
+<saida>/antigravity/gabinete-digilex/
 <saida>/receipts/
 ```
 
@@ -25,7 +25,7 @@ python3 scripts/checar_plugin.py <pacote>/gabinete --vault <raiz-do-vault>
 O validador da skill de sistema `plugin-creator` confere o contrato Codex:
 
 ```bash
-python3 ~/.codex/skills/.system/plugin-creator/scripts/validate_plugin.py <saida>/codex/gabinete
+python3 ~/.codex/skills/.system/plugin-creator/scripts/validate_plugin.py <saida>/codex/gabinete-digilex
 ```
 
 Quando PyYAML estiver disponível, rode também o `quick_validate.py` de `skill-creator` sobre todas as pastas de skills. Claude Code e Cursor mantêm seus manifestos próprios; a ausência do manifesto Codex nesses dois pacotes é intencional.
@@ -48,7 +48,7 @@ Agentes Claude/Codex/Cursor na nuvem clonam o repositório privado do acervo. A 
    ```bash
    # a partir da raiz do clone
    claude plugin marketplace add ./plugin-gabinete
-   claude plugin install gabinete@gabinete
+   claude plugin install gabinete-digilex@gabinete-digilex
    ```
    Se a sessão já tiver o repositório como workspace, leia também `AGENTS.md` e `CLAUDE.md` na raiz: eles apontam as skills em `plugin-gabinete/skills/`.
 3. Recursos só do Mac (PJe autenticado, SSD, OneDrive, PDFdivididor10, autos reais) ficam indisponíveis — ver `referencias/raiz-do-gabinete.md`.

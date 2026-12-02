@@ -28,7 +28,7 @@ Skill nova exige entrada na allowlist, palavra de vitrine no checker, descriçã
 python3 scripts/build_distribution.py --output-dir /tmp/gabinete-dist
 ```
 
-O diretório de saída precisa não existir. O resultado contém `codex/gabinete`, `claude/gabinete`, `cursor/gabinete` e `receipts/<host>.json`. Cada pacote recebe somente o manifesto do próprio host; o Claude também recebe seu marketplace. `referencias/ambiente.md` é substituído pelo adaptador daquele host.
+O diretório de saída precisa não existir. O resultado contém `codex/gabinete-digilex`, `claude/gabinete-digilex`, `cursor/gabinete-digilex` e `receipts/<host>.json`. Cada pacote recebe somente o manifesto do próprio host; o Claude também recebe seu marketplace. `referencias/ambiente.md` é substituído pelo adaptador daquele host.
 
 `docs/runtime-inventory.json` enumera cada arquivo admitido. Testes, fixtures, caches, históricos e registros ficam fora. Arquivo novo sem classificação, extensão inesperada fora das exclusões, link simbólico, travessia, segredo ou colisão de destino interrompem o build antes da publicação da saída.
 

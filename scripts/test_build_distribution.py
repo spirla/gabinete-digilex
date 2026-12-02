@@ -17,7 +17,7 @@ def _write(path: Path, content: str) -> None:
 
 def _manifest() -> str:
     return json.dumps({
-        "name": "gabinete",
+        "name": "gabinete-digilex",
         "version": "1.4.23",
         "description": "Plugin de teste.",
     })
@@ -39,13 +39,13 @@ def montar_fonte(tmp_path: Path) -> tuple[Path, Path]:
         _write(fonte / f".{alvo}-plugin/plugin.json", _manifest())
         _write(fonte / f"adapters/{alvo}.md", f"# Ambiente — {alvo}\n")
     _write(fonte / ".claude-plugin/marketplace.json", json.dumps({
-        "name": "gabinete",
-        "plugins": [{"name": "gabinete", "version": "1.4.23"}],
+        "name": "gabinete-digilex",
+        "plugins": [{"name": "gabinete-digilex", "version": "1.4.23"}],
     }))
     inventario = tmp_path / "runtime-inventory.json"
     inventario.write_text(json.dumps({
         "schema_version": 1,
-        "package_name": "gabinete",
+        "package_name": "gabinete-digilex",
         "plugin_version": "1.4.23",
         "common_runtime_files": [
             "skills/gabinete-teste/SKILL.md",
@@ -81,7 +81,7 @@ def test_constroi_quatro_pacotes_com_um_manifesto_e_adaptador_por_host(tmp_path)
 
     assert set(contagens) == set(TARGETS)
     for alvo in TARGETS:
-        pacote = saida / alvo / "gabinete"
+        pacote = saida / alvo / "gabinete-digilex"
         manifests = sorted(pacote.glob(".*-plugin/plugin.json"))
         assert [p.parent.name for p in manifests] == ([] if alvo == "antigravity" else [f".{alvo}-plugin"])
         assert (pacote / "plugin.json").exists() == (alvo == "antigravity")
@@ -97,7 +97,7 @@ def test_recibo_externo_cobre_todos_os_arquivos_sem_autorreferencia(tmp_path):
     build_distributions(fonte, inventario, saida, TARGETS)
 
     for alvo in TARGETS:
-        pacote = saida / alvo / "gabinete"
+        pacote = saida / alvo / "gabinete-digilex"
         recibo_path = saida / "receipts" / f"{alvo}.json"
         recibo = json.loads(recibo_path.read_text(encoding="utf-8"))
         esperados = {
@@ -204,5 +204,5 @@ def test_main_constroi_todos_os_alvos_por_padrao(tmp_path, capsys):
         "--inventory", str(inventario),
         "--output-dir", str(saida),
     ]) == 0
-    assert all((saida / alvo / "gabinete").is_dir() for alvo in TARGETS)
+    assert all((saida / alvo / "gabinete-digilex").is_dir() for alvo in TARGETS)
     assert "codex" in capsys.readouterr().out

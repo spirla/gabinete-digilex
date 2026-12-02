@@ -1,5 +1,9 @@
 # Mudanças
 
+## 3.10.1 — 2026-12-02
+
+- O construtor de pacotes roda a partir de um clone do Git: `.git/` e `.gitignore` deixam de ser recusados.
+
 ## 3.10.0 — 2026-12-02
 
 - Licença própria: MIT com uso não comercial, em `LICENSE`, que acompanha os pacotes.

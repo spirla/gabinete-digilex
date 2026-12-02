@@ -97,7 +97,7 @@
     "Compatibilidade nativa do host depende da validação própria; o build prova apenas composição, links locais e hashes."
   ],
   "package_name": "gabinete",
-  "plugin_version": "3.10.0",
+  "plugin_version": "3.10.1",
   "purpose": "Allowlist explícita para materializar distribuições isoladas do gabinete por host, sem acervo, testes, históricos ou registros de execução.",
   "schema_version": 1,
   "source_exclusions": {
@@ -107,7 +107,8 @@
       "referencias/_mapa-claude-md-2026-08-05.md",
       "referencias/ambiente.md",
       "scripts/build_distribution.py",
-      ".DS_Store"
+      ".DS_Store",
+      ".gitignore"
     ],
     "prefixes": [
       ".pytest_cache/",
@@ -117,7 +118,8 @@
       "tests/",
       "fixtures/",
       "history/",
-      "records/"
+      "records/",
+      ".git/"
     ]
   },
   "targets": {

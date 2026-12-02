@@ -1,0 +1,196 @@
+{
+  "common_runtime_files": [
+    "LICENSE",
+    "CHANGELOG.md",
+    "README.md",
+    "docs/ARQUITETURA.md",
+    "docs/ESCOPO-E-CONTEXTO.md",
+    "docs/INSTALACAO.md",
+    "docs/avaliacao-segmentacao-pdf.md",
+    "referencias/fontes-do-vault.md",
+    "referencias/julgamento-prova-e-onus.md",
+    "referencias/mapa-de-materias.md",
+    "skills/orientacoes-judiciais/referencias/materia-atos-comuns.md",
+    "skills/orientacoes-judiciais/referencias/materia-civel.md",
+    "skills/orientacoes-judiciais/referencias/materia-criminal.md",
+    "skills/orientacoes-judiciais/referencias/materia-cumprimento-de-sentenca.md",
+    "skills/orientacoes-judiciais/referencias/materia-execucao-extrajudicial.md",
+    "skills/orientacoes-judiciais/referencias/materia-execucao-penal.md",
+    "skills/orientacoes-judiciais/referencias/materia-mandado-de-seguranca.md",
+    "skills/orientacoes-judiciais/referencias/materia-previdenciario.md",
+    "referencias/metodo-de-grill.md",
+    "referencias/nucleo-do-gabinete.md",
+    "referencias/orquestracao.md",
+    "skills/orientacoes-judiciais/referencias/regras-dos-modelos.md",
+    "referencias/relatorio-descritivo.md",
+    "referencias/refinamento-de-modelos.md",
+    "referencias/roteiro-por-rito.md",
+    "referencias/voz-e-formato.md",
+    "scripts/auditar_prosa.py",
+    "scripts/buscar_modelos.py",
+    "scripts/bootstrap_materia.py",
+    "scripts/checar_plugin.py",
+    "scripts/gerar_docx.py",
+    "scripts/gerar_html.py",
+    "scripts/gerar_roteiro_docx.py",
+    "scripts/pje_guard.py",
+    "skills/gabinete-analisar-processo/SKILL.md",
+    "skills/gabinete-assessor/SKILL.md",
+    "skills/gabinete-auditar-modelos/SKILL.md",
+    "skills/gabinete-auditar-modelos/referencias/leitura-material.md",
+    "skills/gabinete-coletar-norma/SKILL.md",
+    "skills/gabinete-criar-modelo/SKILL.md",
+    "skills/gabinete-criar-modelo/referencias/grill-de-modelo.md",
+    "skills/gabinete-escrever-prosa/SKILL.md",
+    "skills/gabinete-escrever-prosa/referencias/argumento.md",
+    "skills/gabinete-escrever-prosa/referencias/citacao-de-prova.md",
+    "skills/gabinete-escrever-prosa/referencias/frase.md",
+    "skills/gabinete-minutar-criminal/SKILL.md",
+    "skills/gabinete-minutar-criminal/referencias/desfecho-e-determinacoes.md",
+    "skills/gabinete-minutar-criminal/referencias/dosimetria.md",
+    "skills/gabinete-minutar/SKILL.md",
+    "skills/gabinete-minutar/referencias/grill-pontos-controvertidos.md",
+    "skills/gabinete-minutar/referencias/preenchimento.md",
+    "skills/gabinete-parecer/SKILL.md",
+    "skills/gabinete-pesquisar-tema/SKILL.md",
+    "skills/gabinete-pje-preparar/SKILL.md",
+    "skills/gabinete-pje-preparar/referencias/aprendizado-e-promocao.md",
+    "skills/gabinete-pje-preparar/referencias/controle-operacional.md",
+    "skills/gabinete-pje-preparar/referencias/fontes-de-modelos.md",
+    "skills/gabinete-pje-preparar/referencias/mapa-pje.md",
+    "skills/gabinete-pje-preparar/referencias/registro-e-fila.md",
+    "skills/gabinete-preparar-audiencia/SKILL.md",
+    "skills/gabinete-preparar-audiencia/references/civel.md",
+    "skills/gabinete-preparar-audiencia/references/criminal-custodia.md",
+    "skills/gabinete-preparar-audiencia/references/criminal-instrucao.md",
+    "skills/gabinete-preparar-audiencia/references/criminal-negocial.md",
+    "skills/gabinete-preparar-audiencia/references/previdenciario-pensao-por-morte.md",
+    "skills/gabinete-preparar-audiencia/references/previdenciario-reclamatoria-trabalhista.md",
+    "skills/gabinete-preparar-audiencia/references/previdenciario-rural.md",
+    "skills/gabinete-relatorio-processual/SKILL.md",
+    "skills/gabinete-revisar-minuta/SKILL.md",
+    "skills/orientacoes-judiciais/referencias/composicao-danos-morais.md",
+    "referencias/contrato-caso.md",
+    "referencias/execucao-local.md",
+    "skills/gabinete-pje-preparar/referencias/coleta-material.md",
+    "skills/gabinete-pje-preparar/referencias/entrada-e-entrega.md",
+    "scripts/case_material.py",
+    "scripts/atualizar_mocs_modelos.py",
+    "referencias/fase-final-de-prosa.md",
+    "skills/orientacoes-judiciais/referencias/iniciativa-credor-execucao.md",
+    "referencias/caso-concreto-modelos.md",
+    "skills/orientacoes-judiciais/referencias/bloco-seguro-desemprego.md",
+    "skills/gabinete-preparar-audiencia-rural/SKILL.md",
+    "skills/gabinete-preparar-audiencia-rural/references/beneficios-e-modelos.md",
+    "skills/gabinete-preparar-audiencia-rural/references/fontes.md",
+    "skills/gabinete-preparar-audiencia-rural/references/perguntas-e-conducao.md",
+    "skills/gabinete-preparar-audiencia-rural/references/prova-rural.md",
+    "skills/gabinete-preparar-audiencia-rural/references/tempo-especial-rural.md",
+    "scripts/gabinete_paths.py",
+    "referencias/raiz-do-gabinete.md",
+    "skills/orientacoes-judiciais/SKILL.md",
+    "skills/orientacoes-judiciais/referencias/pericia-medica.md",
+    "skills/gabinete-configurar/SKILL.md"
+  ],
+  "limits": [
+    "O inventário não incorpora autos, PDFs, outputs, biblioteca de modelos, legislação ou corpus do vault.",
+    "Compatibilidade nativa do host depende da validação própria; o build prova apenas composição, links locais e hashes."
+  ],
+  "package_name": "gabinete",
+  "plugin_version": "3.10.0",
+  "purpose": "Allowlist explícita para materializar distribuições isoladas do gabinete por host, sem acervo, testes, históricos ou registros de execução.",
+  "schema_version": 1,
+  "source_exclusions": {
+    "files": [
+      "docs/DESENVOLVIMENTO.md",
+      "docs/runtime-inventory.json",
+      "referencias/_mapa-claude-md-2026-08-05.md",
+      "referencias/ambiente.md",
+      "scripts/build_distribution.py",
+      ".DS_Store"
+    ],
+    "prefixes": [
+      ".pytest_cache/",
+      "scripts/.pytest_cache/",
+      "scripts/__pycache__/",
+      "scripts/test_",
+      "tests/",
+      "fixtures/",
+      "history/",
+      "records/"
+    ]
+  },
+  "targets": {
+    "claude": {
+      "adapter_destination": "referencias/ambiente.md",
+      "adapter_source": "adapters/claude.md",
+      "additional_files": [
+        {
+          "destination": ".claude-plugin/marketplace.json",
+          "source": ".claude-plugin/marketplace.json"
+        },
+        {
+          "destination": "agents/executor.md",
+          "source": "agents/executor.md"
+        },
+        {
+          "destination": "agents/advisor.md",
+          "source": "agents/advisor.md"
+        }
+      ],
+      "manifest_destination": ".claude-plugin/plugin.json",
+      "manifest_source": ".claude-plugin/plugin.json"
+    },
+    "codex": {
+      "adapter_destination": "referencias/ambiente.md",
+      "adapter_source": "adapters/codex.md",
+      "additional_files": [
+        {
+          "destination": "agents/executor.md",
+          "source": "agents/executor.md"
+        },
+        {
+          "destination": "agents/advisor.md",
+          "source": "agents/advisor.md"
+        },
+        {
+          "destination": "codex-agents/gabinete-redator.toml",
+          "source": "codex-agents/gabinete-redator.toml"
+        },
+        {
+          "destination": "codex-agents/gabinete-advisor.toml",
+          "source": "codex-agents/gabinete-advisor.toml"
+        },
+        {
+          "destination": "codex-agents/gabinete-mecanico.toml",
+          "source": "codex-agents/gabinete-mecanico.toml"
+        }
+      ],
+      "manifest_destination": ".codex-plugin/plugin.json",
+      "manifest_source": ".codex-plugin/plugin.json"
+    },
+    "cursor": {
+      "adapter_destination": "referencias/ambiente.md",
+      "adapter_source": "adapters/cursor.md",
+      "additional_files": [],
+      "manifest_destination": ".cursor-plugin/plugin.json",
+      "manifest_source": ".cursor-plugin/plugin.json"
+    },
+    "antigravity": {
+      "adapter_destination": "referencias/ambiente.md",
+      "adapter_source": "adapters/antigravity.md",
+      "additional_files": [
+        {
+          "destination": "agents/executor.md",
+          "source": "agents/executor.md"
+        },
+        {
+          "destination": "agents/advisor.md",
+          "source": "agents/advisor.md"
+        }
+      ],
+      "manifest_destination": "plugin.json",
+      "manifest_source": ".antigravity-plugin/plugin.json"
+    }
+  }
+}

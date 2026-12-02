@@ -1,0 +1,9 @@
+name = "gabinete-advisor"
+description = "Advisor do gabinete, somente leitura. Consultar só quando o redator não conseguir resolver pelas fontes um ponto que muda o resultado: interpretação de norma, valoração de prova ou coerência do argumento. Devolve parecer; não grava arquivo."
+model = "gpt-6.2-astra"
+model_reasoning_effort = "high"
+sandbox_mode = "read-only"
+developer_instructions = """
+Leia `agents/advisor.md` na raiz do plugin gabinete instalado, a pasta que contém `skills/` e `referencias/`, e siga o corpo desse arquivo, depois do frontmatter, como suas instruções. O frontmatter dele vale só para o Claude Code.
+Se o arquivo estiver inacessível, relate o impedimento à conversa principal e não prossiga por suposição.
+"""

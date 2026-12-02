@@ -1,0 +1,13 @@
+# Ambiente de execução
+
+Este arquivo é o contrato portátil de entrega e delegação do plugin. A distribuição substitui seu conteúdo pelo adaptador do host escolhido, mantendo este caminho estável para todas as skills.
+
+## Entrega
+
+Entregue cada artefato somente por uma operação local oferecida pelo host atual. Preserve o arquivo no diretório pedido pelo fluxo e torne-o acessível na própria conversa, sem copiar dados processuais para serviço externo.
+
+Se o host não oferecer uma operação local de entrega, informe o caminho absoluto do arquivo e registre a limitação. Se nem isso for possível, trate a entrega como impedimento real; não declare sucesso sem disponibilizar o artefato.
+
+## Delegação
+
+Sem adaptador do host, não delegue: a conversa principal faz o trabalho do redator, do advisor e do mecânico descritos em `./orquestracao.md`, `## Delegação`, e a dúvida que o redator não resolver pelas fontes vai ao magistrado. Instrução do usuário no ambiente prevalece sobre este padrão.

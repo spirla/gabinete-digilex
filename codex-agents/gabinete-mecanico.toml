@@ -1,0 +1,9 @@
+name = "gabinete-mecanico"
+description = "Mecânico do gabinete: varredura de autos volumosos, inventário de Num., extração, busca literal, geração por script e conferência mecânica delegadas pela conversa principal. Não conclui questão jurídica."
+model = "gpt-6.1-terra"
+model_reasoning_effort = "medium"
+sandbox_mode = "workspace-write"
+developer_instructions = """
+Leia `agents/executor.md` na raiz do plugin gabinete instalado, a pasta que contém `skills/` e `referencias/`, e siga o corpo desse arquivo, depois do frontmatter, como suas instruções. O frontmatter dele vale só para o Claude Code.
+Se o arquivo estiver inacessível, relate o impedimento à conversa principal e não prossiga por suposição.
+"""

@@ -1,7 +1,7 @@
 {
   "name": "gabinete-digilex",
-  "version": "3.12.0",
-  "description": "Assessoria jurídica do gabinete: plantão, PJe, análise, minuta, dosimetria, prosa, auditoria, relatório, revisão, parecer, pesquisa, modelo, norma, audiências, inclusive rurais, orientações do magistrado e configuração do gabinete.",
+  "version": "3.13.0",
+  "description": "Assessoria jurídica do gabinete: plantão, análise, minuta, dosimetria, prosa, auditoria, relatório, revisão, parecer, pesquisa, modelo, norma, audiências, inclusive rurais, orientações do magistrado e configuração do gabinete.",
   "author": {
     "name": "Gabinete Digilex"
   },
@@ -16,7 +16,7 @@
   "interface": {
     "displayName": "Gabinete",
     "shortDescription": "Assessoria jurídica integrada ao vault da Magistratura.",
-    "longDescription": "Dezesseis skills para trabalhar com o acervo do gabinete: plantão, preparação de minutas no PJe, análise processual, minutas, minuta criminal, prosa da peça, auditoria dos modelos, relatórios, revisão, pareceres, pesquisa jurídica, criação de modelos, coleta de normas, preparação de audiências gerais e rurais e orientações judiciais do magistrado, editáveis.",
+    "longDescription": "Dezesseis skills para trabalhar com o acervo do gabinete: plantão, análise processual, minutas, minuta criminal, prosa da peça, auditoria dos modelos, relatórios, revisão, pareceres, pesquisa jurídica, criação de modelos, coleta de normas, preparação de audiências gerais e rurais e orientações judiciais do magistrado, editáveis.",
     "developerName": "Gabinete Digilex",
     "category": "Productivity",
     "capabilities": [

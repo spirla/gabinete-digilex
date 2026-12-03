@@ -23,7 +23,6 @@ Aplique `../../referencias/nucleo-do-gabinete.md`. Responda diretamente à dúvi
 | Auditoria da prosa da biblioteca | `../auditar-modelos/SKILL.md` |
 | Redação de trecho | `../escrever-prosa/SKILL.md` |
 | Norma faltante ou atualização normativa | `../coletar-norma/SKILL.md` |
-| Fila e operação autorizada do PJe | `../pje-preparar/SKILL.md` |
 
 ## Responder aqui
 
@@ -31,6 +30,6 @@ Localize os arquivos e decisões já disponíveis. Dúvida sobre existência ou 
 
 Se houver fonte exata disponível, abra-a diretamente. Para descoberta, atualização ou lacuna, siga `../../referencias/fontes-do-vault.md`. Só peça material indispensável que não puder localizar; reúna as faltas numa solicitação.
 
-Entregue a resposta no chat, com fonte junto da afirmação, pela forma de `../../referencias/voz-e-formato.md`, `## Escrita por produto`. Arquivo, tabela ou análise extensa entram quando forem úteis ao pedido. Autorização e escolhas judiciais seguem o núcleo; a consulta não autoriza alterar a biblioteca nem operar o PJe.
+Entregue a resposta no chat, com fonte junto da afirmação, pela forma de `../../referencias/voz-e-formato.md`, `## Escrita por produto`. Arquivo, tabela ou análise extensa entram quando forem úteis ao pedido. Autorização e escolhas judiciais seguem o núcleo; a consulta não autoriza alterar a biblioteca.
 
 A resposta redigida aqui passa por `../../referencias/fase-final-de-prosa.md` antes da entrega.

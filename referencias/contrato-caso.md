@@ -1,6 +1,6 @@
 # Contrato da conversa do processo
 
-Trabalhe com os autos efetivamente recebidos e com a proposta integral real do assessor, quando existente. Texto integral fornecido pelo magistrado dispensa nova captura independente no PJe. Proposta não identificada permanece desconhecida: não a reconstrua por inferência. Lacuna operacional é obtida localmente ou pelo operador autorizado; material parcial exige delimitar a análise.
+Trabalhe com os autos efetivamente recebidos e com a proposta integral real do assessor, quando existente. Proposta não identificada permanece desconhecida: não a reconstrua por inferência. Material que faltar se pede ao magistrado numa só solicitação; material parcial exige delimitar a análise.
 
 A entrega começa pelo relatório prático de `./relatorio-descritivo.md`, `## Cobertura e concisão proporcionais`. Primeiro explique do que trata o processo; depois exponha o que o assessor propôs na minuta. Só depois apresente a avaliação e o resultado refinado: o que preserva, corrige ou completa, as razões decisivas e as limitações materiais. Tudo que o magistrado precisa para compreender o caso fica no chat; artefato não substitui a explicação. Consulta pontual e pedido puramente descritivo conservam seu recorte. Revisão limitada a ponto ou trecho específico recebe apenas a contextualização necessária àquele alcance.
 
@@ -8,7 +8,7 @@ Escolha judicial material ainda aberta segue `./metodo-de-grill.md`, com explica
 
 ## Origem da minuta e modelo disponível
 
-Quando a tarefa envolver minuta, informe **Modelo do gabinete**: nome dos modelos e trechos aproveitados, compatibilidade e eventual divergência material da proposta recebida; informe quando a fundamentação depender de pesquisa própria. A busca segue `../skills/pje-preparar/referencias/fontes-de-modelos.md`; consulte o arquivo e sua hipótese, sem inventário amplo quando o modelo atual bastar.
+Quando a tarefa envolver minuta, informe **Modelo do gabinete**: nome dos modelos e trechos aproveitados, compatibilidade e eventual divergência material da proposta recebida; informe quando a fundamentação depender de pesquisa própria. A busca segue `./fontes-de-modelos.md`; consulte o arquivo e sua hipótese, sem inventário amplo quando o modelo atual bastar.
 
 Distinga o modelo usado pelo assessor daquele aplicado agora. Correspondência textual distintiva pode indicar origem inferida; só registro próprio confirma a origem histórica. Sem evidência suficiente, declare **origem não confirmada**, sem interromper a aplicação de uma base compatível disponível. Uso parcial ou composição são descritos como tal, sem atribuir aprovação da peça composta aos modelos de origem. O modelo da revisão nunca é atribuído retroativamente ao assessor.
 
@@ -16,7 +16,7 @@ Ausência é limitada ao acervo efetivamente conferido, com exame dos candidatos
 
 ## Aproveitamento da minuta do assessor
 
-Na revisão, o modelo padrão atual do magistrado prevalece sobre modelo antigo ou defasado usado pelo assessor, tanto no conteúdo jurídico quanto na redação dos blocos padrão. Confirme a versão aplicável pela biblioteca operacional e pela hipótese do modelo, conforme `../skills/pje-preparar/referencias/fontes-de-modelos.md`, `## Biblioteca atual`, respeitadas as determinações expressas do magistrado na tarefa.
+Na revisão, o modelo padrão atual do magistrado prevalece sobre modelo antigo ou defasado usado pelo assessor, tanto no conteúdo jurídico quanto na redação dos blocos padrão. Confirme a versão aplicável pela biblioteca operacional e pela hipótese do modelo, conforme `./fontes-de-modelos.md`, `## Biblioteca atual`, respeitadas as determinações expressas do magistrado na tarefa.
 
 Na revisão, compare o modelo aprovado escolhido com a minuta do assessor, trecho a trecho, e faça a menor alteração necessária para adequá-la ao modelo e ao caso concreto: corrija o que está errado, revise o que diverge sem motivo e complemente só quando faltar algo necessário. Parágrafo que está no modelo atual e na minuta do assessor sai como o assessor escreveu, salvo erro de fato, de direito ou de dado, que o relato nomeia. Estrutura, ordem, títulos e redação do modelo ficam.
 
@@ -56,6 +56,14 @@ Ligue cada fundamento novo ou adaptado à fonte conferida; mantenha internamente
 
 Leia a última escolha humana pertinente antes de interpretar estado antigo. Reaproveite leitura, decisão e entrega válidas; mudança de conversa não desfaz aprovação. Em duplicatas, a coordenação reconcilia decisões, versões e pendências antes de arquivar.
 
-Material identificado, cobertura conferida, análise, aprovação, texto salvo e Conferida são estados separados. Nome, bytes e hash não provam leitura jurídica ou persistência. Falta de material no PJe é providência do operador, sem pedido repetido ao magistrado.
+Material identificado, cobertura conferida, análise e aprovação são estados separados. Nome, bytes e hash não provam leitura jurídica.
 
-Prova insuficiente ou defeito pericial aciona `./julgamento-prova-e-onus.md` no seu âmbito. Cálculo anexado aciona a seção da matéria e `../skills/pje-preparar/referencias/registro-e-fila.md`, `## Cálculos anexados e providência pós-assinatura`. Apuração indispensável ao direito não é conta derivada postergável. Preserve decisão específica já dada.
+Prova insuficiente ou defeito pericial aciona `./julgamento-prova-e-onus.md` no seu âmbito. Cálculo anexado aciona a seção da matéria e `## Cálculos anexados e providência pós-assinatura`, abaixo. Preserve decisão específica já dada.
+
+## Cálculos anexados e providência pós-assinatura
+
+Havendo cálculos anexados, o relatório prático identifica origem e data da conta, bases mantidas ou alteradas, efeito das alterações e necessidade de conta nova, sem presumir autoria ou dados não demonstrados. O momento da conta nova segue `../skills/orientacoes-judiciais/SKILL.md`, `## Orientações gerais`; sem orientação, pergunte ao magistrado se a conta nova vem antes ou depois da assinatura. Preserve orientação específica posterior que ele der ao caso.
+
+Separe resultado judicial e parâmetros definidos da apuração numérica e da validação da conta. O adiamento exige apuração posterior viável; não permite fixar RMI, valor ou cômputo sem prova quando esse dado for indispensável ao julgamento. Apuração indispensável ao direito não é conta derivada postergável. Lacuna material sobre o direito ou seus parâmetros permanece pendente para decisão; só a conta meramente derivada de parâmetros já definidos pode ficar como providência pós-assinatura.
+
+Registre necessidade e momento da conta, solicitação prevista ou comprovada, realização e validação como estados separados. A previsão de pedido não comprova solicitação. A entrega pode registrar a providência posterior e seu responsável sem declará-la cumprida; pendência material indispensável à decisão continua impedindo a conclusão.

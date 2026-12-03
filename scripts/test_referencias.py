@@ -36,12 +36,10 @@ AUDIENCIA_RURAL = SKILLS / "preparar-audiencia-rural" / "SKILL.md"
 AUDITAR = SKILLS / "auditar-modelos" / "SKILL.md"
 PROSA = SKILLS / "escrever-prosa" / "SKILL.md"
 CRIMINAL = SKILLS / "minutar-criminal" / "SKILL.md"
-PJE = SKILLS / "pje-preparar" / "SKILL.md"
 GRILL_MINUTA = SKILLS / "minutar" / "referencias" / "grill-pontos-controvertidos.md"
-PJE_REGISTRO = SKILLS / "pje-preparar" / "referencias" / "registro-e-fila.md"
 CONTRATO = REFERENCIAS / "contrato-caso.md"
-COLETA_PJE = SKILLS / "pje-preparar" / "referencias" / "coleta-material.md"
-ENTRADA_PJE = SKILLS / "pje-preparar" / "referencias" / "entrada-e-entrega.md"
+FONTES_MODELOS = REFERENCIAS / "fontes-de-modelos.md"
+FRACIONAMENTO = REFERENCIAS / "fracionamento-de-autos.md"
 DOSIMETRIA = SKILLS / "minutar-criminal" / "referencias" / "dosimetria.md"
 ARGUMENTO = SKILLS / "escrever-prosa" / "referencias" / "argumento.md"
 CITACAO = SKILLS / "escrever-prosa" / "referencias" / "citacao-de-prova.md"
@@ -80,33 +78,36 @@ def _corpo_sem_frontmatter(caminho):
     return texto[texto.index("\n---", 3) + 4:]
 
 
-# ─────────────────────── coleta completa do PJe ───────────────────────
+# ─────────────────────── autos em PDF ───────────────────────
 
-def test_pje_exige_proposta_humana_e_autos_antes_de_nova_conversa():
-    corpo = ler(PJE)
-    assert "proposta humana integral disponível" in corpo
-    assert "autos úteis identificados" in corpo
-    assert "Falta de proposta impede criar nova frente" in corpo
-    assert "não autoriza `pronto`" in corpo
-    assert "não espere o download integral dos autos" not in corpo
-
-
-def test_pje_segmenta_pdf_grande_em_pasta_isolada_e_preserva_original():
-    assert "./referencias/coleta-material.md" in ler(PJE)
-    corpo = ler(COLETA_PJE)
-    assert "PDFdivididor10/fracionar_pdfs.sh" in corpo
-    assert "pasta isolada" in corpo
-    assert "PDF completo canônico" in corpo
-    assert "100 páginas" in corpo
-    assert "não limita a saída a dez partes" in corpo
+def test_minutar_e_revisar_fracionam_autos_pela_regra_unica():
+    for skill in (MINUTAR, REVISAR):
+        corpo = ler(skill)
+        assert "../../referencias/fracionamento-de-autos.md" in corpo
+        assert "sem perguntar" in corpo
+    assert "../minutar/SKILL.md" in ler(CRIMINAL)
+    assert "./fracionamento-de-autos.md" in secao(ORQUESTRACAO, "## Leitura e atualização dos autos")
 
 
-def test_registro_distingue_material_suficiente_de_download_completo():
-    corpo = ler(PJE_REGISTRO)
-    assert "`material-suficiente`" in corpo
-    assert "`download-completo`" in corpo
-    assert "segmentos" in corpo
-    assert "faixas contíguas" in corpo
+def test_regra_de_fracionamento_preserva_original_e_fixa_teto_de_dez_partes():
+    corpo = ler(FRACIONAMENTO)
+    assert "../scripts/fracionar_pdfs.py" in corpo
+    assert "--manter-original" in corpo
+    assert "no máximo 10 partes" in corpo
+    assert "menos de 100 páginas" in corpo
+    assert "10 MB" in corpo
+    assert "Lacuna ou sobreposição" in corpo
+    assert "parte vizinha" in corpo
+    assert "numeração do original" in corpo
+    assert "onze partes" not in corpo and "11 partes" not in corpo
+    assert ".venv" in corpo  # proíbe ambiente dentro do plugin
+
+
+def test_calculos_e_fontes_de_modelos_vivem_nas_referencias_comuns():
+    assert "## Cálculos anexados e providência pós-assinatura" in ler(CONTRATO)
+    assert "## Disponibilidade e leitura de DOCX" in ler(FONTES_MODELOS)
+    assert "Biblioteca do PJe" not in ler(FONTES_MODELOS)
+    assert "Autorizações no PJe" not in ler(ORIENTACOES / "SKILL.md")
 
 
 def test_conversa_contextualiza_processo_minuta_e_refino_nessa_ordem():
@@ -118,17 +119,6 @@ def test_conversa_contextualiza_processo_minuta_e_refino_nessa_ordem():
     for trecho in ("preserva", "corrige", "completa", "resultado refinado"):
         assert trecho in corpo
     assert "permanece desconhecida" in corpo
-
-
-def test_pje_interage_no_chat_e_mantem_artefatos_so_para_registro():
-    pje = ler(PJE)
-    registro = ler(PJE_REGISTRO)
-    assert "**na conversa do processo**" in pje
-    assert "contrato-caso.md" in pje
-    assert "Tudo que o magistrado precisa" in ler(CONTRATO)
-    assert "sem encaminhá-lo aos artefatos internos" in registro
-    assert "Os caminhos permanecem no registro para rastreabilidade" in registro
-    assert "explica de modo autossuficiente" in registro
 
 
 # ────────────── julgamento com prova produzida e ônus ──────────────
@@ -171,7 +161,7 @@ def test_pedidos_probatorios_pendentes_sao_decididos_sem_diligencia_automatica()
     assert "não vira, só por existir, pergunta nem proposta de reabrir a instrução" in corpo
 
 
-def test_grill_e_pje_distinguem_valoracao_de_defeito_do_laudo():
+def test_grill_distingue_valoracao_de_defeito_do_laudo():
     grill = ler(GRILL_MINUTA)
     assert "pergunte sobre valoração e mérito" in grill
     assert "defeito do laudo" in grill
@@ -302,7 +292,10 @@ def test_o_arquivo_final_contem_somente_a_peca():
     (PROSA, ARGUMENTO),
     (REVISAR, FONTES),
     (REVISAR, METODO_GRILL),
-    (REVISAR, SKILLS / "pje-preparar" / "referencias" / "fontes-de-modelos.md"),
+    (REVISAR, FONTES_MODELOS),
+    (MINUTAR, FONTES_MODELOS),
+    (MINUTAR, FRACIONAMENTO),
+    (REVISAR, FRACIONAMENTO),
     (MINUTAR, VOZ),
     (MINUTAR, CONTRATO),
     (CRIMINAL, MINUTAR),
@@ -316,8 +309,6 @@ def test_o_arquivo_final_contem_somente_a_peca():
     (PESQUISAR, FONTES),
     (COLETAR, FONTES),
     (AUDIENCIA, VOZ),
-    (PJE, CONTRATO),
-    (PJE, METODO_GRILL),
     (CONTRATO, VOZ),
     (CONTRATO, FONTES),
     (CONTRATO, PROSA),

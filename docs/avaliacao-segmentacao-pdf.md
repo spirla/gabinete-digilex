@@ -6,6 +6,8 @@
 
 **Fontes:** documentação oficial da OpenAI e da Anthropic e código local do `PDFdivididor10`. Não foram usadas fontes de terceiros.
 
+> **Nota de 03/12/2026.** O magistrado decidiu que `minutar` e `revisar-minuta` fracionam automaticamente os autos recebidos em PDF, com os padrões do divisor, agora embutido em `scripts/fracionar_pdfs.py`. A regra está em `referencias/fracionamento-de-autos.md` e prevalece sobre a regra de decisão abaixo nessas duas skills. O estudo fica como registrado em 23/09/2026. A versão embutida já difere da auditada: limita a saída a 10 partes, impõe 10 MB por parte, confere hashes antes de reaproveitar saída e tem um modo que preserva o original no lugar.
+
 ## Conclusão executiva
 
 O download integral dos autos continua necessário. O PDF original deve ser preservado como fonte canônica, porque garante completude, permite conferir a paginação e evita que uma falha na segmentação elimine silenciosamente uma parte do processo.

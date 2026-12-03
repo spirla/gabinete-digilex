@@ -1,6 +1,6 @@
 # Fontes locais de modelos
 
-A análise do caso concreto, a complementação com modelos compatíveis e o encaminhamento de escolhas materiais sem solução suficiente no acervo seguem `../../../referencias/caso-concreto-modelos.md`, inclusive na matéria criminal. Leia também o metadado `caso_concreto` do modelo selecionado.
+A análise do caso concreto, a complementação com modelos compatíveis e o encaminhamento de escolhas materiais sem solução suficiente no acervo seguem `./caso-concreto-modelos.md`, inclusive na matéria criminal. Leia também o metadado `caso_concreto` do modelo selecionado.
 
 Use este procedimento sempre que precisar determinar a origem da minuta ou a existência de modelo aplicável, antes de concluir ausência. A busca serve para localizar e comparar material; não incorpora, aprova nem promove arquivo.
 
@@ -8,9 +8,9 @@ Use este procedimento sempre que precisar determinar a origem da minuta ou a exi
 
 Quando o produto aproveitar modelos, comece pelo arquivo atual identificado no pedido ou no workspace. Leia o arquivo integral e sua condição de uso; compare rito, hipótese fática, fundamento e dispositivo com o caso e, havendo, a minuta original. Considere a compatibilidade dos trechos aproveitados, mesmo que o arquivo inteiro não sirva. Resolvida a base necessária, prossiga no produto pedido. Essa confirmação dispensa inventariar os demais repositórios.
 
-Se o modelo não estiver identificado ou for incompatível, consulte primeiro a biblioteca operacional da matéria, descrita em `## Biblioteca atual`. Amplie para os acervos externos abaixo somente se faltar base compatível, houver dúvida concreta que exija apurar a origem ou for necessário sustentar conclusão de ausência. Incerteza histórica de origem não impede usar uma base atual aplicável; qualifique-a conforme `../../../referencias/contrato-caso.md`.
+Se o modelo não estiver identificado ou for incompatível, consulte primeiro a biblioteca operacional da matéria, descrita em `## Biblioteca atual`. Amplie para os acervos externos abaixo somente se faltar base compatível, houver dúvida concreta que exija apurar a origem ou for necessário sustentar conclusão de ausência. Incerteza histórica de origem não impede usar uma base atual aplicável; qualifique-a conforme `./contrato-caso.md`.
 
-Não exija correspondência exata nem um único arquivo: adaptação, composição e falta de base seguem a regra 1 do núcleo e `../../../referencias/contrato-caso.md`, `## Sem modelo suficiente`. Reaproveite buscas válidas e pare quando a questão estiver resolvida. Busca parcial só sustenta conclusão no recorte conferido. A busca ampliada continua necessária antes de afirmar ausência nos demais repositórios; o catálogo vazio ou um arquivo inacessível não provam inexistência.
+Não exija correspondência exata nem um único arquivo: adaptação, composição e falta de base seguem a regra 1 do núcleo e `./contrato-caso.md`, `## Sem modelo suficiente`. Reaproveite buscas válidas e pare quando a questão estiver resolvida. Busca parcial só sustenta conclusão no recorte conferido. A busca ampliada continua necessária antes de afirmar ausência nos demais repositórios; o catálogo vazio ou um arquivo inacessível não provam inexistência.
 
 ## Inventário e busca ampliada
 
@@ -23,7 +23,7 @@ Use esta etapa nas condições acima ou quando o pedido for inventariar o acervo
 
 Consulte os manifestos e catálogos abaixo quando indicarem candidato pertinente ou forem necessários para esclarecer duplicidade ou proveniência. Registre raiz ausente, inventário parcial, catálogo inacessível e limite atingido como lacunas de cobertura. Use caminhos reais retornados pelo filesystem: normalize NFC/NFD para comparação; variações de caixa e acento ajudam a busca, mas não autorizam reconstruir um caminho que não foi encontrado.
 
-Quando a extensão da busca justificar o helper, use `../../../scripts/buscar_modelos.py`; arquivo exato já disponível pode ser aberto diretamente:
+Quando a extensão da busca justificar o helper, use `../scripts/buscar_modelos.py`; arquivo exato já disponível pode ser aberto diretamente:
 
 ```bash
 python3 scripts/buscar_modelos.py --query "BPC" --matter "previdenciario" --product "sentença" --rite "procedimento comum" --outcome "procedente"
@@ -61,7 +61,7 @@ Antes de tratar um original como novo, consulte `biblioteca-modelos/_catalogacao
 
 Acervo anterior do magistrado, de outra vara ou de outro rito, entra pelas fontes externas de `configuracao/fontes-de-modelos.json`. Confira a nota de proveniência da matéria antes dos DOCX: texto escrito para outro rito pode conter dado identificador e fórmula que não vale no atual.
 
-Os acervos de autoria do magistrado, os de outros juízes e o relatório de recuperação dos modelos do gabinete estão em `../../orientacoes-judiciais/SKILL.md`, `## Dados locais`. Preserve na ficha do candidato a distinção entre material autoral, fonte histórica e comparação externa; nome ou pasta não provam autoria.
+Os acervos de autoria do magistrado, os de outros juízes e o relatório de recuperação dos modelos do gabinete estão em `../skills/orientacoes-judiciais/SKILL.md`, `## Dados locais`. Preserve na ficha do candidato a distinção entre material autoral, fonte histórica e comparação externa; nome ou pasta não provam autoria.
 
 `biblioteca-modelos/_ingestao/candidatos-modelos-legado.md` é levantamento de 06/08/2026. Serve como pista temática, não como status atual. Sempre confronte seu candidato com o manifesto de incorporação e o inventário real da matéria.
 
@@ -70,7 +70,3 @@ Os acervos de autoria do magistrado, os de outros juízes e o relatório de recu
 Na seleção comum, bastam o caminho e a compatibilidade do texto usado. Em investigação de proveniência ou comparação de versões, registre também a evidência de origem, hash, data/versão e diferenças materiais no controle já existente; não crie ficha para cada candidato descartado por rotina. Compare o conteúdo integral, não só nome ou parágrafo inicial. Arquivos de mesmo nome podem ter versões distintas; arquivos com nomes distintos podem ser duplicatas.
 
 Use um candidato na revisão somente nos limites admitidos pelo núcleo e por `revisar-minuta`. Trecho autoral ainda não incorporado pode integrar a peça após as conferências da regra 1 do núcleo; transformá-lo em modelo reutilizável pertence a `criar-modelo` e exige o fluxo e a autorização dessa modalidade.
-
-## Biblioteca do PJe
-
-Só depois da busca local, use a consulta de modelos do PJe descrita em `./mapa-pje.md` para preencher lacuna concreta ou localizar versão que não esteja nos repositórios. Campo de criador vazio, localização física ou nome semelhante não demonstram autoria. Registre a proveniência que a tela realmente apresentar e trate o material como fonte adicional, nunca como substituto silencioso da biblioteca local.

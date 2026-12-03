@@ -11,7 +11,7 @@ skills/<skill>/referencias/<y>.md     o detalhe que só aquela modalidade usa
 scripts/                              geração, validação de DOCX, coleta e bootstrap
 ```
 
-A skill é a porta de entrada e manda ler o núcleo. Depois, abra apenas as referências cujas condições se aplicam: `contrato-caso.md` para análise/revisão e entrega no chat; `execucao-local.md` para operações locais; coleta, entrada/entrega, registro e salvamento do PJe conforme a fase. A referência de matéria complementa o método com as distinções próprias, sem carregar todo o percurso técnico por rotina.
+A skill é a porta de entrada e manda ler o núcleo. Depois, abra apenas as referências cujas condições se aplicam: `contrato-caso.md` para análise/revisão e entrega no chat; `execucao-local.md` para operações locais; `fracionamento-de-autos.md` para autos em PDF em `minutar` e `revisar-minuta`; `fontes-de-modelos.md` para seleção e busca de modelos. A referência de matéria complementa o método com as distinções próprias, sem carregar todo o percurso técnico por rotina.
 
 ## Cada regra tem um lugar só
 

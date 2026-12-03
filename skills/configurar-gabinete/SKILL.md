@@ -40,7 +40,7 @@ Se os modelos encontrados trouxerem nome, cargo, vara ou local no fecho, ofereç
 
 **Onde gravar.** As orientações do magistrado ficam em `configuracao/orientacoes-judiciais/`, na raiz do gabinete, que prevalece sobre a pasta do pacote e não se perde nas atualizações. Na primeira vez, copie para lá `../orientacoes-judiciais/` e preencha `## Dados locais` na cópia. Não edite a pasta instalada.
 
-As orientações de mérito, de forma e de PJe que vieram no pacote são exemplo, de outro magistrado. Pergunte, com opções, se ele quer apagar todas, manter só as de forma para revisar depois ou percorrê-las uma a uma. Arquivo esvaziado continua existindo, com uma linha que manda perguntar ao magistrado, para as remissões das outras skills não quebrarem.
+As orientações de mérito e de forma que vieram no pacote são exemplo, de outro magistrado. Pergunte, com opções, se ele quer apagar todas, manter só as de forma para revisar depois ou percorrê-las uma a uma. Arquivo esvaziado continua existindo, com uma linha que manda perguntar ao magistrado, para as remissões das outras skills não quebrarem.
 
 ## 3. Acervo do gabinete
 

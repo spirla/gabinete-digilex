@@ -1,7 +1,7 @@
 ---
 name: orientacoes-judiciais
 description: >-
-  Orientações de mérito e de forma do magistrado que usa o gabinete: posição por matéria, regras dos modelos (fórmulas de sucumbência F1 a F6, liberação de valores, fecho e local), composição de danos morais, iniciativa do credor na execução, bloco de seguro-desemprego, perícia médica, autorizações no PJe e dados locais. Leia quando a minuta, a revisão, o modelo ou a análise depender de posição do magistrado, de fórmula fixa ou de dado da vara.
+  Orientações de mérito e de forma do magistrado que usa o gabinete: posição por matéria, regras dos modelos (fórmulas de sucumbência F1 a F6, liberação de valores, fecho e local), composição de danos morais, iniciativa do credor na execução, bloco de seguro-desemprego, perícia médica, cálculos anexados e dados locais. Leia quando a minuta, a revisão, o modelo ou a análise depender de posição do magistrado, de fórmula fixa ou de dado da vara.
 ---
 
 # Orientações judiciais
@@ -21,14 +21,7 @@ Ordem expressa mais recente do magistrado na conversa prevalece sobre o que est�
 - **Perícia médica.** Valoração do laudo, esclarecimentos e nova perícia seguem `./referencias/pericia-medica.md`.
 - **Redação da razão de decidir.** Desenvolva a razão de decidir e retire redação defensiva que explique hipóteses fora da lide. Não acrescente ressalvas sobre o que a tese não decide, outros tributos ou marcos temporais alheios apenas para prevenir uma leitura abstrata. Conserve a distinção que responde a argumento efetivamente pertinente ou define o alcance necessário da decisão. Orientações de seleção e adaptação do modelo ficam nos metadados.
 - **Razões antes da tese.** Exponha as razões antes da tese conclusiva. Na referência a técnica processual de outros julgados, uma menção breve, junto da aplicação ao caso, pode bastar; não crie capítulo autônomo para explicar providência acessória. Preserve o desenvolvimento dos fundamentos materiais e o texto literal das fontes.
-
-## Autorizações no PJe
-
-No fluxo de minuta aberta no PJe sob CNJ, tarefa e tipo confirmados: **pedir para refinar autoriza revisar, inserir e salvar o conteúdo validado no editor do PJe; aprovar a minuta autoriza marcá-la como conferida na página de Assinaturas**. Não peça confirmação adicional para esses atos já abrangidos. Aprovação de uma opção isolada no grill resolve somente aquele ponto; a marcação exige aprovação do conteúdo resultante. A autorização acompanha o processo e o conteúdo pertinentes, respeita ressalva expressa de somente leitura e não abrange assinatura, publicação, expedição ou movimentação processual.
-
-- Não é necessário verificar a minuta no editor antes de pôr a aprovada: a substituição integral pelo conteúdo expressamente aprovado dispensa a extração e a comparação do texto anterior e seu backup, na forma de `../pje-preparar/referencias/registro-e-fila.md`, `### Substituição integral expressamente aprovada`.
-- Em todos os processos do perfil **Núcleo 4.0**, inclua **Cooperação Judiciária** junto com o conjunto completo dos demais movimentos concretos da decisão ou sentença.
-- Havendo cálculos anexados, o magistrado pedirá ao assessor, quando necessário, o **cálculo novo após a assinatura**. Preserve orientação específica posterior que ele der ao caso.
+- **Cálculos anexados.** Quando necessário, o magistrado pede ao assessor o cálculo novo depois da assinatura. Preserve orientação específica posterior que ele der ao caso. O tratamento da conta está em `../../referencias/contrato-caso.md`, `## Cálculos anexados e providência pós-assinatura`.
 
 ## Dados locais
 

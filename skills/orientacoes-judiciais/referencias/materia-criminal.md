@@ -4,7 +4,7 @@ Para localizar os modelos publicados, pesquise por tema e gênero no MOC `biblio
 
 ## Onde está e quem decide o quê
 
-O gerador está em `biblioteca-modelos/criminal/_gerador/`, os modelos em `biblioteca-modelos/criminal/` e a base operacional em `assessores-ia/CRIMINAL/`, nos gêneros `SENTENÇAS/`, `DECISÕES/` e `DESPACHOS/`. Confira o arquivo selecionado e seu estado de aprovação; o alcance da busca segue `../../pje-preparar/referencias/fontes-de-modelos.md`.
+O gerador está em `biblioteca-modelos/criminal/_gerador/`, os modelos em `biblioteca-modelos/criminal/` e a base operacional em `assessores-ia/CRIMINAL/`, nos gêneros `SENTENÇAS/`, `DECISÕES/` e `DESPACHOS/`. Confira o arquivo selecionado e seu estado de aprovação; o alcance da busca segue `../../../referencias/fontes-de-modelos.md`.
 
 Esta referência é a entrada da matéria no plugin: diz como selecionar o modelo, como a parte se chama, onde está a base normativa e os limites de uso. A sistemática da biblioteca — convenção de nomes, forma das peças, insertos, custas, defensor dativo, liberação de valores, fecho, aprovação e regras próprias de cada família — tem fonte única em `biblioteca-modelos/criminal/AGENTS.md`, a que esta referência remete. A instrução de uso de cada modelo está no campo `hipotese` do seu frontmatter, ao lado de `origem` e `aprovado`.
 

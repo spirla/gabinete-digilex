@@ -2,7 +2,7 @@
 
 Oito matérias, oito referências e três gêneros de publicação: `SENTENÇAS/`, `DECISÕES/` e `DESPACHOS/`. Este arquivo diz qual referência abrir; a existência e o conteúdo atual de cada gênero são lidos do diretório, sem fotografia histórica de quantidades.
 
-Consulte a referência da matéria quando o pedido depender de seu rito, acervo ou modelo. Ela define as distinções locais; as referências transversais entram pelo problema concreto. Fonte exata já disponível pode ser aberta diretamente. O alcance da seleção e da busca está em `../skills/pje-preparar/referencias/fontes-de-modelos.md`.
+Consulte a referência da matéria quando o pedido depender de seu rito, acervo ou modelo. Ela define as distinções locais; as referências transversais entram pelo problema concreto. Fonte exata já disponível pode ser aberta diretamente. O alcance da seleção e da busca está em `./fontes-de-modelos.md`.
 
 | Matéria | Referência | Pasta de modelos | Pasta do assessor |
 |---|---|---|---|

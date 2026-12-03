@@ -127,7 +127,7 @@ Três rotas, em sequência: valor sem justificativa suficiente → `INICIAL - VA
 
 ## Mapa de famílias dos modelos
 
-Os arquivos atuais ficam nos diretórios `SENTENÇAS/`, `DECISÕES/` e `DESPACHOS/` da pasta da matéria em `assessores-ia/`; o mapa abaixo orienta sua localização. Seleção e alcance da busca seguem `../../pje-preparar/referencias/fontes-de-modelos.md`. `(P/I)` indica par procedente/improcedente.
+Os arquivos atuais ficam nos diretórios `SENTENÇAS/`, `DECISÕES/` e `DESPACHOS/` da pasta da matéria em `assessores-ia/`; o mapa abaixo orienta sua localização. Seleção e alcance da busca seguem `../../../referencias/fontes-de-modelos.md`. `(P/I)` indica par procedente/improcedente.
 
 **Extintivas — óbice processual e via inadequada:** `INDEFERIMENTO DA PETIÇÃO INICIAL` · `AUSÊNCIA DE DIREITO LÍQUIDO E CERTO` · `DECADÊNCIA - PRAZO DE 120 DIAS` · `LEI EM TESE - SÚMULA 266 DO STF` · `SUCEDÂNEO RECURSAL - SÚMULAS 267 E 268 DO STF` · `ILEGITIMIDADE PASSIVA E ENCAMPAÇÃO` · `VIA INADEQUADA - NATUREZA DA PRETENSÃO` · `VIA INADEQUADA - BEM APREENDIDO - RESTITUIÇÃO NO JUÍZO PENAL`.
 

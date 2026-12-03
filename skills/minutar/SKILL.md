@@ -12,9 +12,9 @@ Produza a peça com os dados conferidos nos autos, aproveitando modelos e trecho
 
 ## Conferir autos e modelo
 
-Localize o material disponível e leia os autos relevantes por inteiro na primeira elaboração. Na retomada, leia as alterações e reconfira as premissas decisivas, conforme `../../referencias/orquestracao.md`, `## Leitura e atualização dos autos`. Inventário e cronologia são auxiliares quando o volume os justificar.
+Localize o material disponível e leia os autos relevantes por inteiro na primeira elaboração. Autos em PDF se fracionam antes da leitura, sem perguntar, pela regra de `../../referencias/fracionamento-de-autos.md`. Na retomada, leia as alterações e reconfira as premissas decisivas, conforme `../../referencias/orquestracao.md`, `## Leitura e atualização dos autos`. Inventário e cronologia são auxiliares quando o volume os justificar.
 
-Consulte a referência da matéria por `../../referencias/mapa-de-materias.md`. Leia o Markdown integral do modelo, incluindo seus metadados, antes de selecioná-lo e redigir. Use `hipotese`, `origem`, `aprovado`, `relatorio`, `caso_concreto` e, quando presente, `modelo` para conferir hipótese fática, rito, regime temporal, provas necessárias, variantes e limites de composição. Se partir do Word, leia as propriedades do modelo pelo procedimento `## Disponibilidade e leitura de DOCX` em `../pje-preparar/referencias/fontes-de-modelos.md` e confira o Markdown correspondente. A busca e seu ponto de parada seguem `../pje-preparar/referencias/fontes-de-modelos.md`. O nome do arquivo apenas localiza candidatos. Confira as fontes dos trechos aproveitados; a adaptação e composição para a peça estão autorizadas pela regra 1 do núcleo. Uso autorizado não equivale a revisão técnica ou aprovação da biblioteca.
+Consulte a referência da matéria por `../../referencias/mapa-de-materias.md`. Leia o Markdown integral do modelo, incluindo seus metadados, antes de selecioná-lo e redigir. Use `hipotese`, `origem`, `aprovado`, `relatorio`, `caso_concreto` e, quando presente, `modelo` para conferir hipótese fática, rito, regime temporal, provas necessárias, variantes e limites de composição. Se partir do Word, leia as propriedades do modelo pelo procedimento `## Disponibilidade e leitura de DOCX` em `../../referencias/fontes-de-modelos.md` e confira o Markdown correspondente. A busca e seu ponto de parada seguem `../../referencias/fontes-de-modelos.md`. O nome do arquivo apenas localiza candidatos. Confira as fontes dos trechos aproveitados; a adaptação e composição para a peça estão autorizadas pela regra 1 do núcleo. Uso autorizado não equivale a revisão técnica ou aprovação da biblioteca.
 
 Resolva o que os autos, o modelo e as fontes permitem. Dúvida jurídica concreta aciona `../../referencias/fontes-do-vault.md`; escolha judicial ainda indispensável, `./referencias/grill-pontos-controvertidos.md`, com as perguntas reunidas antes de redigir. Ausência de modelo suficiente segue `../../referencias/contrato-caso.md`, `## Sem modelo suficiente`; pesquise e redija na mesma tarefa, sem iniciar manutenção da biblioteca por rotina.
 
@@ -27,7 +27,7 @@ Referências condicionais:
 - Autos criminais: `../minutar-criminal/SKILL.md`.
 - Pedido de dano moral: `../orientacoes-judiciais/referencias/composicao-danos-morais.md`.
 - Instrução encerrada, julgamento no estado atual ou insuficiência probatória decisiva: `../../referencias/julgamento-prova-e-onus.md`.
-- Cálculo anexado: seção pertinente da matéria e `../pje-preparar/referencias/registro-e-fila.md`, `## Cálculos anexados e providência pós-assinatura`.
+- Cálculo anexado: seção pertinente da matéria e `../../referencias/contrato-caso.md`, `## Cálculos anexados e providência pós-assinatura`.
 
 ## Entregar
 

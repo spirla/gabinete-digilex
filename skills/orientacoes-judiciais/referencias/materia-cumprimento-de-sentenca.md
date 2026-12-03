@@ -4,7 +4,7 @@ Para localizar os modelos publicados, pesquise por tema e gênero no MOC `biblio
 
 ## Estado
 
-Existem `biblioteca-modelos/cumprimento-de-sentenca/`, `assessores-ia/CUMPRIMENTO DE SENTENÇA/` e gerador Node, com modelos nos gêneros `SENTENÇAS/`, `DECISÕES/` e `DESPACHOS/`. Consulte os arquivos e controles dos candidatos necessários, pelo alcance de busca de `../../pje-preparar/referencias/fontes-de-modelos.md`.
+Existem `biblioteca-modelos/cumprimento-de-sentenca/`, `assessores-ia/CUMPRIMENTO DE SENTENÇA/` e gerador Node, com modelos nos gêneros `SENTENÇAS/`, `DECISÕES/` e `DESPACHOS/`. Consulte os arquivos e controles dos candidatos necessários, pelo alcance de busca de `../../../referencias/fontes-de-modelos.md`.
 
 A sistemática mora em `biblioteca-modelos/cumprimento-de-sentenca/AGENTS.md`, que manda sobre o gerador e é a fonte única de: escopo da pasta, estrutura das peças, convenção de nome, famílias e ordem dos critérios de seleção, custas, honorários e prazos próprios da matéria, liberação de valores e controles de aprovação. Esta referência não os resume.
 

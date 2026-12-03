@@ -13,7 +13,7 @@ A regra que organiza tudo é uma só: **a fundamentação vem de modelo seu ou d
 - **Pesquisa** um tema, com citação conferida, e grava a pesquisa no acervo.
 - **Cuida dos modelos**: cria, altera, audita a prosa e mantém a biblioteca organizada por matéria.
 - **Coleta norma** na fonte oficial e guarda o texto no acervo.
-- **Opera o PJe** no Codex: abre a fila, coleta autos e minuta e salva o rascunho que você aprovou. Não assina, não publica e não movimenta processo.
+- **Fraciona os autos em PDF** antes de minutar ou revisar, sem alterar o arquivo original. A peça sai no chat, pronta para colar no PJe; o plugin não opera o sistema processual.
 - **Configura o gabinete** de quem acabou de instalar: dados do magistrado, acervo, modelos organizados e sem dados de partes.
 
 ## As skills
@@ -32,13 +32,12 @@ Cada uma dispara por linguagem natural e também se invoca direto pelo nome qual
 | `analisar-processo` | Panorama, prova, desfechos e riscos no chat; documento autônomo apenas quando pedido. |
 | `parecer` | Consulta pontual sai no chat; ofício, intimação e outra peça não decisória saem no chat, com Word só a pedido. |
 | `revisar-minuta` | Já existe minuta de assessor e o produto é a versão conferida e refinada, entregue no chat com os riscos materiais resumidos; Word só a pedido. |
-| `pje-preparar` | No Codex, abre a fila autenticada do PJe, coleta autos e minuta, coordena a revisão e mantém registro retomável; salva rascunho validado somente quando o pedido autorizar, sem assinar ou movimentar. |
 | `pesquisar-tema` | Pesquisa completa, citada e gravada numa única passagem; se houver modelo no pedido, continua nele. |
 | `auditar-modelos` | A régua de prosa mudou ou o acervo precisa de conferência: lê os geradores, entrega achados e corrige na fonte quando autorizado. |
 | `criar-modelo` | Cria ou mantém o modelo, gera apenas o alvo, confere e sincroniza. |
 | `preparar-audiencia` | Entrega no chat o mapa do caso e o roteiro de perguntas; Word só a pedido. |
 | `preparar-audiencia-rural` | Prepara audiência sobre trabalho rural e nocividade no meio rural: início material, categoria, benefício, modelos e perguntas individualizadas, no chat; Word só a pedido. |
-| `orientacoes-judiciais` | As orientações do magistrado: posição por matéria, regras dos modelos, fórmulas de sucumbência e de liberação de valores, fecho, autorizações no PJe e dados locais. As demais skills a acionam quando precisam de orientação de mérito ou de forma. |
+| `orientacoes-judiciais` | As orientações do magistrado: posição por matéria, regras dos modelos, fórmulas de sucumbência e de liberação de valores, fecho, cálculos anexados e dados locais. As demais skills a acionam quando precisam de orientação de mérito ou de forma. |
 
 ## O que ele garante
 
@@ -54,7 +53,7 @@ Cada uma dispara por linguagem natural e também se invoca direto pelo nome qual
 - Python 3 para os scripts do plugin.
 - A skill [`humanizer`](https://github.com/spirla/humanizar-digilex) instalada no mesmo assistente.
 - Os seus modelos, em Word ou em texto, numa pasta do seu computador. O plugin não traz modelos de ninguém.
-- Para a rotina do PJe: o Codex, com o PJe aberto e autenticado por você no navegador.
+- Para fracionar autos em PDF: [`uv`](https://docs.astral.sh/uv/), que baixa a biblioteca `pypdf` num ambiente temporário, ou a `pypdf` já instalada no Python.
 
 ## Instalação
 
@@ -122,7 +121,7 @@ A peça sai no chat, pronta para colar no PJe; o Word formatado sai quando você
 O plugin chega sem nome, cargo, vara nem cidade. Ele separa o método das orientações de quem julga:
 
 - **O método** é o plugin e vale para todos: como ler os autos, como escolher e adaptar o modelo, como levar uma dúvida ao magistrado.
-- **As orientações** são suas e ficam em `configuracao/orientacoes-judiciais/`, na raiz do seu gabinete: posição por matéria, fórmulas de sucumbência e de liberação de valores, fecho, autorizações no PJe e dados da vara. Essa pasta prevalece sobre a do pacote e não se perde quando o plugin é atualizado. As que vêm no pacote são exemplo; a configuração pergunta se você quer apagá-las ou revê-las.
+- **As orientações** são suas e ficam em `configuracao/orientacoes-judiciais/`, na raiz do seu gabinete: posição por matéria, fórmulas de sucumbência e de liberação de valores, fecho, cálculos anexados e dados da vara. Essa pasta prevalece sobre a do pacote e não se perde quando o plugin é atualizado. As que vêm no pacote são exemplo; a configuração pergunta se você quer apagá-las ou revê-las.
 - **O seu ambiente** fica no `AGENTS.md` ou `CLAUDE.md` da sua máquina: pastas, temporário e preferências de delegação.
 
 ## Modelos e delegação
@@ -164,7 +163,7 @@ Assessoria de gabinete de vara federal, com distribuições isoladas para Codex,
 
 Desde a versão 2.0.0, cada rotina usa somente as ações necessárias ao produto pedido. O padrão operacional está em `referencias/nucleo-do-gabinete.md`; os limites de adaptação do modelo estão em `referencias/voz-e-formato.md`, `## Preservação do texto do modelo`.
 
-As regras de trabalho moram em `referencias/nucleo-do-gabinete.md` e nas referências irmãs. Cada skill aponta para elas e não as reescreve. As orientações de mérito e de forma do magistrado (posição por matéria, fórmulas fixas, fecho, autorizações no PJe e dados locais) ficam à parte, na skill `orientacoes-judiciais`, em `skills/orientacoes-judiciais/SKILL.md`: quem instala o plugin edita ou apaga esse conteúdo, e o método funciona sem ele. Este README descreve a instalação e o mapa; ele também não repete regra.
+As regras de trabalho moram em `referencias/nucleo-do-gabinete.md` e nas referências irmãs. Cada skill aponta para elas e não as reescreve. As orientações de mérito e de forma do magistrado (posição por matéria, fórmulas fixas, fecho e dados locais) ficam à parte, na skill `orientacoes-judiciais`, em `skills/orientacoes-judiciais/SKILL.md`: quem instala o plugin edita ou apaga esse conteúdo, e o método funciona sem ele. Este README descreve a instalação e o mapa; ele também não repete regra.
 
 O corte entre as modalidades vizinhas está escrito na `description` de cada skill, e orienta o roteamento do assistente. Roteamento errado se corrige na `description`, não no corpo da skill.
 
@@ -222,7 +221,7 @@ Duas portas de entrada, e o produto é o mesmo pelas duas:
 - **Pedido em linguagem natural.** "Minuta a sentença desse MS", "dá uma conferida nessa minuta antes de eu assinar". O Codex escolhe a skill pela `description`. É o caminho normal.
 - **Invocação direta pelo nome qualificado.** `/gabinete:minutar`, `/gabinete:revisar-minuta` e as demais da tabela acima, quando se quer fixar a modalidade sem depender da escolha automática. O que vier depois do nome é o alvo.
 
-Os autos podem ser fornecidos ou coletados na interface autenticada. Para criar ou retomar uma conversa de processo, consulte diretamente `skills/pje-preparar/referencias/entrada-e-entrega.md`. Para análise, relatório prático, origem do modelo, proposta concreta e interação com o magistrado, consulte `referencias/contrato-caso.md`. A coleta técnica só abre `skills/pje-preparar/referencias/coleta-material.md` quando necessária; registro, verificação e execução não são estados equivalentes.
+Os autos chegam do magistrado; o plugin não opera o PJe. Autos em PDF são fracionados automaticamente em `minutar` e `revisar-minuta`, pela regra de `referencias/fracionamento-de-autos.md`. Para análise, relatório prático, origem do modelo, proposta concreta e interação com o magistrado, consulte `referencias/contrato-caso.md`.
 
 O padrão é uma tarefa e uma entrega. A skill correta é aplicada sem devolver um comando ao magistrado. A conversa deve bastar para julgar o caso e a proposta; os registros não substituem a explicação no chat. A peça judicial sai no chat; o Word formatado, a pedido. Consulta e relatório prático seguem `referencias/contrato-caso.md`; documento autônomo segue a modalidade pedida e `referencias/voz-e-formato.md`. HTML só se gera a pedido expresso.
 

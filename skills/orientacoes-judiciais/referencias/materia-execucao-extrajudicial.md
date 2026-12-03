@@ -4,7 +4,7 @@ Para localizar os modelos publicados, pesquise por tema e gênero no MOC `biblio
 
 ## Estado
 
-Existem `biblioteca-modelos/execucao-extrajudicial/`, `assessores-ia/EXECUÇÃO EXTRAJUDICIAL/` e gerador Node, com modelos nos gêneros `SENTENÇAS/`, `DECISÕES/` e `DESPACHOS/`. Consulte os arquivos e controles dos candidatos necessários, pelo alcance de busca de `../../pje-preparar/referencias/fontes-de-modelos.md`.
+Existem `biblioteca-modelos/execucao-extrajudicial/`, `assessores-ia/EXECUÇÃO EXTRAJUDICIAL/` e gerador Node, com modelos nos gêneros `SENTENÇAS/`, `DECISÕES/` e `DESPACHOS/`. Consulte os arquivos e controles dos candidatos necessários, pelo alcance de busca de `../../../referencias/fontes-de-modelos.md`.
 
 A sistemática mora em `biblioteca-modelos/execucao-extrajudicial/AGENTS.md`, que manda sobre o gerador e é a fonte única de: escopo da pasta, estrutura das peças por família, convenção de nome, famílias e critérios de seleção, custas, honorários e reexame próprios da matéria, liberação de valores e controles de aprovação. As famílias se organizam pelo fato processual ou pela ação, e não pelo diploma da garantia: a prescrição intercorrente, por exemplo, separa-se pelo prazo que o título atrai. Esta referência não os resume.
 

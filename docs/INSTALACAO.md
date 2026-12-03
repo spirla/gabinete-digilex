@@ -51,7 +51,7 @@ Agentes Claude/Codex/Cursor na nuvem clonam o repositório privado do acervo. A 
    claude plugin install gabinete-digilex@gabinete-digilex
    ```
    Se a sessão já tiver o repositório como workspace, leia também `AGENTS.md` e `CLAUDE.md` na raiz: eles apontam as skills em `plugin-gabinete/skills/`.
-3. Recursos só do Mac (PJe autenticado, SSD, OneDrive, PDFdivididor10, autos reais) ficam indisponíveis — ver `referencias/raiz-do-gabinete.md`.
+3. Recursos só do Mac (SSD, OneDrive, autos reais) ficam indisponíveis — ver `referencias/raiz-do-gabinete.md`.
 4. O checker na nuvem certifica a parte autocontida sem `--vault`. Para integrar o acervo do próprio clone:
    ```bash
    python3 plugin-gabinete/scripts/checar_plugin.py plugin-gabinete --vault .
@@ -73,5 +73,7 @@ Para gerar apenas alguns hosts, repita `--target` com `codex`, `claude`, `cursor
 Os scripts mantêm compatibilidade com Python 3.9. A suíte completa usa ambiente recente com as dependências de teste:
 
 ```bash
-cd scripts && uv run --python 3.13 --with pytest python -m pytest -q
+cd scripts && uv run --python 3.13 --with pytest --with pypdf python -m pytest -q
 ```
+
+O divisor de PDF (`scripts/fracionar_pdfs.py`) depende de `pypdf`. Com `uv`, ela vem num ambiente temporário a cada execução: `uv run --with pypdf python3 scripts/fracionar_pdfs.py ...`. Sem `uv`, use um Python que já tenha a biblioteca ou instale-a com `pip install --target` numa pasta temporária fora do vault, conforme `referencias/fracionamento-de-autos.md`. Não se cria `.venv` dentro do plugin.

@@ -18,9 +18,8 @@ A forma legada `02 - Magistratura/…` só faz sentido quando o diretório de tr
 
 Trate como ausente e continue com o que o repositório trouxer; não invente caminho local:
 
-- sessão autenticada do PJe no navegador (`pje-preparar`);
 - pasta temporária em volume local (SSD externo);
-- OneDrive, Gabinete/Secretaria espelhados e `PDFdivididor10` local;
+- OneDrive e Gabinete/Secretaria espelhados;
 - autos, inventários e peças em `Entregas/` (a pasta versiona só o `README.md`);
 - backups e worktrees no SSD.
 

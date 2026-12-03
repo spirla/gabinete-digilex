@@ -20,7 +20,7 @@ Cronologia, inventário e registros intermediários são auxiliares quando ajuda
 
 ## Leitura e atualização dos autos
 
-Na primeira minuta ou análise integral, a leitura dos autos relevantes é integral. Consulta pontual claramente delimitada usa leitura proporcional dos documentos que sustentam o ponto, sem transformar a pergunta em auditoria do processo inteiro.
+Na primeira minuta ou análise integral, a leitura dos autos relevantes é integral. Em `minutar` e `revisar-minuta`, os autos em PDF se leem pelas partes de `./fracionamento-de-autos.md`. Consulta pontual claramente delimitada usa leitura proporcional dos documentos que sustentam o ponto, sem transformar a pergunta em auditoria do processo inteiro.
 
 Em continuação posterior, a leitura é incremental: leia o que entrou ou mudou desde a passagem anterior e reaproveite o que permanece válido. Antes de fechar, reconfira na fonte toda premissa decisiva para desfecho, dispositivo, prazo, risco ou recomendação. Mudança material nos autos substitui a conclusão anterior; simples passagem do tempo não obriga recomeçar do zero.
 
@@ -28,7 +28,7 @@ Em continuação posterior, a leitura é incremental: leia o que entrou ou mudou
 
 Volume grande admite exploração mecânica para localizar documento, data, página e `Num.`. Ela pode ser feita com extração local ou pelo mecânico, conforme `## Delegação`. O resultado é inventário, nunca conclusão jurídica.
 
-A leitura principal reconfere na fonte todo fato capaz de sustentar desfecho, dispositivo, prazo, risco ou pergunta de audiência. Processo pequeno e PDF único não se fatiam: a coordenação custaria mais que a leitura.
+A leitura principal reconfere na fonte todo fato capaz de sustentar desfecho, dispositivo, prazo, risco ou pergunta de audiência. Nas demais modalidades, processo pequeno e PDF único não se fatiam: a coordenação custaria mais que a leitura.
 
 ## Delegação
 
@@ -39,8 +39,6 @@ São três papéis. O **redator** é o modelo da conversa principal: lê, redige
 Só a conversa principal delega, com no máximo dois delegados ativos; delegado não cria outro agente nem escala por conta própria. Modelo, esforço e ferramenta de cada papel estão em `./ambiente.md`; fixe-os em cada chamada. Instrução do usuário no ambiente prevalece sobre o padrão do adaptador. Onde o ambiente não oferecer delegação, faça tudo na conversa principal e leve a dúvida decisiva ao magistrado.
 
 O pedido ao delegado é autossuficiente: objetivo, caminhos absolutos, formato do retorno e limites de escrita. As regras jurídicas não viajam em resumo; quando o trabalho depende de uma delas, indique o arquivo e a seção. Ao advisor, diga qual é o ponto, por que ele muda o resultado e onde ele aparece no produto. Na extração de prova, exija que o mecânico distinga documento ausente dos autos de documento localizado que ele não conseguiu ler; essa falha técnica não prova insuficiência. Valoração, distribuição do ônus e consequência continuam na conversa principal, com `./julgamento-prova-e-onus.md` quando acionado. O retorno do delegado é material a conferir e não substitui a contextualização publicada na conversa do processo; todo fato que sustente desfecho, dispositivo, prazo ou pergunta de audiência se reconfere na fonte pela conversa principal. Complexidade superveniente ou falha material no trabalho mecânico volta ao redator, sem repetir o mesmo trabalho no mecânico.
-
-Na coordenação do lote PJe, os dois delegados podem apoiar a organização, sem obrigação de criá-los por rotina. Parsing e organização banal vão ao mecânico; coordenação que exija análise fica na conversa principal. Esse apoio recebe escopos locais distintos, não substitui as conversas próprias dos processos e não controla PJe, Chrome operacional ou locks do operador único. A contagem de elaboração efetiva segue `../skills/pje-preparar/referencias/controle-operacional.md`, `## Cadência de elaboração do lote`.
 
 ## Trava mecânica
 

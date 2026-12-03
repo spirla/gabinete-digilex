@@ -74,7 +74,7 @@ O engenheiro padrão para perícias de ambiente de trabalho é **Fransérgio Neg
 
 ## Conferência de cálculos e recálculo
 
-Quando houver cálculo previdenciário anexado e o refino alterar premissa capaz de mudar a conta — período reconhecido ou excluído, natureza comum ou especial, conversão, tempo total, carência, DER ou reafirmação, regra de aposentadoria, direito ao benefício ou RMI —, identifique a conta e as bases alteradas no relatório prático. Aplique `../../pje-preparar/referencias/registro-e-fila.md`, `## Cálculos anexados e providência pós-assinatura`, para o momento determinado pelo magistrado e a distinção entre decisão e apuração.
+Quando houver cálculo previdenciário anexado e o refino alterar premissa capaz de mudar a conta — período reconhecido ou excluído, natureza comum ou especial, conversão, tempo total, carência, DER ou reafirmação, regra de aposentadoria, direito ao benefício ou RMI —, identifique a conta e as bases alteradas no relatório prático. Aplique `../../../referencias/contrato-caso.md`, `## Cálculos anexados e providência pós-assinatura`, para o momento determinado pelo magistrado e a distinção entre decisão e apuração.
 
 Identifique a fonte e a data do cálculo anterior, as premissas ou períodos modificados e os efeitos que precisam ser conferidos: tempo total nos marcos relevantes, carência, DER e eventual reafirmação, regra aplicável, direito à concessão ou apenas à averbação e RMI quando afetada. Conta apoiada em premissa superada não é validada pelo refino. Se o próprio direito ou parâmetro decisório depender de cômputo ainda não comprovado, explicite a lacuna material antes de tratar a minuta como pronta; a apuração posterior não supre essa prova.
 
@@ -110,7 +110,7 @@ As famílias antes listadas aqui como lacunas (rural e híbrida, pensão por mor
 
 ## Inventário
 
-O acervo operacional fica em `assessores-ia/PREVIDENCIÁRIO/` (`SENTENÇAS/`, `DECISÕES/`, `DESPACHOS/`). As famílias estão no `AGENTS.md`; seleção e busca seguem `../../pje-preparar/referencias/fontes-de-modelos.md`.
+O acervo operacional fica em `assessores-ia/PREVIDENCIÁRIO/` (`SENTENÇAS/`, `DECISÕES/`, `DESPACHOS/`). As famílias estão no `AGENTS.md`; seleção e busca seguem `../../../referencias/fontes-de-modelos.md`.
 
 
 ### Roteamento e prova oral

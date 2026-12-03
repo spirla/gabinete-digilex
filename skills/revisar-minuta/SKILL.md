@@ -14,11 +14,11 @@ Aplique `../../referencias/nucleo-do-gabinete.md`. Faça o trabalho nesta conver
 
 ## Localizar e conferir
 
-Use a minuta, os autos e o modelo já disponíveis na tarefa ou na pasta do processo. Na revisão integral, leia os autos relevantes por inteiro; na retomada, aproveite a leitura válida, examine o que mudou e reconfira as premissas decisivas. Extraia texto e estrutura do DOCX recebido antes de compará-lo.
+Use a minuta, os autos e o modelo já disponíveis na tarefa ou na pasta do processo. Autos em PDF se fracionam antes da leitura, sem perguntar, pela regra de `../../referencias/fracionamento-de-autos.md`. Na revisão integral, leia os autos relevantes por inteiro; na retomada, aproveite a leitura válida, examine o que mudou e reconfira as premissas decisivas. Extraia texto e estrutura do DOCX recebido antes de compará-lo.
 
-Leia o Markdown integral do modelo padrão atual do magistrado aplicável ao caso, incluindo seus metadados, antes do cotejo da minuta. Use `hipotese`, `origem`, `aprovado`, `relatorio`, `caso_concreto` e, quando presente, `modelo` para conferir hipótese fática, rito, regime temporal, provas necessárias, variantes e limites de composição. Se partir do Word, leia as propriedades do modelo pelo procedimento `## Disponibilidade e leitura de DOCX` em `../pje-preparar/referencias/fontes-de-modelos.md` e confira o Markdown correspondente. Para confirmar a seleção e a origem, siga `../pje-preparar/referencias/fontes-de-modelos.md`, `## Seleção e busca suficientes`. A conclusão sobre o modelo e a contextualização no chat seguem `../../referencias/contrato-caso.md`.
+Leia o Markdown integral do modelo padrão atual do magistrado aplicável ao caso, incluindo seus metadados, antes do cotejo da minuta. Use `hipotese`, `origem`, `aprovado`, `relatorio`, `caso_concreto` e, quando presente, `modelo` para conferir hipótese fática, rito, regime temporal, provas necessárias, variantes e limites de composição. Se partir do Word, leia as propriedades do modelo pelo procedimento `## Disponibilidade e leitura de DOCX` em `../../referencias/fontes-de-modelos.md` e confira o Markdown correspondente. Para confirmar a seleção e a origem, siga `../../referencias/fontes-de-modelos.md`, `## Seleção e busca suficientes`. A conclusão sobre o modelo e a contextualização no chat seguem `../../referencias/contrato-caso.md`.
 
-Se faltar material indispensável, procure-o localmente e reúna apenas as faltas restantes numa solicitação. No fluxo PJe, a coleta cabe ao operador. Se o magistrado autorizar seguir só com a minuta, delimite a revisão e informe que fatos, documentos e `Num.` não foram conferidos nos autos.
+Se faltar material indispensável, procure-o localmente e reúna apenas as faltas restantes numa solicitação. Se o magistrado autorizar seguir só com a minuta, delimite a revisão e informe que fatos, documentos e `Num.` não foram conferidos nos autos.
 
 ## Adaptar ao caso
 
@@ -33,7 +33,7 @@ Abra as referências específicas quando incidirem:
 - Pedido de dano moral: `../orientacoes-judiciais/referencias/composicao-danos-morais.md`.
 - Instrução encerrada, julgamento no estado atual ou insuficiência probatória decisiva: `../../referencias/julgamento-prova-e-onus.md`.
 - Matéria previdenciária: `../orientacoes-judiciais/referencias/materia-previdenciario.md`.
-- Cálculo anexado: `../pje-preparar/referencias/registro-e-fila.md`, `## Cálculos anexados e providência pós-assinatura`, e a seção de cálculos da matéria.
+- Cálculo anexado: `../../referencias/contrato-caso.md`, `## Cálculos anexados e providência pós-assinatura`, e a seção de cálculos da matéria.
 
 Escolha judicial material ainda aberta segue `../../referencias/metodo-de-grill.md`; fonte ou documento essencial inacessível impede concluir apenas o ponto dependente. Resolva o restante e preserve as decisões já dadas. Oportunidade de melhorar a biblioteca segue o alcance definido em `../../referencias/refinamento-de-modelos.md`.
 

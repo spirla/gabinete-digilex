@@ -43,7 +43,6 @@ PALAVRA_DA_MODALIDADE = {
     "minutar-criminal": "dosimetria",
     "parecer": "parecer",
     "pesquisar-tema": "pesquisa",
-    "pje-preparar": "PJe",
     "preparar-audiencia": "audiência",
     "preparar-audiencia-rural": "rurais",
     "relatorio-processual": "relatório",
@@ -324,7 +323,9 @@ def _conferir_wrappers(wrappers: list[Path], problemas: list[str]) -> None:
             problemas.append(f"{pasta.name}: wrapper sem SKILL.md")
             continue
         texto = entrada.read_text(encoding="utf-8")
-        esperado = f"02 - Magistratura/plugin-gabinete/skills/{pasta.name}/SKILL.md"
+        # Os wrappers do vault conservam o prefixo `gabinete-`; as skills o perderam em 3.12.0.
+        nome = pasta.name[len("gabinete-"):] if pasta.name.startswith("gabinete-") else pasta.name
+        esperado = f"02 - Magistratura/plugin-gabinete/skills/{nome}/SKILL.md"
         if esperado not in texto:
             problemas.append(f"{pasta.name}: wrapper não aponta para a skill canônica")
         tem_impedimento = "impedimento real" in texto or "real impediment" in texto

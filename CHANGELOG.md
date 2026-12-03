@@ -1,5 +1,14 @@
 # Mudanças
 
+## 3.13.0 — 2026-12-03
+
+- Sai a skill `pje-preparar`, e com ela `pje_guard.py` e `case_material.py`, que só serviam à fila do PJe. O plugin deixa de operar o sistema processual: as peças continuam saindo no chat, prontas para colar. Saem também as autorizações no PJe das orientações judiciais, a coordenação do lote PJe e as remissões ao registro da fila.
+- A seleção e a busca de modelos passam a `referencias/fontes-de-modelos.md`, sem a seção da biblioteca do PJe. O tratamento dos cálculos anexados passa a `referencias/contrato-caso.md`, `## Cálculos anexados e providência pós-assinatura`; o momento da conta nova fica nas orientações gerais do magistrado.
+- `minutar` e `revisar-minuta` fracionam automaticamente os autos recebidos em PDF, pela regra única de `referencias/fracionamento-de-autos.md`: no máximo 10 partes, menos de 10 MB cada, PDF com menos de 100 páginas inteiro, leitura de todas as partes em ordem, conferência de cobertura e citação pela página do original. `minutar-criminal` herda a regra.
+- O divisor vem embutido em `scripts/fracionar_pdfs.py`, com teste, e ganha o modo `--manter-original`, que divide um só PDF sem mover a fonte. Roda com `uv run --with pypdf`, sem `.venv` no plugin.
+- `docs/avaliacao-segmentacao-pdf.md` recebe nota sobre a decisão; `referencias/orquestracao.md` deixa de dizer que PDF único não se fatia nessas duas skills.
+- `checar_plugin.py` volta a reconhecer os wrappers do vault, que conservam o prefixo `gabinete-`.
+
 ## 3.12.0 — 2026-12-03
 
 - As skills perdem o prefixo `gabinete-`, que repetia o nome do plugin no menu (`gabinete-digilex:gabinete-minutar`). Passam a `analisar-processo`, `assessor`, `auditar-modelos`, `coletar-norma`, `criar-modelo`, `escrever-prosa`, `minutar`, `minutar-criminal`, `parecer`, `pesquisar-tema`, `pje-preparar`, `preparar-audiencia`, `preparar-audiencia-rural`, `relatorio-processual` e `revisar-minuta`. `orientacoes-judiciais` continua igual.

@@ -8,7 +8,7 @@ Ordem de resolução:
 1. ``$GABINETE_ROOT`` se existir e for diretório;
 2. ``git rev-parse --show-toplevel`` quando o topo já contém ``plugin-gabinete/``;
 3. ancestral de ``plugin-gabinete/`` (este arquivo vive em ``plugin-gabinete/scripts/``);
-4. caminho gravado em ``~/.config/gabinete/raiz`` pela skill ``gabinete-configurar``.
+4. caminho gravado em ``~/.config/gabinete/raiz`` pela skill ``configurar-gabinete``.
 """
 from __future__ import annotations
 
@@ -77,7 +77,7 @@ def gabinete_root(inicio: Path | None = None) -> Path:
         return configurada
 
     raise FileNotFoundError(
-        "Não foi possível resolver a raiz do gabinete. Rode a skill gabinete-configurar, "
+        "Não foi possível resolver a raiz do gabinete. Rode a skill configurar-gabinete, "
         f"exporte GABINETE_ROOT ou grave o caminho em {ARQUIVO_DA_RAIZ}."
     )
 

@@ -18,26 +18,26 @@ A regra que organiza tudo é uma só: **a fundamentação vem de modelo seu ou d
 
 ## As skills
 
-Cada uma dispara por linguagem natural e também se invoca direto pelo nome qualificado — `/gabinete:gabinete-minutar`, por exemplo. Não há comandos de atalho: eles duplicavam a listagem e disputavam o gatilho com as próprias skills.
+Cada uma dispara por linguagem natural e também se invoca direto pelo nome qualificado — `/gabinete:minutar`, por exemplo. Não há comandos de atalho: eles duplicavam a listagem e disputavam o gatilho com as próprias skills.
 
 | Skill | Use quando |
 |---|---|
-| `gabinete-configurar` | Primeira instalação, troca de vara, de pasta ou de máquina, ou lote novo de modelos: registra nome, cargo e vara, forma o acervo do gabinete, organiza os modelos por matéria, retira dados de partes e processos e, a pedido, revisa os modelos em grill. |
-| `gabinete-assessor` | A dúvida é de acervo, de direito ou de processo e não é o produto fechado de nenhuma das outras: o que existe na matéria, o que já foi pesquisado, o que ficou decidido, como funciona um instituto, organizar material que já foi fornecido. |
-| `gabinete-coletar-norma` | Uma norma ainda não está no acervo; coleta, valida e retoma a tarefa jurídica sem nova ordem. |
-| `gabinete-minutar` | Os autos estão na mesa e o produto é uma peça; entrega no chat a peça pronta para o PJe, com Word só a pedido. |
-| `gabinete-minutar-criminal` | Os autos são criminais: camada sobre a anterior, com padrão de prova, lei penal no tempo, dosimetria, regime e determinações finais. |
-| `gabinete-escrever-prosa` | O trabalho é o texto: escrever, reescrever ou refinar a prosa própria. É a camada que as demais abrem para escrever. |
-| `gabinete-relatorio-processual` | Narrativa completa e pendências saem no chat; Word só a pedido. |
-| `gabinete-analisar-processo` | Panorama, prova, desfechos e riscos no chat; documento autônomo apenas quando pedido. |
-| `gabinete-parecer` | Consulta pontual sai no chat; ofício, intimação e outra peça não decisória saem no chat, com Word só a pedido. |
-| `gabinete-revisar-minuta` | Já existe minuta de assessor e o produto é a versão conferida e refinada, entregue no chat com os riscos materiais resumidos; Word só a pedido. |
-| `gabinete-pje-preparar` | No Codex, abre a fila autenticada do PJe, coleta autos e minuta, coordena a revisão e mantém registro retomável; salva rascunho validado somente quando o pedido autorizar, sem assinar ou movimentar. |
-| `gabinete-pesquisar-tema` | Pesquisa completa, citada e gravada numa única passagem; se houver modelo no pedido, continua nele. |
-| `gabinete-auditar-modelos` | A régua de prosa mudou ou o acervo precisa de conferência: lê os geradores, entrega achados e corrige na fonte quando autorizado. |
-| `gabinete-criar-modelo` | Cria ou mantém o modelo, gera apenas o alvo, confere e sincroniza. |
-| `gabinete-preparar-audiencia` | Entrega no chat o mapa do caso e o roteiro de perguntas; Word só a pedido. |
-| `gabinete-preparar-audiencia-rural` | Prepara audiência sobre trabalho rural e nocividade no meio rural: início material, categoria, benefício, modelos e perguntas individualizadas, no chat; Word só a pedido. |
+| `configurar-gabinete` | Primeira instalação, troca de vara, de pasta ou de máquina, ou lote novo de modelos: registra nome, cargo e vara, forma o acervo do gabinete, organiza os modelos por matéria, retira dados de partes e processos e, a pedido, revisa os modelos em grill. |
+| `assessor` | A dúvida é de acervo, de direito ou de processo e não é o produto fechado de nenhuma das outras: o que existe na matéria, o que já foi pesquisado, o que ficou decidido, como funciona um instituto, organizar material que já foi fornecido. |
+| `coletar-norma` | Uma norma ainda não está no acervo; coleta, valida e retoma a tarefa jurídica sem nova ordem. |
+| `minutar` | Os autos estão na mesa e o produto é uma peça; entrega no chat a peça pronta para o PJe, com Word só a pedido. |
+| `minutar-criminal` | Os autos são criminais: camada sobre a anterior, com padrão de prova, lei penal no tempo, dosimetria, regime e determinações finais. |
+| `escrever-prosa` | O trabalho é o texto: escrever, reescrever ou refinar a prosa própria. É a camada que as demais abrem para escrever. |
+| `relatorio-processual` | Narrativa completa e pendências saem no chat; Word só a pedido. |
+| `analisar-processo` | Panorama, prova, desfechos e riscos no chat; documento autônomo apenas quando pedido. |
+| `parecer` | Consulta pontual sai no chat; ofício, intimação e outra peça não decisória saem no chat, com Word só a pedido. |
+| `revisar-minuta` | Já existe minuta de assessor e o produto é a versão conferida e refinada, entregue no chat com os riscos materiais resumidos; Word só a pedido. |
+| `pje-preparar` | No Codex, abre a fila autenticada do PJe, coleta autos e minuta, coordena a revisão e mantém registro retomável; salva rascunho validado somente quando o pedido autorizar, sem assinar ou movimentar. |
+| `pesquisar-tema` | Pesquisa completa, citada e gravada numa única passagem; se houver modelo no pedido, continua nele. |
+| `auditar-modelos` | A régua de prosa mudou ou o acervo precisa de conferência: lê os geradores, entrega achados e corrige na fonte quando autorizado. |
+| `criar-modelo` | Cria ou mantém o modelo, gera apenas o alvo, confere e sincroniza. |
+| `preparar-audiencia` | Entrega no chat o mapa do caso e o roteiro de perguntas; Word só a pedido. |
+| `preparar-audiencia-rural` | Prepara audiência sobre trabalho rural e nocividade no meio rural: início material, categoria, benefício, modelos e perguntas individualizadas, no chat; Word só a pedido. |
 | `orientacoes-judiciais` | As orientações do magistrado: posição por matéria, regras dos modelos, fórmulas de sucumbência e de liberação de valores, fecho, autorizações no PJe e dados locais. As demais skills a acionam quando precisam de orientação de mérito ou de forma. |
 
 ## O que ele garante
@@ -89,7 +89,7 @@ Peça a configuração:
 
 > Configure o gabinete para mim. Meus modelos estão na pasta [caminho].
 
-A skill `gabinete-configurar` descobre sozinha o que a máquina mostra, inclusive onde estão os seus modelos, e pergunta só o resto, em caixas com opções para clicar ou preencher. Ela trabalha em sete etapas e para na que você pedir:
+A skill `configurar-gabinete` descobre sozinha o que a máquina mostra, inclusive onde estão os seus modelos, e pergunta só o resto, em caixas com opções para clicar ou preencher. Ela trabalha em sete etapas e para na que você pedir:
 
 1. **Levantamento** do que já existe na máquina.
 2. **Seus dados**: nome completo, cargo, vara, tribunal e local do fecho.
@@ -220,9 +220,9 @@ Os hashes determinísticos ficam em recibos externos ao pacote, para que o recib
 Duas portas de entrada, e o produto é o mesmo pelas duas:
 
 - **Pedido em linguagem natural.** "Minuta a sentença desse MS", "dá uma conferida nessa minuta antes de eu assinar". O Codex escolhe a skill pela `description`. É o caminho normal.
-- **Invocação direta pelo nome qualificado.** `/gabinete:gabinete-minutar`, `/gabinete:gabinete-revisar-minuta` e as demais da tabela acima, quando se quer fixar a modalidade sem depender da escolha automática. O que vier depois do nome é o alvo.
+- **Invocação direta pelo nome qualificado.** `/gabinete:minutar`, `/gabinete:revisar-minuta` e as demais da tabela acima, quando se quer fixar a modalidade sem depender da escolha automática. O que vier depois do nome é o alvo.
 
-Os autos podem ser fornecidos ou coletados na interface autenticada. Para criar ou retomar uma conversa de processo, consulte diretamente `skills/gabinete-pje-preparar/referencias/entrada-e-entrega.md`. Para análise, relatório prático, origem do modelo, proposta concreta e interação com o magistrado, consulte `referencias/contrato-caso.md`. A coleta técnica só abre `skills/gabinete-pje-preparar/referencias/coleta-material.md` quando necessária; registro, verificação e execução não são estados equivalentes.
+Os autos podem ser fornecidos ou coletados na interface autenticada. Para criar ou retomar uma conversa de processo, consulte diretamente `skills/pje-preparar/referencias/entrada-e-entrega.md`. Para análise, relatório prático, origem do modelo, proposta concreta e interação com o magistrado, consulte `referencias/contrato-caso.md`. A coleta técnica só abre `skills/pje-preparar/referencias/coleta-material.md` quando necessária; registro, verificação e execução não são estados equivalentes.
 
 O padrão é uma tarefa e uma entrega. A skill correta é aplicada sem devolver um comando ao magistrado. A conversa deve bastar para julgar o caso e a proposta; os registros não substituem a explicação no chat. A peça judicial sai no chat; o Word formatado, a pedido. Consulta e relatório prático seguem `referencias/contrato-caso.md`; documento autônomo segue a modalidade pedida e `referencias/voz-e-formato.md`. HTML só se gera a pedido expresso.
 

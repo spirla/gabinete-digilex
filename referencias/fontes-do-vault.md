@@ -8,7 +8,7 @@ Procure primeiro no acervo pertinente, confirme a fonte encontrada e complemente
 
 1. **Catálogos conferidos da matéria.** As pastas `biblioteca-modelos/<matéria>/pesquisas/` reúnem catálogos de julgados e arquivos de súmulas conferidas. Confira a entrada pertinente e seu registro de fonte; texto já conferido pode ser reutilizado, mas sua aplicação e atualidade exigem avaliação própria. Autorização de citação segue apenas a regra 8 de `./nucleo-do-gabinete.md`.
 2. **Pesquisas por tema.** Arquivos `pesquisa-*.md` registram fundamentos, divergências e pendências. Não trate `#a-verificar` ou hipótese de pesquisa como orientação validada.
-3. **Legislação.** `legislacao/` contém os diplomas coletados. Verifique redação aplicável e alterações; se faltar a norma necessária, confira a fonte oficial pela regra 2 do núcleo. `gabinete-coletar-norma` atende à coleta ou manutenção do acervo abrangida pelo pedido.
+3. **Legislação.** `legislacao/` contém os diplomas coletados. Verifique redação aplicável e alterações; se faltar a norma necessária, confira a fonte oficial pela regra 2 do núcleo. `coletar-norma` atende à coleta ou manutenção do acervo abrangida pelo pedido.
 4. **Jurisprudência.** `jurisprudencia/` é o acervo de referência do gabinete, incluindo fichas curadas e corpus DoD. `03 - Cartórios/jurisprudencia/` é acervo de estudo e só complementa a pesquisa quando pertinente ao tema; a natureza da nota deve ficar clara.
 5. **Doutrina pessoal.** `doutrina-pessoal/` registra posição do magistrado e remissões; não substitui texto normativo ou judicial.
 6. **Fonte externa oficial.** Portal do tribunal, texto legal, Diário Oficial ou órgão emissor competente. Consulte para suprir lacunas e verificar questões atuais, sem refazer pesquisa já suficiente no acervo.
@@ -55,7 +55,7 @@ Catálogos se consultam por entrada; comentários, pelo arquivo indicado no resu
 
 ## Controle de qualidade que já existe
 
-Use rotinas instaladas de conferência quando aplicáveis ao objeto e à matéria. `/conferir-modelo` pode ter escopo de mandado de segurança; confirme esse alcance antes de usá-la. `/blindar` e `/arguir` só entram se disponíveis e se o pedido comportar a revisão correspondente. Não transforme comando ausente em bloqueio nem acrescente painel de revisão por rotina. Na ausência de rotina compatível, confira diretamente fontes, estrutura, hipótese de uso e saídas conforme `gabinete-criar-modelo`.
+Use rotinas instaladas de conferência quando aplicáveis ao objeto e à matéria. `/conferir-modelo` pode ter escopo de mandado de segurança; confirme esse alcance antes de usá-la. `/blindar` e `/arguir` só entram se disponíveis e se o pedido comportar a revisão correspondente. Não transforme comando ausente em bloqueio nem acrescente painel de revisão por rotina. Na ausência de rotina compatível, confira diretamente fontes, estrutura, hipótese de uso e saídas conforme `criar-modelo`.
 
 ## Manutenção da biblioteca de modelos
 

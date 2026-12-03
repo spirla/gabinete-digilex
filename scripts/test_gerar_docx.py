@@ -101,7 +101,7 @@ def test_condicional_em_italico_bloqueia(sujo):
 def test_lead_in_em_negrito_nao_vira_condicional_editorial(negrito):
     """Casando asterisco único, o padrão também casava negrito. Análise e parecer passam por
     este mesmo script e usam lead-in em negrito como estrutura prescrita — a própria
-    `gabinete-parecer/SKILL.md` escreve `**Próximo ato.**` —, de modo que o falso positivo
+    `parecer/SKILL.md` escreve `**Próximo ato.**` —, de modo que o falso positivo
     barraria peça correta."""
     bloqueios, _ = validar(LIMPO + negrito)
     assert bloqueios == [], bloqueios

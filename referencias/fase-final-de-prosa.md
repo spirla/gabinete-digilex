@@ -4,7 +4,7 @@ As skills deste plugin que entregam texto encerram o trabalho por esta fase, sep
 
 ## Quando roda
 
-Depois do trabalho da skill e das conferências próprias do gênero, antes de entregar o texto ou gerar o Word pedido. Na peça decisória, só a sentença de mérito completa passa por ela, depois da `### Ordem separada de revisão após a redação` de `../skills/gabinete-escrever-prosa/SKILL.md`; despacho, decisão e sentença homologatória ou extintiva, não.
+Depois do trabalho da skill e das conferências próprias do gênero, antes de entregar o texto ou gerar o Word pedido. Na peça decisória, só a sentença de mérito completa passa por ela, depois da `### Ordem separada de revisão após a redação` de `../skills/escrever-prosa/SKILL.md`; despacho, decisão e sentença homologatória ou extintiva, não.
 
 ## Sobre o quê
 

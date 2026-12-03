@@ -19,4 +19,4 @@ Feche imediatamente cada aba ou janela do Chrome, caixa ou Área de Download, do
 
 Conversa de processo segue `./contrato-caso.md`: a explicação e a proposta ficam no chat; arquivos mantêm registro e o Word final serve à inserção autorizada. Documento autônomo expressamente pedido preserva o formato de sua skill e usa o adaptador `./ambiente.md`. Não publique autos ou peças em serviço externo. HTML só a pedido expresso, nunca no lugar do Word.
 
-Para gerar Word, leia `./voz-e-formato.md`; para captura/transferência Word→Chrome, leia `../skills/gabinete-pje-preparar/referencias/registro-e-fila.md`. Byte/hash e ZIP íntegro não provam conteúdo completo, formatação visual, recebimento ou execução no PJe. Mantenha prova de cada estado separada.
+Para gerar Word, leia `./voz-e-formato.md`; para captura/transferência Word→Chrome, leia `../skills/pje-preparar/referencias/registro-e-fila.md`. Byte/hash e ZIP íntegro não provam conteúdo completo, formatação visual, recebimento ou execução no PJe. Mantenha prova de cada estado separada.

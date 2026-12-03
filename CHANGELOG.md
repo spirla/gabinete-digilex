@@ -1,5 +1,10 @@
 # Mudanças
 
+## 3.12.0 — 2026-12-03
+
+- As skills perdem o prefixo `gabinete-`, que repetia o nome do plugin no menu (`gabinete-digilex:gabinete-minutar`). Passam a `analisar-processo`, `assessor`, `auditar-modelos`, `coletar-norma`, `criar-modelo`, `escrever-prosa`, `minutar`, `minutar-criminal`, `parecer`, `pesquisar-tema`, `pje-preparar`, `preparar-audiencia`, `preparar-audiencia-rural`, `relatorio-processual` e `revisar-minuta`. `orientacoes-judiciais` continua igual.
+- `gabinete-configurar` passa a `configurar-gabinete`, para não colidir com a configuração de outros plugins nos ambientes que não mostram o nome do plugin.
+
 ## 3.11.0 — 2026-12-02
 
 - O plugin passa a se chamar `gabinete-digilex`, no manifesto de cada ambiente, no marketplace e no repositório (`spirla/gabinete-digilex`). Os agentes do Claude Code passam a `gabinete-digilex:executor` e `gabinete-digilex:advisor`.

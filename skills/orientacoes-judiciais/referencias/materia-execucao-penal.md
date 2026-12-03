@@ -8,6 +8,6 @@ Matéria separada do criminal. Nomes: referência `materia-execucao-penal.md`, b
 
 A sistemática mora em `biblioteca-modelos/execucao-penal/AGENTS.md`, fonte única de competência, convenção de nome, regras de multa e prestação pecuniária, custas e aprovação. Esta referência não os resume.
 
-**O que fica fora daqui.** O processo de conhecimento, a homologação e a recusa do ANPP e a extinção do ANPP já publicada estão em `./materia-criminal.md`. Autos criminais seguem também `gabinete-minutar-criminal`.
+**O que fica fora daqui.** O processo de conhecimento, a homologação e a recusa do ANPP e a extinção do ANPP já publicada estão em `./materia-criminal.md`. Autos criminais seguem também `minutar-criminal`.
 
-Pedido de minuta segue `gabinete-minutar`: o modelo se escolhe pela `hipotese`. Confira antes a competência (em [CIDADE], a execução penal é da 1ª Vara Federal; o fechado e o semiaberto em estabelecimento estadual vão ao juízo estadual, Súmula 192 do STJ) e a lei da data do crime para a fração de progressão. Pesquisa de base: `biblioteca-modelos/criminal/pesquisas/pesquisa-execucao-penal-justica-federal-20261118.md`.
+Pedido de minuta segue `minutar`: o modelo se escolhe pela `hipotese`. Confira antes a competência (em [CIDADE], a execução penal é da 1ª Vara Federal; o fechado e o semiaberto em estabelecimento estadual vão ao juízo estadual, Súmula 192 do STJ) e a lei da data do crime para a fração de progressão. Pesquisa de base: `biblioteca-modelos/criminal/pesquisas/pesquisa-execucao-penal-justica-federal-20261118.md`.

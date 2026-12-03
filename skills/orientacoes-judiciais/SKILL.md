@@ -26,13 +26,13 @@ Ordem expressa mais recente do magistrado na conversa prevalece sobre o que est�
 
 No fluxo de minuta aberta no PJe sob CNJ, tarefa e tipo confirmados: **pedir para refinar autoriza revisar, inserir e salvar o conteúdo validado no editor do PJe; aprovar a minuta autoriza marcá-la como conferida na página de Assinaturas**. Não peça confirmação adicional para esses atos já abrangidos. Aprovação de uma opção isolada no grill resolve somente aquele ponto; a marcação exige aprovação do conteúdo resultante. A autorização acompanha o processo e o conteúdo pertinentes, respeita ressalva expressa de somente leitura e não abrange assinatura, publicação, expedição ou movimentação processual.
 
-- Não é necessário verificar a minuta no editor antes de pôr a aprovada: a substituição integral pelo conteúdo expressamente aprovado dispensa a extração e a comparação do texto anterior e seu backup, na forma de `../gabinete-pje-preparar/referencias/registro-e-fila.md`, `### Substituição integral expressamente aprovada`.
+- Não é necessário verificar a minuta no editor antes de pôr a aprovada: a substituição integral pelo conteúdo expressamente aprovado dispensa a extração e a comparação do texto anterior e seu backup, na forma de `../pje-preparar/referencias/registro-e-fila.md`, `### Substituição integral expressamente aprovada`.
 - Em todos os processos do perfil **Núcleo 4.0**, inclua **Cooperação Judiciária** junto com o conjunto completo dos demais movimentos concretos da decisão ou sentença.
 - Havendo cálculos anexados, o magistrado pedirá ao assessor, quando necessário, o **cálculo novo após a assinatura**. Preserve orientação específica posterior que ele der ao caso.
 
 ## Dados locais
 
-A skill `gabinete-configurar` preenche esta seção. Campo vazio se pergunta ao magistrado.
+A skill `configurar-gabinete` preenche esta seção. Campo vazio se pergunta ao magistrado.
 
 - Nome completo do magistrado:
 - Cargo:

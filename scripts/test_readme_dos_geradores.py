@@ -15,7 +15,7 @@ from bootstrap_materia import GERADOR_README
 RAIZ = Path(__file__).resolve().parent.parent
 VAULT = Path(os.environ.get("GABINETE_TEST_VAULT", str(RAIZ.parent.parent)))
 BIBLIOTECA = VAULT / "02 - Magistratura" / "biblioteca-modelos"
-SKILL = RAIZ / "skills" / "gabinete-criar-modelo" / "SKILL.md"
+SKILL = RAIZ / "skills" / "criar-modelo" / "SKILL.md"
 
 SECAO = "Por que `gerar.sh` não é o caminho padrão"
 
@@ -56,7 +56,7 @@ def test_o_readme_registra_por_que_gerar_sh_nao_e_o_padrao(materia):
     texto = TEXTOS[materia]()
     assert SECAO in texto, f"{materia}: falta a seção que registra o motivo"
     corpo = texto.split(SECAO, 1)[1].split("\n## ", 1)[0]
-    assert "gabinete-criar-modelo" in corpo, f"{materia}: o motivo não aponta a skill que recusa"
+    assert "criar-modelo" in corpo, f"{materia}: o motivo não aponta a skill que recusa"
     assert "veredito" in corpo, f"{materia}: falta explicar a conferência anterior ao espelho"
     if materia == "template-do-bootstrap":
         assert "passo 12" not in corpo

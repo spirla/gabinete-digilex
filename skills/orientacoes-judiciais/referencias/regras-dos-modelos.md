@@ -6,7 +6,7 @@ Vale a ordem expressa mais recente do magistrado sobre o tema. Registro de revis
 
 ## Metadados, origem e aprovação
 
-Todo modelo leva `hipotese`, `origem`, `aprovado` e `relatorio` na fonte de geração e no Markdown publicado; o procedimento está em `../../gabinete-criar-modelo/SKILL.md`. Orientação de uso, alternativa, limite e cautela de composição vão nesses metadados, fora da peça.
+Todo modelo leva `hipotese`, `origem`, `aprovado` e `relatorio` na fonte de geração e no Markdown publicado; o procedimento está em `../../criar-modelo/SKILL.md`. Orientação de uso, alternativa, limite e cautela de composição vão nesses metadados, fora da peça.
 
 Modelo novo sem documento da Vara nasce com `origem: 'sem-documento'` e `aprovado: false`. Exceção: o ato comum novo, escrito só com a lei, nasce aprovado. A aprovação de um conjunto identifica os arquivos daquele momento e não alcança modelos futuros.
 
@@ -126,13 +126,13 @@ Modelo cujo comando libera valores já traz a cláusula; suprimido o comando na 
 
 | Tema | Fonte |
 |---|---|
-| Redação, caso concreto, citação de prova | `../../gabinete-escrever-prosa/SKILL.md` |
+| Redação, caso concreto, citação de prova | `../../escrever-prosa/SKILL.md` |
 | Cobertura e fechamento do relatório | `../../../referencias/relatorio-descritivo.md` |
 | Ordem de análise no caso concreto | `../../../referencias/caso-concreto-modelos.md` |
 | Prova, ônus e prova técnica | `../../../referencias/julgamento-prova-e-onus.md` |
 | Diligências, pesquisas e constrições na execução | `./iniciativa-credor-execucao.md` |
 | Preservação do texto do modelo e formato do Word entregue | `../../../referencias/voz-e-formato.md` |
-| Criação, geração, conferência e metadados | `../../gabinete-criar-modelo/SKILL.md` |
+| Criação, geração, conferência e metadados | `../../criar-modelo/SKILL.md` |
 | Publicação, sincronização e MOC | `../../../referencias/fontes-do-vault.md`, `## Manutenção da biblioteca de modelos` |
 | Nomes, gêneros e destinos | `biblioteca-modelos/AGENTS.md`, `## Publicação e nomes` |
 | O que é próprio de cada matéria | a referência de uso da matéria, listada em `../../../referencias/mapa-de-materias.md`, e o `AGENTS.md` da pasta da matéria na biblioteca (manutenção) |

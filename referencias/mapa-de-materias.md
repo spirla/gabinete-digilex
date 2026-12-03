@@ -2,7 +2,7 @@
 
 Oito matérias, oito referências e três gêneros de publicação: `SENTENÇAS/`, `DECISÕES/` e `DESPACHOS/`. Este arquivo diz qual referência abrir; a existência e o conteúdo atual de cada gênero são lidos do diretório, sem fotografia histórica de quantidades.
 
-Consulte a referência da matéria quando o pedido depender de seu rito, acervo ou modelo. Ela define as distinções locais; as referências transversais entram pelo problema concreto. Fonte exata já disponível pode ser aberta diretamente. O alcance da seleção e da busca está em `../skills/gabinete-pje-preparar/referencias/fontes-de-modelos.md`.
+Consulte a referência da matéria quando o pedido depender de seu rito, acervo ou modelo. Ela define as distinções locais; as referências transversais entram pelo problema concreto. Fonte exata já disponível pode ser aberta diretamente. O alcance da seleção e da busca está em `../skills/pje-preparar/referencias/fontes-de-modelos.md`.
 
 | Matéria | Referência | Pasta de modelos | Pasta do assessor |
 |---|---|---|---|
@@ -33,9 +33,9 @@ A pasta do assessor usa o nome em MAIÚSCULAS, com acento e espaço, como já fa
 
 ## Cobertura e matéria nova
 
-As oito matérias atuais têm pasta e gerador; cada um dos três gêneros de publicação pode estar vazio ou ter cobertura parcial. O bootstrap cria apenas pastas e estrutura preparatória: nenhum modelo, esqueleto de fundamentação ou texto jurídico nasce automaticamente. O conteúdo entra depois, por decisão do magistrado e pelo fluxo de `gabinete-criar-modelo`.
+As oito matérias atuais têm pasta e gerador; cada um dos três gêneros de publicação pode estar vazio ou ter cobertura parcial. O bootstrap cria apenas pastas e estrutura preparatória: nenhum modelo, esqueleto de fundamentação ou texto jurídico nasce automaticamente. O conteúdo entra depois, por decisão do magistrado e pelo fluxo de `criar-modelo`.
 
-As oito matérias têm estrutura própria. O estado atual de cada modelo se lê nos arquivos e no controle de aprovação, sem presumir acervo vazio por registro histórico. No criminal, a aprovação expressa dos arquivos ativos está registrada na lista nominal da matéria, sem abranger modelos futuros. Novos conteúdos seguem `gabinete-criar-modelo`, sem repetir as decisões de abertura.
+As oito matérias têm estrutura própria. O estado atual de cada modelo se lê nos arquivos e no controle de aprovação, sem presumir acervo vazio por registro histórico. No criminal, a aprovação expressa dos arquivos ativos está registrada na lista nominal da matéria, sem abranger modelos futuros. Novos conteúdos seguem `criar-modelo`, sem repetir as decisões de abertura.
 
 ## Para abrir matéria nova
 

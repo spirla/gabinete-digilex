@@ -16,7 +16,7 @@ O pedido atual do magistrado, inclusive o escopo de escrita ou de somente leitur
 
 Autoria, tese, juízo e assinatura permanecem do magistrado. Texto produzido pelo gabinete é proposta até que ele o assuma. Aprovação de uso não equivale a revisão técnica, e correção técnica não amplia por si a autorização para editar a biblioteca.
 
-O alcance de cada pedido no fluxo de minuta aberta no PJe (refinar, aprovar) está em `../skills/orientacoes-judiciais/SKILL.md`, `## Autorizações no PJe`; sem ela, pergunte ao magistrado o que o pedido autoriza antes de inserir, salvar ou marcar a minuta. Nenhuma autorização abrange assinatura, publicação, expedição ou movimentação processual. O operador único executa e verifica os atos conforme `../skills/gabinete-pje-preparar/referencias/registro-e-fila.md`; as conversas de processo lhe encaminham a decisão e o conteúdo validado.
+O alcance de cada pedido no fluxo de minuta aberta no PJe (refinar, aprovar) está em `../skills/orientacoes-judiciais/SKILL.md`, `## Autorizações no PJe`; sem ela, pergunte ao magistrado o que o pedido autoriza antes de inserir, salvar ou marcar a minuta. Nenhuma autorização abrange assinatura, publicação, expedição ou movimentação processual. O operador único executa e verifica os atos conforme `../skills/pje-preparar/referencias/registro-e-fila.md`; as conversas de processo lhe encaminham a decisão e o conteúdo validado.
 
 A ordem de leitura é única e proporcional: pedido e autorizações atuais; este núcleo; referência da matéria, quando o pedido depender de rito ou acervo; skill do produto; apenas as referências transversais acionadas por uma necessidade concreta. Não se abrem por rotina voz, modelo, roteiro, grill ou formato de Word para consulta que termina no chat.
 
@@ -66,7 +66,7 @@ Bloco material padronizado de uma matéria, quando houver, segue a orientação 
 
 ### 2. Norma conferida antes do uso
 
-Confira o texto oficial e a redação temporal aplicável antes de usar a norma como fundamento. Reaproveite o texto do acervo quando suficiente e atualizado; se faltar, consulte diretamente a fonte oficial e registre a referência no material de trabalho. Arquivar o diploma no vault não é pré-requisito para concluir minuta, revisão ou consulta. Use `gabinete-coletar-norma` quando o pedido abranger coleta ou manutenção do acervo; não abra cadastro, parser ou nota separada por rotina. Falta de fonte decisiva segue a regra 7.
+Confira o texto oficial e a redação temporal aplicável antes de usar a norma como fundamento. Reaproveite o texto do acervo quando suficiente e atualizado; se faltar, consulte diretamente a fonte oficial e registre a referência no material de trabalho. Arquivar o diploma no vault não é pré-requisito para concluir minuta, revisão ou consulta. Use `coletar-norma` quando o pedido abranger coleta ou manutenção do acervo; não abra cadastro, parser ou nota separada por rotina. Falta de fonte decisiva segue a regra 7.
 
 ### 3. Alegação não é fato provado
 
@@ -131,7 +131,7 @@ Regra e cláusulas em `../skills/orientacoes-judiciais/referencias/regras-dos-mo
 Aplique somente os itens pertinentes ao produto: modelo e preenchimento incidem quando houver modelo; relatório quando houver narrativa descritiva; pacote Word quando a entrega for DOCX. São critérios do resultado, conferidos durante o trabalho, sem passagem adicional sobre o que já foi conferido. Falhando item aplicável, corrija ou delimite o impedimento correspondente.
 
 1. A modalidade pedida foi respeitada e não se converteu em outra.
-2. Cada modelo ou trecho aproveitado foi consultado direto no arquivo e sua hipótese é compatível; faltas foram supridas por pesquisa conferida. O alcance da busca segue `../skills/gabinete-pje-preparar/referencias/fontes-de-modelos.md`.
+2. Cada modelo ou trecho aproveitado foi consultado direto no arquivo e sua hipótese é compatível; faltas foram supridas por pesquisa conferida. O alcance da busca segue `../skills/pje-preparar/referencias/fontes-de-modelos.md`.
 3. Todos os documentos relevantes dos autos foram lidos.
 4. Modelos, trechos e pesquisa usados são compatíveis com o caso; a composição enfrenta todos os pedidos, sem duplicação ou contradição. Havendo dano moral, aplique `../skills/orientacoes-judiciais/referencias/composicao-danos-morais.md`.
 5. As distinções que decidem o modelo na matéria não foram confundidas.
@@ -143,7 +143,7 @@ Aplique somente os itens pertinentes ao produto: modelo e preenchimento incidem 
 11. As fórmulas de fechamento do relatório seguem `./relatorio-descritivo.md`.
 12. O texto compatível foi preservado; adaptações da fundamentação se limitam ao necessário e têm fonte conferida.
 13. Só a hipótese aplicável foi conservada.
-14. Fundamentação, caso concreto e dispositivo são coerentes entre si. A prosa própria do caso concreto satisfaz `../skills/gabinete-escrever-prosa/SKILL.md`, `## Redigir e conferir o caso concreto`, antes da entrega.
+14. Fundamentação, caso concreto e dispositivo são coerentes entre si. A prosa própria do caso concreto satisfaz `../skills/escrever-prosa/SKILL.md`, `## Redigir e conferir o caso concreto`, antes da entrega.
 15. A saída contém somente o produto final pedido, sem repetição de conteúdo, etiquetas de origem ou apêndice automático de opiniões.
 16. Havendo Word, o arquivo final é um DOCX válido, abre corretamente e preserva a formatação de `./voz-e-formato.md`.
 17. Gratuidade, custas e honorários seguem as fórmulas cabíveis da regra 13 e o regime do caso.

@@ -20,7 +20,7 @@ Os metadados indicam condições de uso e fatos, provas ou teses que exigem exam
 
 Ao aplicar o modelo, confira o exame dos pontos em que houver divergência material, prova relevante em sentido contrário, particularidade normativa ou consequência ainda não resolvida, e complemente-o só se for insuficiente. Integre a resposta ao argumento correspondente, com a extensão necessária para torná-lo completo. Questões distintas podem exigir parágrafos próprios; argumentos equivalentes devem ser reunidos. A extensão resulta desse trabalho, sem meta de páginas, palavras ou número de parágrafos.
 
-A composição e a conferência editorial do caso concreto seguem `../skills/gabinete-escrever-prosa/SKILL.md`, `## Redigir e conferir o caso concreto`, inclusive o padrão de linguagem jurídica simples e didática, a precisão dos termos técnicos e a explicitação das conexões probatórias e da aplicação do direito.
+A composição e a conferência editorial do caso concreto seguem `../skills/escrever-prosa/SKILL.md`, `## Redigir e conferir o caso concreto`, inclusive o padrão de linguagem jurídica simples e didática, a precisão dos termos técnicos e a explicitação das conexões probatórias e da aplicação do direito.
 
 ## Complementação e escolhas abertas
 

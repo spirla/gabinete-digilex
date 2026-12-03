@@ -211,8 +211,8 @@ def test_agents_md_roteia_para_as_skills_e_nao_repete_o_nucleo(tmp_path):
     criar(vault, "criminal", "CRIMINAL")
     texto = (vault / "02 - Magistratura" / "assessores-ia" / "CRIMINAL"
              / "AGENTS.md").read_text(encoding="utf-8")
-    assert "gabinete-minutar" in texto
-    assert "gabinete-criar-modelo" in texto
+    assert "minutar" in texto
+    assert "criar-modelo" in texto
     assert "../../plugin-gabinete/referencias/nucleo-do-gabinete.md" in texto
 
 

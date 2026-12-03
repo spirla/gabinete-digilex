@@ -22,30 +22,30 @@ FASE_FINAL = REFERENCIAS / "fase-final-de-prosa.md"
 NUCLEO = REFERENCIAS / "nucleo-do-gabinete.md"
 JULGAMENTO_PROVA = REFERENCIAS / "julgamento-prova-e-onus.md"
 METODO_GRILL = REFERENCIAS / "metodo-de-grill.md"
-COLETAR = SKILLS / "gabinete-coletar-norma" / "SKILL.md"
-ANALISAR = SKILLS / "gabinete-analisar-processo" / "SKILL.md"
-MINUTAR = SKILLS / "gabinete-minutar" / "SKILL.md"
-PARECER = SKILLS / "gabinete-parecer" / "SKILL.md"
-RELATORIO = SKILLS / "gabinete-relatorio-processual" / "SKILL.md"
-REVISAR = SKILLS / "gabinete-revisar-minuta" / "SKILL.md"
-ASSESSOR = SKILLS / "gabinete-assessor" / "SKILL.md"
-CRIAR = SKILLS / "gabinete-criar-modelo" / "SKILL.md"
-PESQUISAR = SKILLS / "gabinete-pesquisar-tema" / "SKILL.md"
-AUDIENCIA = SKILLS / "gabinete-preparar-audiencia" / "SKILL.md"
-AUDIENCIA_RURAL = SKILLS / "gabinete-preparar-audiencia-rural" / "SKILL.md"
-AUDITAR = SKILLS / "gabinete-auditar-modelos" / "SKILL.md"
-PROSA = SKILLS / "gabinete-escrever-prosa" / "SKILL.md"
-CRIMINAL = SKILLS / "gabinete-minutar-criminal" / "SKILL.md"
-PJE = SKILLS / "gabinete-pje-preparar" / "SKILL.md"
-GRILL_MINUTA = SKILLS / "gabinete-minutar" / "referencias" / "grill-pontos-controvertidos.md"
-PJE_REGISTRO = SKILLS / "gabinete-pje-preparar" / "referencias" / "registro-e-fila.md"
+COLETAR = SKILLS / "coletar-norma" / "SKILL.md"
+ANALISAR = SKILLS / "analisar-processo" / "SKILL.md"
+MINUTAR = SKILLS / "minutar" / "SKILL.md"
+PARECER = SKILLS / "parecer" / "SKILL.md"
+RELATORIO = SKILLS / "relatorio-processual" / "SKILL.md"
+REVISAR = SKILLS / "revisar-minuta" / "SKILL.md"
+ASSESSOR = SKILLS / "assessor" / "SKILL.md"
+CRIAR = SKILLS / "criar-modelo" / "SKILL.md"
+PESQUISAR = SKILLS / "pesquisar-tema" / "SKILL.md"
+AUDIENCIA = SKILLS / "preparar-audiencia" / "SKILL.md"
+AUDIENCIA_RURAL = SKILLS / "preparar-audiencia-rural" / "SKILL.md"
+AUDITAR = SKILLS / "auditar-modelos" / "SKILL.md"
+PROSA = SKILLS / "escrever-prosa" / "SKILL.md"
+CRIMINAL = SKILLS / "minutar-criminal" / "SKILL.md"
+PJE = SKILLS / "pje-preparar" / "SKILL.md"
+GRILL_MINUTA = SKILLS / "minutar" / "referencias" / "grill-pontos-controvertidos.md"
+PJE_REGISTRO = SKILLS / "pje-preparar" / "referencias" / "registro-e-fila.md"
 CONTRATO = REFERENCIAS / "contrato-caso.md"
-COLETA_PJE = SKILLS / "gabinete-pje-preparar" / "referencias" / "coleta-material.md"
-ENTRADA_PJE = SKILLS / "gabinete-pje-preparar" / "referencias" / "entrada-e-entrega.md"
-DOSIMETRIA = SKILLS / "gabinete-minutar-criminal" / "referencias" / "dosimetria.md"
-ARGUMENTO = SKILLS / "gabinete-escrever-prosa" / "referencias" / "argumento.md"
-CITACAO = SKILLS / "gabinete-escrever-prosa" / "referencias" / "citacao-de-prova.md"
-FRASE = SKILLS / "gabinete-escrever-prosa" / "referencias" / "frase.md"
+COLETA_PJE = SKILLS / "pje-preparar" / "referencias" / "coleta-material.md"
+ENTRADA_PJE = SKILLS / "pje-preparar" / "referencias" / "entrada-e-entrega.md"
+DOSIMETRIA = SKILLS / "minutar-criminal" / "referencias" / "dosimetria.md"
+ARGUMENTO = SKILLS / "escrever-prosa" / "referencias" / "argumento.md"
+CITACAO = SKILLS / "escrever-prosa" / "referencias" / "citacao-de-prova.md"
+FRASE = SKILLS / "escrever-prosa" / "referencias" / "frase.md"
 ORQUESTRACAO = REFERENCIAS / "orquestracao.md"
 MAPA_MATERIAS = REFERENCIAS / "mapa-de-materias.md"
 README = RAIZ / "README.md"
@@ -199,7 +199,7 @@ def test_regra_tem_escopo_civil_e_nao_e_importada_para_o_criminal():
     corpo = secao(JULGAMENTO_PROVA, "## Limites")
     assert "julgamento civil" in corpo
     assert "processo penal" in corpo
-    assert "gabinete-minutar-criminal" in corpo
+    assert "minutar-criminal" in corpo
 
 
 def test_minutar_revisar_nucleo_e_advisor_apontam_para_a_referencia_canonica():
@@ -234,14 +234,14 @@ def test_descriptions_distinguem_peca_decisoria_e_nao_decisoria():
 
 
 def test_o_despacho_de_mero_expediente_tem_dono_nas_duas_pontas():
-    assert "Peça não decisória sem modelo vai para gabinete-parecer" in frontmatter(MINUTAR)
+    assert "Peça não decisória sem modelo vai para parecer" in frontmatter(MINUTAR)
     assert "peça não decisória sem modelo" in frontmatter(PARECER)
 
 
 def test_a_peca_que_julga_continua_na_minutar_mesmo_sem_modelo():
     assert "sentença, decisão, despacho decisório" in frontmatter(MINUTAR)
     assert "com ou sem modelo exato" in frontmatter(MINUTAR)
-    assert "sentença, decisão e despacho decisório vão para gabinete-minutar" in frontmatter(PARECER).lower()
+    assert "sentença, decisão e despacho decisório vão para minutar" in frontmatter(PARECER).lower()
     assert "sem modelo" in frontmatter(PARECER)
 
 
@@ -302,7 +302,7 @@ def test_o_arquivo_final_contem_somente_a_peca():
     (PROSA, ARGUMENTO),
     (REVISAR, FONTES),
     (REVISAR, METODO_GRILL),
-    (REVISAR, SKILLS / "gabinete-pje-preparar" / "referencias" / "fontes-de-modelos.md"),
+    (REVISAR, SKILLS / "pje-preparar" / "referencias" / "fontes-de-modelos.md"),
     (MINUTAR, VOZ),
     (MINUTAR, CONTRATO),
     (CRIMINAL, MINUTAR),
@@ -443,21 +443,21 @@ def test_parecer_distingue_chat_de_peca_em_word():
 def test_pesquisa_e_coleta_retomam_o_fluxo_sem_novo_comando():
     assert "retoma automaticamente" in frontmatter(COLETAR)
     assert "retome automaticamente" in ler(COLETAR)
-    assert "continua em gabinete-criar-modelo na mesma tarefa" in frontmatter(PESQUISAR)
+    assert "continua em criar-modelo na mesma tarefa" in frontmatter(PESQUISAR)
     assert "não gera entrega intermediária" in ler(PESQUISAR)
 
 
 def test_a_auditoria_corta_com_as_tres_vizinhas_que_tambem_mexem_em_texto():
     """Sem esse corte, "melhora a prosa desse modelo" tem três candidatas e a rota vira sorteio."""
     descricao = frontmatter(AUDITAR)
-    assert "gabinete-escrever-prosa" in descricao and "gabinete-criar-modelo" in descricao
-    assert "gabinete-revisar-minuta" in descricao
+    assert "escrever-prosa" in descricao and "criar-modelo" in descricao
+    assert "revisar-minuta" in descricao
 
 
 def test_a_auditoria_ataca_o_gerador_e_a_prosa_continua_sendo_a_regua():
     corpo = AUDITAR.read_text(encoding="utf-8")
     assert "_gerador" in corpo
-    assert "../gabinete-escrever-prosa/SKILL.md" in corpo
+    assert "../escrever-prosa/SKILL.md" in corpo
     assert "auditar_prosa.py" in corpo
 
 
@@ -702,7 +702,7 @@ def test_nucleo_fixa_formulas_de_sucumbencia_e_clausula_de_valores():
 
 
 def test_minutar_le_hipotese_do_modelo():
-    corpo = ler(SKILLS / "gabinete-minutar" / "SKILL.md")
+    corpo = ler(SKILLS / "minutar" / "SKILL.md")
     assert "`hipotese`" in corpo
 
 
@@ -714,7 +714,7 @@ def test_erro_de_ferramenta_nao_autoriza_mudar_dado_correto():
 
 # Rotas editoriais: conferem acesso à regra, não qualidade da redação produzida.
 SECAO_COMPOSICAO = "## Redigir e conferir o caso concreto"
-LEITURA_MODELOS = SKILLS / "gabinete-auditar-modelos" / "referencias" / "leitura-material.md"
+LEITURA_MODELOS = SKILLS / "auditar-modelos" / "referencias" / "leitura-material.md"
 
 
 @pytest.mark.parametrize("origem", [MINUTAR, REVISAR, CRIAR, LEITURA_MODELOS, VOZ, NUCLEO, CONTRATO])

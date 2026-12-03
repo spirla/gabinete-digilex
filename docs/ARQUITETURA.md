@@ -31,7 +31,7 @@ Entre skills: `../<outra-skill>/SKILL.md`.
 
 ## Camadas que se somam
 
-Duas skills não competem quando uma é camada da outra. `gabinete-minutar-criminal` não substitui `gabinete-minutar`: acrescenta o que a matéria penal tem de próprio. `gabinete-escrever-prosa` não substitui nenhuma: é a camada que as demais abrem quando vão escrever. Sua seção `## Redigir e conferir o caso concreto` contém a composição e a passagem editorial; as referências subordinadas detalham o argumento, a citação e a calibração da voz. Minutar, revisar, criar e auditar modelos apontam diretamente para essa seção no momento da escrita ou conferência.
+Duas skills não competem quando uma é camada da outra. `minutar-criminal` não substitui `minutar`: acrescenta o que a matéria penal tem de próprio. `escrever-prosa` não substitui nenhuma: é a camada que as demais abrem quando vão escrever. Sua seção `## Redigir e conferir o caso concreto` contém a composição e a passagem editorial; as referências subordinadas detalham o argumento, a citação e a calibração da voz. Minutar, revisar, criar e auditar modelos apontam diretamente para essa seção no momento da escrita ou conferência.
 
 A camada se declara na primeira seção da skill, com o caminho da skill-base, para que o percurso geral seja lido antes.
 
@@ -49,7 +49,7 @@ O corpo do trabalhador não carrega regra jurídica: a conversa principal, que t
 
 `gerar_html.py` existe para pré-visualização a pedido expresso, fora do fluxo das skills.
 
-`auditar_prosa.py` é a varredura mecânica da prosa dos geradores de modelos, usada por `gabinete-auditar-modelos`. Ele lê código e não escreve nada; sai com 1 quando encontra veto de léxico.
+`auditar_prosa.py` é a varredura mecânica da prosa dos geradores de modelos, usada por `auditar-modelos`. Ele lê código e não escreve nada; sai com 1 quando encontra veto de léxico.
 
 `checar_plugin.py` confere o pacote materializado. Testes, construtor, inventário e documentação de desenvolvimento permanecem somente na fonte e não integram o runtime.
 

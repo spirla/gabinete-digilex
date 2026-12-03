@@ -46,6 +46,6 @@ O grill não é obrigatório. Há pergunta judicial somente quando, mesmo após 
 
 ## Limites
 
-Esta é uma regra para julgamento civil e para ritos que adotem a mesma distribuição, sempre subordinada à norma especial e à decisão processual já proferida. Não a transporte indiscriminadamente para fase instrutória aberta, tutela provisória, mandado de segurança em que a prova pré-constituída tenha tratamento próprio, processo penal ou outro rito com standard e distribuição distintos. Autos criminais seguem `../skills/gabinete-minutar-criminal/SKILL.md` e a legislação penal e processual penal aplicável.
+Esta é uma regra para julgamento civil e para ritos que adotem a mesma distribuição, sempre subordinada à norma especial e à decisão processual já proferida. Não a transporte indiscriminadamente para fase instrutória aberta, tutela provisória, mandado de segurança em que a prova pré-constituída tenha tratamento próprio, processo penal ou outro rito com standard e distribuição distintos. Autos criminais seguem `../skills/minutar-criminal/SKILL.md` e a legislação penal e processual penal aplicável.
 
 Fonte oficial conferida em 28/09/2026: [Código de Processo Civil, arts. 10, 369 a 373, 473, 477, 479 e 480](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm). O texto verbatim coletado no vault está em `legislacao/processual-civil/lei-13105-2015-codigo-processo-civil.md`.

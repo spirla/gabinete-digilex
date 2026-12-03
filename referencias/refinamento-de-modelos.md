@@ -14,6 +14,6 @@ Sugestão não autoriza edição. Aprovação de melhoria reutilizável não mud
 
 Todo acréscimo ou refinamento deve se integrar à lógica, à sequência e à cadência do modelo inteiro. Leia o texto completo antes da intervenção e releia a versão resultante. Insira a informação no ponto em que ela completa o raciocínio ou a providência, fundindo-a ao trecho existente quando couber. Não acrescente frases soltas, repetição de fatos ou antecipação de comandos apenas para uniformizar aberturas. Preserve o texto que já cumpre sua função. Essa orientação vale para todos os modelos, inclusive os de gratuidade e os que determinam providências.
 
-Siga `../skills/gabinete-criar-modelo/SKILL.md`: reconcilie edições manuais e concorrentes, altere a fonte e confira os alvos atingidos. Reaproveite as decisões existentes e registre conteúdo, alcance e resultado no controle pertinente da matéria. Use registro separado somente se necessário à continuidade; não crie discussão ou controle duplicado.
+Siga `../skills/criar-modelo/SKILL.md`: reconcilie edições manuais e concorrentes, altere a fonte e confira os alvos atingidos. Reaproveite as decisões existentes e registre conteúdo, alcance e resultado no controle pertinente da matéria. Use registro separado somente se necessário à continuidade; não crie discussão ou controle duplicado.
 
 Quando houver coordenação já autorizada, o trabalhador encaminha o achado pelo canal autorizado; a conversa responsável reúne equivalentes antes de perguntar ou editar. Fonte nova só reabre uma escolha quando houver diferença material explicitada.

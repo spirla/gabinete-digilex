@@ -211,7 +211,7 @@ function markdownInline(text) {
   }).join('');
 }
 // Frontmatter de proveniência. `origem` e `aprovado` são escritos na entrada de `const docs`
-// e precisam chegar ao .md da base dos assessores: é esse campo que a skill gabinete-minutar
+// e precisam chegar ao .md da base dos assessores: é esse campo que a skill minutar
 // lê para recusar como candidato o modelo ainda não aprovado. Entrada que não declara nenhum
 // dos dois gera arquivo sem frontmatter.
 function frontmatter(meta) {
@@ -296,7 +296,7 @@ async function main() {
     process.exit(1);
   }
   // `origem` e `aprovado` viajam da entrada para o frontmatter do .md: é a marca que a skill
-  // gabinete-minutar lê para recusar candidato ainda não aprovado.
+  // minutar lê para recusar candidato ainda não aprovado.
   for (const d of alvo) await save(d.file, d.children, { origem: d.origem, aprovado: d.aprovado });
   console.log(alvo.length + ' sentença(s) gerada(s).');
 }
@@ -470,7 +470,7 @@ Gera por código (Node e a biblioteca `docx`) os `.docx` de `../SENTENÇAS/` e `
 
 Os invariantes da biblioteca — quem é fonte de verdade, o que fazer com DOCX editado à mão antes de regenerar, o alcance de uma regeneração e a variável que restringe a saída à base dos assessores — ficam em `../../../plugin-gabinete/referencias/fontes-do-vault.md`, seção `## Manutenção da biblioteca de modelos`. Valem aqui e não se repetem neste arquivo. O que segue é o que é próprio deste gerador.
 
-A matéria nasceu com o gerador vazio: `const docs = []` nos dois arquivos. Nenhum modelo, nenhum esqueleto de fundamentação. Cada modelo entra por decisão do magistrado, um de cada vez, pela skill `gabinete-criar-modelo`.
+A matéria nasceu com o gerador vazio: `const docs = []` nos dois arquivos. Nenhum modelo, nenhum esqueleto de fundamentação. Cada modelo entra por decisão do magistrado, um de cada vez, pela skill `criar-modelo`.
 
 ## Pré-requisito, uma vez
 
@@ -493,7 +493,7 @@ node --check "_gerador/genall.js"                 # confere sintaxe sem gerar na
 
 ### Por que `gerar.sh` não é o caminho padrão
 
-`gerar.sh` exige o trecho do nome, e nisso já protege as edições feitas à mão. O que ele não protege é o portão seguinte: ele chama `sync-gabinete.sh` dentro do mesmo script, e o espelho do gabinete sai antes do veredito de conferência, definido em `../../../plugin-gabinete/skills/gabinete-criar-modelo/SKILL.md`, seção `## Gerar e conferir`. O que chega ao gabinete vale como pronto, porque é a pasta que o magistrado abre na audiência. Por isso aquela skill recusa `gerar.sh`, e este README não o recomenda.
+`gerar.sh` exige o trecho do nome, e nisso já protege as edições feitas à mão. O que ele não protege é o portão seguinte: ele chama `sync-gabinete.sh` dentro do mesmo script, e o espelho do gabinete sai antes do veredito de conferência, definido em `../../../plugin-gabinete/skills/criar-modelo/SKILL.md`, seção `## Gerar e conferir`. O que chega ao gabinete vale como pronto, porque é a pasta que o magistrado abre na audiência. Por isso aquela skill recusa `gerar.sh`, e este README não o recomenda.
 
 Os dois destinos desta matéria aceitam override por variável de ambiente: `MODELOS_{SIGLA}_DEST` para o gabinete e `MODELOS_{SIGLA}_ASSESSORES_DEST` para os assessores. Os dois nomes são desta matéria e de nenhuma outra — exportar o de outra matéria move um dos publicadores e deixa o outro para trás. No `sync-assessores.sh`, que remove órfãos, o override só é aceito quando resolve ao destino gerenciado dentro do próprio vault; `sync-gabinete.sh` aceita qualquer pasta existente, e é por isso que o valor exportado precisa ser conferido antes.
 
@@ -593,19 +593,19 @@ Workspace do assessor de {ASSESSOR}. As regras de trabalho moram no plugin do ga
 
 | Pedido | Skill |
 |---|---|
-| Norma citada que não está no vault | `gabinete-coletar-norma` |
-| Autos na mão: qual modelo cabe e a peça pronta | `gabinete-minutar` |
-| Minuta criminal e dosimetria | `gabinete-minutar-criminal` |
-| Radiografia do que aconteceu, pendências | `gabinete-relatorio-processual` |
-| Analisar o processo sem sentenciar: o que está em jogo | `gabinete-analisar-processo` |
-| Revisar minuta pronta | `gabinete-revisar-minuta` |
-| Consulta pontual sobre uma tese ou um cenário | `gabinete-parecer` |
-| Pesquisar um tema e fichar em `pesquisas/` | `gabinete-pesquisar-tema` |
-| Criar, alterar ou regenerar modelo | `gabinete-criar-modelo` |
-| Escrever ou revisar a prosa da peça | `gabinete-escrever-prosa` |
-| Auditar a prosa dos modelos | `gabinete-auditar-modelos` |
-| Preparar audiência | `gabinete-preparar-audiencia` |
-| Triar pedido ainda sem produto definido | `gabinete-assessor` |
+| Norma citada que não está no vault | `coletar-norma` |
+| Autos na mão: qual modelo cabe e a peça pronta | `minutar` |
+| Minuta criminal e dosimetria | `minutar-criminal` |
+| Radiografia do que aconteceu, pendências | `relatorio-processual` |
+| Analisar o processo sem sentenciar: o que está em jogo | `analisar-processo` |
+| Revisar minuta pronta | `revisar-minuta` |
+| Consulta pontual sobre uma tese ou um cenário | `parecer` |
+| Pesquisar um tema e fichar em `pesquisas/` | `pesquisar-tema` |
+| Criar, alterar ou regenerar modelo | `criar-modelo` |
+| Escrever ou revisar a prosa da peça | `escrever-prosa` |
+| Auditar a prosa dos modelos | `auditar-modelos` |
+| Preparar audiência | `preparar-audiencia` |
+| Triar pedido ainda sem produto definido | `assessor` |
 
 ## Fallback sem plugin
 
@@ -615,7 +615,7 @@ Leia integralmente `../../plugin-gabinete/referencias/nucleo-do-gabinete.md`. Le
 
 - Matéria aberta pelo bootstrap: existem as pastas e o gerador, mas ainda não existe modelo.
 - A sistemática da matéria — estrutura de seções, convenção de nome e fecho processual — está em `../../biblioteca-modelos/{SLUG}/AGENTS.md`, com as três decisões ainda em aberto. Ela manda sobre qualquer modelo que venha a nascer aqui.
-- `SENTENÇAS/` e `DECISÕES/` são saída gerenciada pelo gerador de `../../biblioteca-modelos/{SLUG}/_gerador/`. Para alterar um modelo, use `gabinete-criar-modelo`; editar o `.md` direto é trabalho que a próxima geração apaga.
+- `SENTENÇAS/` e `DECISÕES/` são saída gerenciada pelo gerador de `../../biblioteca-modelos/{SLUG}/_gerador/`. Para alterar um modelo, use `criar-modelo`; editar o `.md` direto é trabalho que a próxima geração apaga.
 - Os PDFs dos autos ficam fora do Git, pelo `.gitignore` desta pasta. Peças e produtos de processo saem só em `../../Entregas/<CNJ>/`, conforme `../../plugin-gabinete/referencias/voz-e-formato.md`; não há `Output/` por matéria.
 
 A tese, o juízo e a assinatura são do magistrado.

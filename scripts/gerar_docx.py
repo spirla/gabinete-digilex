@@ -83,7 +83,7 @@ CABECALHO_DE_CENARIO = re.compile(r"^#{1,6}\s*(?:CEN[AÁ]RIO\b|Cen[aá]rio\s+\d)
 # O asterisco tem de ser SIMPLES: nem precedido nem seguido de outro. Casando asterisco único
 # o padrão também casava negrito, e `**Se o juízo entender pela procedência:** a consequência
 # é a implantação.` saía bloqueado. Análise e parecer passam por este mesmo script e usam
-# lead-in em negrito como estrutura prescrita — a `gabinete-parecer/SKILL.md` escreve
+# lead-in em negrito como estrutura prescrita — a `parecer/SKILL.md` escreve
 # `**Próximo ato.**` —, de modo que o falso positivo barraria peça correta.
 CONDICIONAL_EDITORIAL = re.compile(r"(?<!\*)\*(?!\*)se [^*\n]+:|(?:^|\s)\*(?!\*)ou\s*:",
                                    flags=re.MULTILINE | re.IGNORECASE)

@@ -4,7 +4,7 @@ Para localizar os modelos publicados, pesquise por tema e gênero no MOC `biblio
 
 ## Estado
 
-Existem `biblioteca-modelos/civel/`, com gerador Node, e `assessores-ia/CÍVEL/`. Os arquivos e seus metadados (`hipotese`, `origem`, `aprovado`) informam o estado atual. Consulte os candidatos necessários, pelo alcance de busca de `../../gabinete-pje-preparar/referencias/fontes-de-modelos.md`.
+Existem `biblioteca-modelos/civel/`, com gerador Node, e `assessores-ia/CÍVEL/`. Os arquivos e seus metadados (`hipotese`, `origem`, `aprovado`) informam o estado atual. Consulte os candidatos necessários, pelo alcance de busca de `../../pje-preparar/referencias/fontes-de-modelos.md`.
 
 A sistemática da matéria — seções da sentença, forma do dispositivo, convenção de nomes, famílias e critérios de seleção, custas, honorários, remessa necessária e controles de aprovação — está em `biblioteca-modelos/civel/AGENTS.md`, que é a fonte única desses assuntos e manda sobre o gerador.
 
@@ -32,7 +32,7 @@ Antes de criar família nova, confira o escopo pedido e a convenção existente;
 
 ## Base normativa no vault
 
-A seleção e o alcance da busca seguem `../../gabinete-pje-preparar/referencias/fontes-de-modelos.md`; norma necessária fora do acervo segue a conferência da regra 2 do núcleo.
+A seleção e o alcance da busca seguem `../../pje-preparar/referencias/fontes-de-modelos.md`; norma necessária fora do acervo segue a conferência da regra 2 do núcleo.
 
 - `legislacao/civil/` — Código Civil, LINDB, Código de Defesa do Consumidor, Lei nº 14.905/2024, locações, consignado, seguros privados, entre outros.
 - `legislacao/processual-civil/` — Código de Processo Civil, ação popular, ação civil pública, Lei nº 8.437/1992, mediação.

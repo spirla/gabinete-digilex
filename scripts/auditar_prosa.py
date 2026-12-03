@@ -8,9 +8,9 @@ O que este script decide é o que se decide por forma: os três vetos de léxico
 rebuscamento, o jargão importado, o contraste de correção e mais alguns padrões
 listados em `PADROES`. O que ele não vê — se o parágrafo argumenta a favor da
 conclusão, se a tese foi enfrentada, se o abstrato empacota uma norma — é a
-segunda passagem da skill `gabinete-auditar-modelos`, que é leitura, não regex.
+segunda passagem da skill `auditar-modelos`, que é leitura, não regex.
 
-Transcrição não se audita, pela regra de `skills/gabinete-escrever-prosa/referencias/
+Transcrição não se audita, pela regra de `skills/escrever-prosa/referencias/
 citacao-de-prova.md`: o texto emitido por `q()` fica de fora, e dentro do parágrafo o
 trecho entre aspas também.
 

@@ -8,7 +8,7 @@ Todos os caminhos operacionais deste plugin são relativos à raiz do acervo de 
 |---|---|
 | Override explícito | `$GABINETE_ROOT` |
 | Clone de repositório do acervo (Claude/Codex/Cursor na nuvem) | raiz do repositório (`git rev-parse --show-toplevel`) |
-| Máquina do magistrado | caminho gravado em `~/.config/gabinete/raiz` pela skill `gabinete-configurar` |
+| Máquina do magistrado | caminho gravado em `~/.config/gabinete/raiz` pela skill `configurar-gabinete` |
 
 A resolução mora em `../scripts/gabinete_paths.py`. Skills e scripts devem preferir caminhos relativos a essa raiz: `Entregas/<CNJ>/`, `biblioteca-modelos/`, `legislacao/`, `assessores-ia/`, `jurisprudencia/`, `plugin-gabinete/`.
 
@@ -18,7 +18,7 @@ A forma legada `02 - Magistratura/…` só faz sentido quando o diretório de tr
 
 Trate como ausente e continue com o que o repositório trouxer; não invente caminho local:
 
-- sessão autenticada do PJe no navegador (`gabinete-pje-preparar`);
+- sessão autenticada do PJe no navegador (`pje-preparar`);
 - pasta temporária em volume local (SSD externo);
 - OneDrive, Gabinete/Secretaria espelhados e `PDFdivididor10` local;
 - autos, inventários e peças em `Entregas/` (a pasta versiona só o `README.md`);

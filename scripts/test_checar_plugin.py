@@ -25,10 +25,10 @@ def montar_plugin(raiz: Path, hosts=HOSTS) -> None:
             }]}), encoding="utf-8")
     (raiz / "referencias").mkdir(exist_ok=True)
     (raiz / "referencias" / "nucleo-do-gabinete.md").write_text("núcleo\n", encoding="utf-8")
-    skill = raiz / "skills" / "gabinete-minutar"
+    skill = raiz / "skills" / "minutar"
     skill.mkdir(parents=True)
     (skill / "SKILL.md").write_text(
-        "---\nname: gabinete-minutar\ndescription: Use para minuta.\n---\n\n"
+        "---\nname: minutar\ndescription: Use para minuta.\n---\n\n"
         "Leia `../../referencias/nucleo-do-gabinete.md`.\n", encoding="utf-8")
 
 
@@ -58,9 +58,9 @@ def test_recusa_versoes_divergentes_entre_hosts(tmp_path):
 
 def test_frontmatter_aceita_description_yaml_multilinha(tmp_path):
     montar_plugin(tmp_path)
-    skill = tmp_path / "skills" / "gabinete-minutar" / "SKILL.md"
+    skill = tmp_path / "skills" / "minutar" / "SKILL.md"
     skill.write_text(
-        "---\nname: gabinete-minutar\ndescription: >\n"
+        "---\nname: minutar\ndescription: >\n"
         "  Use para produzir\n  uma minuta.\n---\n\n"
         "Leia `../../referencias/nucleo-do-gabinete.md`.\n", encoding="utf-8")
     assert verificar(tmp_path) == []
@@ -68,14 +68,14 @@ def test_frontmatter_aceita_description_yaml_multilinha(tmp_path):
 
 def test_frontmatter_multilinha_vazio_nao_finge_description(tmp_path):
     montar_plugin(tmp_path)
-    skill = tmp_path / "skills" / "gabinete-minutar" / "SKILL.md"
-    skill.write_text("---\nname: gabinete-minutar\ndescription: |\n---\n\nx\n", encoding="utf-8")
+    skill = tmp_path / "skills" / "minutar" / "SKILL.md"
+    skill.write_text("---\nname: minutar\ndescription: |\n---\n\nx\n", encoding="utf-8")
     assert any("sem 'description'" in p for p in verificar(tmp_path))
 
 
 def test_link_relativo_em_backticks_precisa_existir(tmp_path):
     montar_plugin(tmp_path)
-    skill = tmp_path / "skills" / "gabinete-minutar" / "SKILL.md"
+    skill = tmp_path / "skills" / "minutar" / "SKILL.md"
     skill.write_text(skill.read_text(encoding="utf-8") + "Leia `./sumiu.md`.\n", encoding="utf-8")
     assert any("sumiu.md" in p for p in verificar(tmp_path))
 
@@ -133,7 +133,7 @@ ROTEADOR_FINO = """# Assessoria — CRIMINAL
 
 | Pedido | Skill |
 |---|---|
-| Autos e minuta | `gabinete-minutar` |
+| Autos e minuta | `minutar` |
 
 ## Fallback sem plugin
 
@@ -195,13 +195,13 @@ def test_roteador_aceita_claude_md_que_so_importa_o_agents(tmp_path):
 
 
 WRAPPER = """---
-name: gabinete-minutar
+name: minutar
 description: Use para minuta.
 ---
 
 Leia integralmente a fonte canônica:
 
-`02 - Magistratura/plugin-gabinete/skills/gabinete-minutar/SKILL.md`
+`02 - Magistratura/plugin-gabinete/skills/minutar/SKILL.md`
 
 Se a fonte canônica ou suas referências estiverem inacessíveis, registre o impedimento real e não prossiga somente com este wrapper.
 """
@@ -209,7 +209,7 @@ Se a fonte canônica ou suas referências estiverem inacessíveis, registre o im
 
 def test_wrapper_fino_aponta_skill_canonica(tmp_path):
     montar_plugin(tmp_path)
-    pasta = tmp_path / "wrappers" / "gabinete-minutar"
+    pasta = tmp_path / "wrappers" / "minutar"
     pasta.mkdir(parents=True)
     (pasta / "SKILL.md").write_text(WRAPPER, encoding="utf-8")
     assert verificar(tmp_path, wrappers=[pasta]) == []
@@ -217,7 +217,7 @@ def test_wrapper_fino_aponta_skill_canonica(tmp_path):
 
 def test_wrapper_sem_impedimento_real_falha(tmp_path):
     montar_plugin(tmp_path)
-    pasta = tmp_path / "wrappers" / "gabinete-minutar"
+    pasta = tmp_path / "wrappers" / "minutar"
     pasta.mkdir(parents=True)
     (pasta / "SKILL.md").write_text(WRAPPER.replace("impedimento real", "problema"), encoding="utf-8")
     assert verificar(tmp_path, wrappers=[pasta])

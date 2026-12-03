@@ -4,13 +4,13 @@ Para localizar os modelos publicados, pesquise por tema e gênero no MOC `biblio
 
 ## Estado
 
-Existem `biblioteca-modelos/execucao-extrajudicial/`, `assessores-ia/EXECUÇÃO EXTRAJUDICIAL/` e gerador Node, com modelos nos gêneros `SENTENÇAS/`, `DECISÕES/` e `DESPACHOS/`. Consulte os arquivos e controles dos candidatos necessários, pelo alcance de busca de `../../gabinete-pje-preparar/referencias/fontes-de-modelos.md`.
+Existem `biblioteca-modelos/execucao-extrajudicial/`, `assessores-ia/EXECUÇÃO EXTRAJUDICIAL/` e gerador Node, com modelos nos gêneros `SENTENÇAS/`, `DECISÕES/` e `DESPACHOS/`. Consulte os arquivos e controles dos candidatos necessários, pelo alcance de busca de `../../pje-preparar/referencias/fontes-de-modelos.md`.
 
 A sistemática mora em `biblioteca-modelos/execucao-extrajudicial/AGENTS.md`, que manda sobre o gerador e é a fonte única de: escopo da pasta, estrutura das peças por família, convenção de nome, famílias e critérios de seleção, custas, honorários e reexame próprios da matéria, liberação de valores e controles de aprovação. As famílias se organizam pelo fato processual ou pela ação, e não pelo diploma da garantia: a prescrição intercorrente, por exemplo, separa-se pelo prazo que o título atrai. Esta referência não os resume.
 
 **O que fica fora daqui.** A execução fiscal (Lei 6.830/1980, com a prescrição intercorrente do art. 40) não tem matéria. A execução de título extrajudicial contra a Fazenda (art. 910 do CPC) está em `./materia-cumprimento-de-sentenca.md`.
 
-Pedido de minuta segue `gabinete-minutar`: o modelo se escolhe pela `hipotese`, que diz o gatilho, o que selecionar, o vizinho a usar fora dela, a fórmula alternativa da regra 13 e a versão da cláusula da regra 14. Adaptação e composição seguem a regra 1 de `../../../referencias/nucleo-do-gabinete.md`; falta de base suficiente segue `../../../referencias/contrato-caso.md`, `## Sem modelo suficiente`. Alteração da biblioteca reutilizável é modalidade própria.
+Pedido de minuta segue `minutar`: o modelo se escolhe pela `hipotese`, que diz o gatilho, o que selecionar, o vizinho a usar fora dela, a fórmula alternativa da regra 13 e a versão da cláusula da regra 14. Adaptação e composição seguem a regra 1 de `../../../referencias/nucleo-do-gabinete.md`; falta de base suficiente segue `../../../referencias/contrato-caso.md`, `## Sem modelo suficiente`. Alteração da biblioteca reutilizável é modalidade própria.
 
 O relatório desta matéria tem roteiro próprio em `../../../referencias/roteiro-por-rito.md`, `## Execução extrajudicial`. Como todo roteiro daquele arquivo, é descritivo e não autoriza minutar por analogia.
 

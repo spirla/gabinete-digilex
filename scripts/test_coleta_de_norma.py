@@ -18,7 +18,7 @@ VAULT = Path(os.environ.get("GABINETE_TEST_VAULT", str(RAIZ.parent.parent)))
 PARSER = VAULT / "02 - Magistratura" / "legislacao" / "_parser"
 INVENTARIO = PARSER / "inventario.py"
 README_PARSER = PARSER / "README.md"
-SKILL = RAIZ / "skills" / "gabinete-coletar-norma" / "SKILL.md"
+SKILL = RAIZ / "skills" / "coletar-norma" / "SKILL.md"
 
 
 def _inventario():

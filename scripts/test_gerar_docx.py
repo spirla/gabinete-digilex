@@ -14,7 +14,7 @@ from gerar_docx import (CHAVES_PJE, ErroDeEntrada, conferir_inventario, escrever
 
 LIMPO = """## I – RELATÓRIO
 
-Trata-se de mandado de segurança impetrado por Fulano de Tal contra o Delegado da Receita Federal em [CIDADE], em que se discute a mora administrativa (Num. 12345678, p. 2).
+Trata-se de mandado de segurança impetrado por Fulano de Tal contra o Delegado da Receita Federal em Cidade Exemplo, em que se discute a mora administrativa (Num. 12345678, p. 2).
 
 Vieram os autos conclusos.
 

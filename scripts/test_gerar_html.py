@@ -30,7 +30,7 @@ from gerar_html import (SCRIPT_REVISAO, ErroDeRevisao, corpo_da_peca, escrever_h
 
 LIMPO = """## I – RELATÓRIO
 
-Trata-se de mandado de segurança impetrado por Fulano de Tal contra o Delegado da Receita Federal em [CIDADE], em que se discute a mora administrativa (Num. 12345678, p. 2).
+Trata-se de mandado de segurança impetrado por Fulano de Tal contra o Delegado da Receita Federal em Cidade Exemplo, em que se discute a mora administrativa (Num. 12345678, p. 2).
 
 Vieram os autos conclusos.
 
@@ -493,11 +493,11 @@ def test_corpo_da_peca_do_modelo_real_nao_e_trivial():
 
 BLOCO_RELATORIO = (
     "Trata-se de mandado de segurança impetrado por Fulano de Tal contra o Delegado da "
-    "Receita Federal em [CIDADE], em que se discute a mora administrativa "
+    "Receita Federal em Cidade Exemplo, em que se discute a mora administrativa "
     "(Num. 12345678, p. 2).")
 BLOCO_APLICADO = (
     "Trata-se de mandado de segurança impetrado por Fulano de Tal contra o Delegado da "
-    "Receita Federal em [CIDADE], em que se discute a demora no exame do requerimento "
+    "Receita Federal em Cidade Exemplo, em que se discute a demora no exame do requerimento "
     "administrativo (Num. 12345678, p. 2).")
 
 ACHADO_NEUTRO = {
@@ -781,7 +781,7 @@ SEGUNDO_APLICAVEL = {
     "rotulo": "segunda correção no mesmo parágrafo",
     "nota": "O mesmo parágrafo do achado 1, com outra correção.",
     "antes": BLOCO_RELATORIO,
-    "depois": BLOCO_RELATORIO.replace("[CIDADE]", "[CIDADE/UF]"),
+    "depois": BLOCO_RELATORIO.replace("Cidade Exemplo", "Cidade Exemplo/UF"),
 }
 
 

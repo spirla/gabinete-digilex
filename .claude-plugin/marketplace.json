@@ -8,7 +8,7 @@
       "name": "gabinete-digilex",
       "source": "./",
       "description": "Plantão, análise, minuta, dosimetria, prosa, auditoria, relatório, revisão, parecer, pesquisa, modelo, norma, audiências, inclusive rurais, orientações do magistrado e configuração do gabinete.",
-      "version": "3.13.0"
+      "version": "3.14.0"
     }
   ],
   "description": "Assessoria de gabinete de vara federal: as skills que operam sobre a biblioteca de modelos, a base de legislação e os catálogos de jurisprudência do vault."

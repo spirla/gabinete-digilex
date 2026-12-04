@@ -1,7 +1,7 @@
 ---
 name: configurar-gabinete
 description: >-
-  Use para a configuração do gabinete de quem vai usar o plugin: nome completo, cargo e vara, pasta onde estão os modelos, formação do acervo do gabinete, organização dos modelos por matéria com nomes padronizados, retirada de dados de partes, processos e documentos e MOC dos modelos. A pedido, revisa todos os modelos com o magistrado, em grill. Use na primeira instalação, na troca de vara, de pasta ou de máquina, e quando chegar um lote novo de modelos. Modelo isolado é criar-modelo; auditoria de prosa é auditar-modelos.
+  Use para a configuração do gabinete de quem vai usar o plugin: nome completo, cargo e vara, pasta onde estão os modelos, formação do acervo do gabinete, organização dos modelos por matéria com nomes padronizados, retirada de dados de partes, processos e documentos e MOC dos modelos. A pedido, revisa todos os modelos com o magistrado, em grill. Use na primeira instalação, depois de atualizar o plugin, na troca de vara, de pasta ou de máquina, e quando chegar um lote novo de modelos. Modelo isolado é criar-modelo; auditoria de prosa é auditar-modelos.
 ---
 
 # Configurar o gabinete
@@ -91,6 +91,10 @@ Com os modelos organizados, grave `biblioteca-modelos/MOC - Modelos.md`: o mapa 
 ## 7. Revisão dos modelos, a pedido
 
 Só quando o magistrado pedir. Percorra os modelos por matéria e leve a ele, por `../../referencias/metodo-de-grill.md` e `../../referencias/refinamento-de-modelos.md`, uma pergunta por vez: posição jurídica que o modelo adota, fórmulas de dispositivo, sucumbência e fecho, e divergência entre modelos da mesma matéria. Registre cada resposta em `configuracao/orientacoes-judiciais/` e aplique-a por `../criar-modelo/SKILL.md`. Defeito de prosa segue `../auditar-modelos/SKILL.md`. A revisão é retomável: anote no inventário o que já foi decidido.
+
+## Apostila
+
+Na primeira instalação e depois de cada atualização do plugin, confira a apostila pelo procedimento de `../../README.md`, `### Apostila`, e dê ao magistrado o aviso previsto ali.
 
 ## Conferir
 

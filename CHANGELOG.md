@@ -1,5 +1,10 @@
 # Mudanças
 
+## 3.14.0 — 2026-12-04
+
+- O repositório passa a publicar a apostila "IA no trabalho judicial e acadêmico" em `apostila/`, com `versao.json`. A pasta fica fora dos pacotes.
+- O README ganha a seção `### Apostila`: ao instalar ou atualizar o plugin, o assistente compara a versão publicada com a cópia do usuário, baixa a nova para a pasta Documentos e avisa o que mudou. `configurar-gabinete` aplica o mesmo procedimento.
+
 ## 3.13.0 — 2026-12-03
 
 - Sai a skill `pje-preparar`, e com ela `pje_guard.py` e `case_material.py`, que só serviam à fila do PJe. O plugin deixa de operar o sistema processual: as peças continuam saindo no chat, prontas para colar. Saem também as autorizações no PJe das orientações judiciais, a coordenação do lote PJe e as remissões ao registro da fila.

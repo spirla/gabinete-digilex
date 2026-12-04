@@ -90,7 +90,7 @@
     "Compatibilidade nativa do host depende da validação própria; o build prova apenas composição, links locais e hashes."
   ],
   "package_name": "gabinete-digilex",
-  "plugin_version": "3.13.0",
+  "plugin_version": "3.14.0",
   "purpose": "Allowlist explícita para materializar distribuições isoladas do gabinete por host, sem acervo, testes, históricos ou registros de execução.",
   "schema_version": 1,
   "source_exclusions": {
@@ -106,6 +106,7 @@
     "prefixes": [
       ".pytest_cache/",
       "scripts/.pytest_cache/",
+      "apostila/",
       "scripts/__pycache__/",
       "scripts/test_",
       "tests/",

@@ -12,7 +12,7 @@ Entregue compreensão fundamentada do caso, no alcance pedido. Aplique `../../re
 
 Localize os autos disponíveis e leia os documentos relevantes integralmente. Na retomada, aproveite a leitura válida e reconfira premissas decisivas por `../../referencias/orquestracao.md`, `## Leitura e atualização dos autos`. Consulte `../../referencias/mapa-de-materias.md` quando o rito ou o acervo da matéria influir na análise. Consolide faltas essenciais que não puder obter localmente.
 
-Organize a exposição pelas questões que influem no julgamento ou no próximo ato. Para cada uma, conecte alegações, prova localizada, regra conferida e consequência. Não afirme mais do que o documento demonstra; divergência, risco e limitação ficam junto do ponto afetado. Compare alternativas somente quando alterarem a avaliação.
+Organize a exposição pelas questões que influem no julgamento ou no próximo ato. Para cada uma, conecte alegações, prova localizada, regra conferida e consequência. Não afirme mais do que o documento demonstra; divergência, risco e limitação ficam junto do ponto afetado. Compare alternativas somente quando alterarem a avaliação. Com prova extensa ou versões em confronto, monte antes o mapa por `../mapa-de-provas/SKILL.md` (nos autos criminais, `../mapa-de-provas-criminal/SKILL.md`) e parta do quadro de desfechos.
 
 Use `../../referencias/fontes-do-vault.md` para a fonte jurídica e `../escrever-prosa/SKILL.md` para a redação. Instrução encerrada, insuficiência probatória decisiva ou defeito pericial acionam `../../referencias/julgamento-prova-e-onus.md`, no seu âmbito próprio. A recomendação fundamentada permanece distinta da decisão judicial.
 

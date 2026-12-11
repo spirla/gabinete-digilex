@@ -42,7 +42,7 @@ Entregue o produto solicitado com fundamento e efeito, sem encerrar em sugestõe
 
 Adapte a fundamentação e componha trechos compatíveis quando necessários, sem nova aprovação para essa execução já autorizada. Preserve as escolhas judiciais dadas e submeta somente a escolha material ainda indispensável. A peça do caso não cria nem altera automaticamente modelo reutilizável; manutenção da biblioteca segue `./refinamento-de-modelos.md` no alcance pedido.
 
-Na peça final, preserve a cobertura do relatório e o enfrentamento das teses materiais, com prova, regra e conclusão no caso concreto. A peça sai no chat, com Word só a pedido, por `./voz-e-formato.md`, `## Formato da entrega`; o relatório prático no chat não exige DOCX de análise. Pedido de documento autônomo conserva seu formato.
+Na peça final, preserve a cobertura do relatório e o enfrentamento das teses materiais, com prova, regra e conclusão no caso concreto. A peça sai sempre em Word, anexado na conversa, por `./voz-e-formato.md`, `## Formato da entrega`, e não se repete inteira no chat; o relatório prático no chat não exige DOCX de análise. Pedido de documento autônomo conserva seu formato.
 
 ## Sem modelo suficiente
 

@@ -10,7 +10,7 @@ Use o percurso de `../minutar/SKILL.md` uma vez e acrescente somente os critéri
 
 ## Prova e lei aplicável
 
-Na sentença, confira materialidade, autoria e o elemento subjetivo exigido pelo tipo, com prova além de dúvida razoável para condenar. Dúvida relevante não se supre por redação. Na absolvição, selecione o inciso do art. 386 do CPP correspondente à conclusão sobre o fato, a participação ou a suficiência da prova, sem tratar hipóteses diferentes como equivalentes.
+Na sentença, confira materialidade, autoria e o elemento subjetivo exigido pelo tipo, com prova além de dúvida razoável para condenar. Dúvida relevante não se supre por redação. Na absolvição, selecione o inciso do art. 386 do CPP correspondente à conclusão sobre o fato, a participação ou a suficiência da prova, sem tratar hipóteses diferentes como equivalentes. Com materialidade, autoria ou dolo controvertidos, monte antes o mapa por `../mapa-de-provas-criminal/SKILL.md`. Cada fato afirmado na fundamentação tem lastro na base, a peça enfrenta as travas que o cálculo apontar, e os pontos de `aValorar` chegam à peça já valorados pelo magistrado na pergunta daquela skill. Autos simples seguem sem mapa.
 
 Dolo, quando exigido, decorre de condutas documentadas e de inferência fundamentada nas circunstâncias dos autos. Enfrente as teses materiais da defesa por `../escrever-prosa/referencias/argumento.md`; citações de prova seguem `../escrever-prosa/referencias/citacao-de-prova.md`.
 
@@ -30,4 +30,4 @@ Custódia, preventiva, domiciliar, habeas corpus e incidentes usam os requisitos
 
 ## Entregar
 
-Entregue pelo percurso de `../minutar/SKILL.md`, `## Entregar`, com a fase final de prosa de `../../referencias/fase-final-de-prosa.md` no alcance dela.
+Entregue pelo percurso de `../minutar/SKILL.md`, `## Entregar`, com o Word sempre gerado e anexado, e com a fase final de prosa de `../../referencias/fase-final-de-prosa.md` no alcance dela.

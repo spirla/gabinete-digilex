@@ -1,0 +1,331 @@
+{
+  "fatos": {
+    "transferencia": {
+      "estado": "provado",
+      "forca": "forte",
+      "motivos": [
+        "apoio de origens independentes",
+        "sustenta-se com prova judicial, cautelar, antecipada ou não repetível",
+        "1 passo de inferência"
+      ],
+      "passos": 1,
+      "soInquerito": false
+    },
+    "engano": {
+      "estado": "provado",
+      "forca": "media",
+      "motivos": [
+        "depende de uma origem só: Berenice Inventada",
+        "sustenta-se com prova judicial, cautelar, antecipada ou não repetível",
+        "1 passo de inferência"
+      ],
+      "passos": 1,
+      "fonteUnica": "Berenice Inventada",
+      "soInquerito": false
+    },
+    "conta-do-reu": {
+      "estado": "provado",
+      "forca": "media",
+      "motivos": [
+        "depende de uma origem só: Extrato da conta, por quebra de sigilo bancário",
+        "sustenta-se com prova judicial, cautelar, antecipada ou não repetível",
+        "1 passo de inferência"
+      ],
+      "passos": 1,
+      "fonteUnica": "Extrato da conta, por quebra de sigilo bancário",
+      "soInquerito": false
+    },
+    "linha-do-reu": {
+      "estado": "provado",
+      "forca": "fraca",
+      "motivos": [
+        "depende de uma origem só: Berenice Inventada e Ofício da operadora, por quebra de sigilo de dados",
+        "só se sustenta com elemento do inquérito",
+        "1 passo de inferência"
+      ],
+      "passos": 1,
+      "fonteUnica": "Berenice Inventada e Ofício da operadora, por quebra de sigilo de dados",
+      "soInquerito": true
+    },
+    "reu-ligou": {
+      "estado": "controvertido",
+      "forca": "fraca",
+      "motivos": [
+        "apoio de origens independentes",
+        "só se sustenta com elemento do inquérito",
+        "1 passo de inferência",
+        "há contraprova"
+      ],
+      "passos": 1,
+      "soInquerito": true
+    },
+    "reu-recebeu": {
+      "estado": "provado",
+      "forca": "media",
+      "motivos": [
+        "depende de uma origem só: Extrato da conta, por quebra de sigilo bancário",
+        "sustenta-se com prova judicial, cautelar, antecipada ou não repetível",
+        "2 passos de inferência"
+      ],
+      "passos": 2,
+      "fonteUnica": "Extrato da conta, por quebra de sigilo bancário",
+      "soInquerito": false
+    },
+    "reu-conferiu": {
+      "estado": "provado",
+      "forca": "fraca",
+      "motivos": [
+        "depende de uma origem só: Extrato da conta, por quebra de sigilo bancário e Evaristo Suposto",
+        "só se sustenta com elemento do inquérito",
+        "2 passos de inferência"
+      ],
+      "passos": 2,
+      "fonteUnica": "Extrato da conta, por quebra de sigilo bancário e Evaristo Suposto",
+      "soInquerito": true
+    },
+    "reu-sabia": {
+      "estado": "controvertido",
+      "forca": "fraca",
+      "motivos": [
+        "depende de uma origem só: Extrato da conta, por quebra de sigilo bancário",
+        "só se sustenta com elemento do inquérito",
+        "3 passos de inferência",
+        "depende de ponto controvertido"
+      ],
+      "passos": 3,
+      "fonteUnica": "Extrato da conta, por quebra de sigilo bancário",
+      "soInquerito": true
+    },
+    "primo-usava": {
+      "estado": "controvertido",
+      "forca": "media",
+      "motivos": [
+        "apoio de origens independentes",
+        "sustenta-se com prova judicial, cautelar, antecipada ou não repetível",
+        "1 passo de inferência",
+        "há contraprova"
+      ],
+      "passos": 1,
+      "soInquerito": false
+    }
+  },
+  "hipoteses": {
+    "h-materialidade": {
+      "sustentada": true,
+      "forca": "media",
+      "tem": [
+        "transferencia",
+        "engano"
+      ],
+      "falta": [],
+      "alternativas": []
+    },
+    "h-autoria": {
+      "sustentada": true,
+      "forca": "fraca",
+      "tem": [
+        "reu-ligou",
+        "reu-recebeu"
+      ],
+      "falta": [],
+      "alternativas": [
+        "h-terceiro"
+      ]
+    },
+    "h-dolo": {
+      "sustentada": true,
+      "forca": "fraca",
+      "tem": [
+        "reu-sabia",
+        "reu-conferiu"
+      ],
+      "falta": [],
+      "alternativas": []
+    },
+    "h-terceiro": {
+      "sustentada": true,
+      "forca": "fraca",
+      "tem": [
+        "primo-usava"
+      ],
+      "falta": [],
+      "alternativas": [
+        "h-autoria"
+      ]
+    }
+  },
+  "desfechos": [
+    {
+      "id": "condenacao",
+      "nome": "Condenação de Aurélio",
+      "exige": [
+        "transferencia",
+        "engano",
+        "reu-ligou",
+        "reu-recebeu",
+        "reu-sabia",
+        "reu-conferiu"
+      ],
+      "tem": [
+        "transferencia",
+        "engano",
+        "reu-ligou",
+        "reu-recebeu",
+        "reu-sabia",
+        "reu-conferiu"
+      ],
+      "falta": [],
+      "controvertidos": [
+        "reu-ligou",
+        "reu-sabia"
+      ],
+      "forca": "fraca",
+      "eloFraco": [
+        "reu-ligou",
+        "reu-sabia",
+        "reu-conferiu"
+      ],
+      "fontesUnicas": [
+        {
+          "origem": "pessoa:berenice inventada",
+          "nome": "Berenice Inventada",
+          "fontes": [
+            "F1002.1",
+            "F1004.1",
+            "F1007.1"
+          ],
+          "derruba": [
+            "engano"
+          ]
+        },
+        {
+          "origem": "F1003.1",
+          "nome": "Extrato da conta, por quebra de sigilo bancário",
+          "fontes": [
+            "F1003.1"
+          ],
+          "derruba": [
+            "reu-recebeu",
+            "reu-sabia",
+            "reu-conferiu"
+          ]
+        },
+        {
+          "origem": "pessoa:evaristo suposto",
+          "nome": "Evaristo Suposto",
+          "fontes": [
+            "F1009.1"
+          ],
+          "derruba": [
+            "reu-conferiu"
+          ]
+        }
+      ],
+      "travas": [
+        {
+          "regra": "cpp155",
+          "fato": "reu-ligou",
+          "dispositivo": "art. 155 do CPP",
+          "texto": "Sem os elementos colhidos só na investigação, o fato fica sem prova"
+        },
+        {
+          "regra": "cpp155",
+          "fato": "reu-sabia",
+          "dispositivo": "art. 155 do CPP",
+          "texto": "Sem os elementos colhidos só na investigação, o fato fica sem prova"
+        },
+        {
+          "regra": "cpp155",
+          "fato": "reu-conferiu",
+          "dispositivo": "art. 155 do CPP",
+          "texto": "Sem os elementos colhidos só na investigação, o fato fica sem prova"
+        }
+      ],
+      "avisos": [],
+      "basta": [],
+      "caminho": [
+        "transferencia",
+        "engano",
+        "reu-ligou",
+        "reu-recebeu",
+        "reu-sabia",
+        "reu-conferiu",
+        "conta-do-reu",
+        "linha-do-reu"
+      ]
+    },
+    {
+      "id": "absolvicao-duvida",
+      "nome": "Absolvição por falta de prova da autoria",
+      "exige": [],
+      "tem": [],
+      "falta": [],
+      "controvertidos": [],
+      "eloFraco": [],
+      "fontesUnicas": [],
+      "travas": [],
+      "avisos": [],
+      "basta": [
+        {
+          "hipotese": "h-autoria",
+          "sustentada": true,
+          "forca": "fraca"
+        }
+      ],
+      "caminho": [
+        "transferencia",
+        "conta-do-reu",
+        "linha-do-reu",
+        "reu-ligou",
+        "reu-recebeu"
+      ]
+    },
+    {
+      "id": "absolvicao-terceiro",
+      "nome": "Absolvição por autoria de terceiro",
+      "exige": [
+        "primo-usava"
+      ],
+      "tem": [
+        "primo-usava"
+      ],
+      "falta": [],
+      "controvertidos": [
+        "primo-usava"
+      ],
+      "forca": "fraca",
+      "eloFraco": [
+        "primo-usava"
+      ],
+      "fontesUnicas": [],
+      "travas": [],
+      "avisos": [],
+      "basta": [],
+      "caminho": [
+        "primo-usava"
+      ]
+    }
+  ],
+  "cai": {
+    "F1006.1": {
+      "fatos": [],
+      "hipoteses": [],
+      "desfechos": []
+    },
+    "F1003.1": {
+      "fatos": [
+        "conta-do-reu",
+        "reu-recebeu",
+        "reu-conferiu",
+        "reu-sabia"
+      ],
+      "hipoteses": [
+        "h-autoria",
+        "h-dolo"
+      ],
+      "desfechos": [
+        "condenacao"
+      ]
+    }
+  }
+}

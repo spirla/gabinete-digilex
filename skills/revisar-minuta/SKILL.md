@@ -1,7 +1,7 @@
 ---
 name: revisar-minuta
 description: >-
-  Revise minuta pronta de processo, em geral produzida por assessor, com fidelidade ao modelo padrão atual do magistrado e aos documentos dos autos. Entrega a peça revisada no chat, com Word só a pedido; respeita pedido expresso de somente leitura ou de revisão limitada.
+  Revise minuta pronta de processo, em geral produzida por assessor, com fidelidade ao modelo padrão atual do magistrado e aos documentos dos autos. Entrega a peça revisada sempre em Word, anexado na conversa; respeita pedido expresso de somente leitura ou de revisão limitada.
 ---
 
 # Revisar minuta
@@ -32,6 +32,7 @@ Abra as referências específicas quando incidirem:
 
 - Pedido de dano moral: `../orientacoes-judiciais/referencias/composicao-danos-morais.md`.
 - Instrução encerrada, julgamento no estado atual ou insuficiência probatória decisiva: `../../referencias/julgamento-prova-e-onus.md`.
+- Minuta que valora prova controvertida: confira cada fato afirmado contra o mapa de `../mapa-de-provas/SKILL.md` (nos autos criminais, `../mapa-de-provas-criminal/SKILL.md`), montando-o se ainda não existir.
 - Matéria previdenciária: `../orientacoes-judiciais/referencias/materia-previdenciario.md`.
 - Cálculo anexado: `../../referencias/contrato-caso.md`, `## Cálculos anexados e providência pós-assinatura`, e a seção de cálculos da matéria.
 
@@ -43,9 +44,9 @@ Concluídas as alterações, em sentença de mérito completa, execute a ordem s
 
 Concluídas essas conferências e antes de entregar, execute `../../referencias/fase-final-de-prosa.md` no alcance dela.
 
-Entregue a peça revisada no chat, conferida pela trava de `../../referencias/voz-e-formato.md`, `### A entrega do Word`. Pedido o Word, grave-o em `Entregas/<CNJ>/<CNJ>__<TIPO>.docx`, sem sufixo de revisão, porque a revisada passa a ser a vigente e a anterior vai para `historico/`, conforme `#### Saída única em Entregas`. Determine a matéria pelo material recebido e pelo modelo.
+Com o texto final, gere sempre o Word da peça revisada com `../../scripts/gerar_docx.py`, por `../../referencias/voz-e-formato.md`, `### A entrega do Word`. Grave-o em `Entregas/<CNJ>/<CNJ>__<TIPO>.docx`, sem sufixo de revisão, porque a revisada passa a ser a vigente e a anterior vai para `historico/`, conforme `#### Saída única em Entregas`. Determine a matéria pelo material recebido e pelo modelo.
 
-Havendo arquivo, disponibilize-o pela operação de `../../referencias/ambiente.md`; a explicação do contrato do caso vai no chat. Entregue na primeira resposta conclusiva quando não restar bloqueio material; relate somente alterações e limitações relevantes.
+Confira o pacote e anexe o arquivo pela operação de `../../referencias/ambiente.md`, sem esperar pedido. No chat ficam só as alterações e limitações relevantes e o contrato do caso; a peça inteira não vai para o chat. Entregue na primeira resposta conclusiva quando não restar bloqueio material. Pedido expresso de somente leitura não gera Word.
 
 ## Aprendizados do fluxo com os assessores
 

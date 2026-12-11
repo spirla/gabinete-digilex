@@ -1,0 +1,664 @@
+{
+  "versao": 1,
+  "processo": "0000001-23.2099.4.03.9999",
+  "area": "criminal",
+  "documentos": [
+    {
+      "id": "1001",
+      "arquivo": "001-1001.txt",
+      "hash": "7b45abed2472e35f",
+      "paginas": 1,
+      "estado": "sem_conteudo",
+      "motivo": "peça de acusação: afirma, não prova",
+      "alegacoes": [
+        {
+          "lado": "acusacao",
+          "texto": "Aurélio telefonou para a vítima passando-se por gerente e a levou a transferir R$ 8.000,00 para a conta dele (estelionato)."
+        }
+      ]
+    },
+    {
+      "id": "1002",
+      "arquivo": "002-1002.txt",
+      "hash": "392b302e78cd2113",
+      "paginas": 2,
+      "estado": "lido"
+    },
+    {
+      "id": "1003",
+      "arquivo": "003-1003.txt",
+      "hash": "3a02d0c698fbedd8",
+      "paginas": 2,
+      "estado": "lido"
+    },
+    {
+      "id": "1004",
+      "arquivo": "004-1004.txt",
+      "hash": "86b77dd56e000833",
+      "paginas": 1,
+      "estado": "lido"
+    },
+    {
+      "id": "1005",
+      "arquivo": "005-1005.txt",
+      "hash": "eb434eefcd8c64c9",
+      "paginas": 1,
+      "estado": "lido",
+      "descartados": 1
+    },
+    {
+      "id": "1006",
+      "arquivo": "006-1006.txt",
+      "hash": "6f642c42cf5dab39",
+      "paginas": 1,
+      "estado": "lido"
+    },
+    {
+      "id": "1007",
+      "arquivo": "007-1007.txt",
+      "hash": "f7dc822b8d0499d6",
+      "paginas": 4,
+      "estado": "lido"
+    },
+    {
+      "id": "1008",
+      "arquivo": "008-1008.txt",
+      "hash": "6ed502e402bcd902",
+      "paginas": 1,
+      "estado": "sem_conteudo",
+      "motivo": "certidão de publicação"
+    },
+    {
+      "id": "1009",
+      "arquivo": "009-1009.txt",
+      "hash": "c07cf2f39e4625eb",
+      "paginas": 1,
+      "estado": "lido"
+    }
+  ],
+  "fontes": [
+    {
+      "id": "F1002.1",
+      "documento": "1002",
+      "descricao": "Declarações da vítima na delegacia",
+      "natureza": "vitima",
+      "fase": "inquerito",
+      "repetivel": true,
+      "declarante": "pessoa:berenice inventada"
+    },
+    {
+      "id": "F1003.1",
+      "documento": "1003",
+      "descricao": "Extrato da conta, por quebra de sigilo bancário",
+      "natureza": "documento",
+      "fase": "inquerito",
+      "repetivel": true,
+      "ressalva": "cautelar"
+    },
+    {
+      "id": "F1004.1",
+      "documento": "1004",
+      "descricao": "Relatório da autoridade policial",
+      "natureza": "documento",
+      "fase": "inquerito",
+      "repetivel": true,
+      "derivaDe": [
+        "1002"
+      ]
+    },
+    {
+      "id": "F1005.1",
+      "documento": "1005",
+      "descricao": "Ofício da operadora, por quebra de sigilo de dados",
+      "natureza": "documento",
+      "fase": "inquerito",
+      "repetivel": true,
+      "ressalva": "cautelar"
+    },
+    {
+      "id": "F1006.1",
+      "documento": "1006",
+      "descricao": "Interrogatório do réu na delegacia",
+      "natureza": "interrogatorio",
+      "fase": "inquerito",
+      "repetivel": true,
+      "declarante": "pessoa:aurelio ficticio da silva"
+    },
+    {
+      "id": "F1007.1",
+      "documento": "1007",
+      "descricao": "Depoimento da vítima em juízo",
+      "natureza": "vitima",
+      "fase": "juizo",
+      "repetivel": true,
+      "declarante": "pessoa:berenice inventada"
+    },
+    {
+      "id": "F1007.2",
+      "documento": "1007",
+      "descricao": "Depoimento da testemunha de defesa Cássio Imaginário em juízo",
+      "natureza": "depoimento",
+      "fase": "juizo",
+      "repetivel": true,
+      "declarante": "pessoa:cassio imaginario"
+    },
+    {
+      "id": "F1007.3",
+      "documento": "1007",
+      "descricao": "Interrogatório do réu em juízo",
+      "natureza": "interrogatorio",
+      "fase": "juizo",
+      "repetivel": true,
+      "declarante": "pessoa:aurelio ficticio da silva"
+    },
+    {
+      "id": "F1009.1",
+      "documento": "1009",
+      "descricao": "Depoimento do caixa do banco na delegacia",
+      "natureza": "depoimento",
+      "fase": "inquerito",
+      "repetivel": true,
+      "declarante": "pessoa:evaristo suposto"
+    }
+  ],
+  "enunciados": [
+    {
+      "id": "E1002.1",
+      "fonte": "F1002.1",
+      "pagina": 2,
+      "trecho": "recebeu ligação do telefone (11) 91234-0000, de um homem que se disse gerente do banco",
+      "diz": "A vítima declarou ter recebido ligação da linha (11) 91234-0000, de homem que se disse gerente do banco.",
+      "entidades": [
+        "telefone:11912340000",
+        "data:10/03/2098"
+      ]
+    },
+    {
+      "id": "E1002.2",
+      "fonte": "F1002.1",
+      "pagina": 2,
+      "trecho": "acreditando no que ele dizia, transferiu R$ 8.000,00 para a conta ag. 0123 c/c 045.678-9",
+      "diz": "A vítima declarou que, acreditando no interlocutor, transferiu R$ 8.000,00 para a conta 0123/045.678-9.",
+      "entidades": [
+        "conta:123/456789",
+        "pessoa:berenice inventada"
+      ]
+    },
+    {
+      "id": "E1003.1",
+      "fonte": "F1003.1",
+      "pagina": 1,
+      "trecho": "Agência 123, conta 45678-9. Titular: AURELIO FICTICIO DA SILVA",
+      "diz": "O extrato registra Aurélio Fictício da Silva como titular da conta 123/45678-9.",
+      "entidades": [
+        "conta:123/456789",
+        "pessoa:aurelio ficticio da silva"
+      ]
+    },
+    {
+      "id": "E1003.2",
+      "fonte": "F1003.1",
+      "pagina": 2,
+      "trecho": "10/03/2098: crédito por transferência, R$ 8.000,00, remetente Berenice Inventada",
+      "diz": "O extrato registra crédito de R$ 8.000,00 em 10/03/2098, remetido por Berenice Inventada.",
+      "entidades": [
+        "conta:123/456789",
+        "pessoa:berenice inventada",
+        "data:10/03/2098"
+      ]
+    },
+    {
+      "id": "E1003.3",
+      "fonte": "F1003.1",
+      "pagina": 2,
+      "trecho": "10/03/2098: saque em terminal, R$ 7.900,00",
+      "diz": "O extrato registra saque de R$ 7.900,00 em terminal no mesmo dia do crédito.",
+      "entidades": [
+        "data:10/03/2098"
+      ]
+    },
+    {
+      "id": "E1004.1",
+      "fonte": "F1004.1",
+      "pagina": 1,
+      "trecho": "A vítima afirmou em suas declarações que transferiu R$ 8.000,00 para a conta 0123/45678-9",
+      "diz": "O relatório policial repete que a vítima afirmou ter transferido R$ 8.000,00 para a conta 0123/45678-9.",
+      "entidades": [
+        "conta:123/456789",
+        "telefone:11912340000"
+      ]
+    },
+    {
+      "id": "E1005.1",
+      "fonte": "F1005.1",
+      "pagina": 1,
+      "trecho": "A linha +55 (11) 91234-0000 está cadastrada em nome de Aurélio Fictício da Silva desde 02/01/2097",
+      "diz": "A operadora informa que a linha (11) 91234-0000 está cadastrada em nome de Aurélio Fictício da Silva.",
+      "entidades": [
+        "telefone:11912340000",
+        "pessoa:aurelio ficticio da silva"
+      ]
+    },
+    {
+      "id": "E1006.1",
+      "fonte": "F1006.1",
+      "pagina": 1,
+      "trecho": "fui eu que liguei para ela e pedi a transferência, porque estava devendo",
+      "diz": "Na delegacia, o réu declarou que foi ele quem ligou para a vítima e pediu a transferência.",
+      "entidades": [
+        "pessoa:aurelio ficticio da silva"
+      ],
+      "confissao": true
+    },
+    {
+      "id": "E1007.1",
+      "fonte": "F1007.1",
+      "pagina": 2,
+      "trecho": "confirmo que transferi oito mil reais no dia 10 de março, depois da ligação de um homem que se dizia gerente",
+      "diz": "Em juízo, a vítima confirmou a transferência de oito mil reais depois da ligação de homem que se dizia gerente.",
+      "entidades": [
+        "pessoa:berenice inventada"
+      ]
+    },
+    {
+      "id": "E1007.2",
+      "fonte": "F1007.1",
+      "pagina": 2,
+      "trecho": "a voz eu não saberia reconhecer",
+      "diz": "Em juízo, a vítima declarou que não saberia reconhecer a voz de quem ligou.",
+      "entidades": []
+    },
+    {
+      "id": "E1007.3",
+      "fonte": "F1007.2",
+      "pagina": 3,
+      "trecho": "em março o Aurélio tinha emprestado o chip do celular e o cartão do banco para o primo dele, o Dalmo",
+      "diz": "A testemunha declarou que em março o réu havia emprestado o chip e o cartão do banco ao primo Dalmo.",
+      "entidades": [
+        "pessoa:aurelio ficticio da silva",
+        "pessoa:dalmo"
+      ]
+    },
+    {
+      "id": "E1007.4",
+      "fonte": "F1007.3",
+      "pagina": 4,
+      "trecho": "não fiz ligação nenhuma; quem usava a minha linha e o meu cartão naquele mês era o meu primo Dalmo",
+      "diz": "Em juízo, o réu negou a ligação e disse que quem usava a linha e o cartão naquele mês era o primo Dalmo.",
+      "entidades": [
+        "pessoa:dalmo"
+      ]
+    },
+    {
+      "id": "E1009.1",
+      "fonte": "F1009.1",
+      "pagina": 1,
+      "trecho": "atendi o titular da conta no balcão no dia 10/03/2098 e ele perguntou se a transferência já tinha caído",
+      "diz": "O caixa declarou ter atendido o titular da conta no dia 10/03/2098, que perguntou se a transferência já havia caído.",
+      "entidades": [
+        "data:10/03/2098"
+      ]
+    }
+  ],
+  "entidades": [
+    {
+      "id": "pessoa:berenice inventada",
+      "tipo": "pessoa",
+      "nome": "Berenice Inventada",
+      "grafias": [
+        "Berenice Inventada",
+        "BERENICE INVENTADA"
+      ]
+    },
+    {
+      "id": "telefone:11912340000",
+      "tipo": "telefone",
+      "nome": "(11) 91234-0000",
+      "grafias": [
+        "(11) 91234-0000",
+        "11 91234-0000",
+        "+55 (11) 91234-0000"
+      ]
+    },
+    {
+      "id": "data:10/03/2098",
+      "tipo": "data",
+      "nome": "10/03/2098",
+      "grafias": [
+        "10/03/2098"
+      ]
+    },
+    {
+      "id": "conta:123/456789",
+      "tipo": "conta",
+      "nome": "ag. 0123 c/c 045.678-9",
+      "grafias": [
+        "ag. 0123 c/c 045.678-9",
+        "Agência 123, conta 45678-9",
+        "conta 0123/45678-9"
+      ]
+    },
+    {
+      "id": "pessoa:aurelio ficticio da silva",
+      "tipo": "pessoa",
+      "nome": "Aurélio Fictício da Silva",
+      "grafias": [
+        "Aurélio Fictício da Silva",
+        "AURÉLIO FICTÍCIO DA SILVA"
+      ]
+    },
+    {
+      "id": "pessoa:cassio imaginario",
+      "tipo": "pessoa",
+      "nome": "Cássio Imaginário",
+      "grafias": [
+        "Cássio Imaginário"
+      ]
+    },
+    {
+      "id": "pessoa:dalmo",
+      "tipo": "pessoa",
+      "nome": "Dalmo",
+      "grafias": [
+        "Dalmo"
+      ]
+    },
+    {
+      "id": "pessoa:evaristo suposto",
+      "tipo": "pessoa",
+      "nome": "Evaristo Suposto",
+      "grafias": [
+        "Evaristo Suposto"
+      ]
+    }
+  ],
+  "fatos": [
+    {
+      "id": "transferencia",
+      "texto": "A vítima transferiu R$ 8.000,00 para a conta 123/45678-9 em 10/03/2098."
+    },
+    {
+      "id": "engano",
+      "texto": "A vítima transferiu por acreditar que falava com o gerente do banco."
+    },
+    {
+      "id": "conta-do-reu",
+      "texto": "A conta que recebeu o valor é de titularidade de Aurélio."
+    },
+    {
+      "id": "linha-do-reu",
+      "texto": "A linha que ligou para a vítima está cadastrada em nome de Aurélio."
+    },
+    {
+      "id": "reu-ligou",
+      "texto": "Foi Aurélio quem ligou para a vítima."
+    },
+    {
+      "id": "reu-recebeu",
+      "texto": "Aurélio recebeu e sacou o valor."
+    },
+    {
+      "id": "reu-conferiu",
+      "texto": "Aurélio foi ao banco conferir se a transferência havia caído."
+    },
+    {
+      "id": "reu-sabia",
+      "texto": "Aurélio sabia que o valor vinha do engano da vítima."
+    },
+    {
+      "id": "primo-usava",
+      "texto": "Em março de 2098, quem usava a linha e o cartão de Aurélio era o primo Dalmo."
+    }
+  ],
+  "passos": [
+    {
+      "id": "p1",
+      "conclui": "transferencia",
+      "de": [
+        "E1002.2"
+      ],
+      "regra": "Quem relata ter feito uma transferência de valor e conta determinados costuma tê-la feito.",
+      "sentido": "apoia"
+    },
+    {
+      "id": "p2",
+      "conclui": "transferencia",
+      "de": [
+        "E1003.2"
+      ],
+      "regra": "O lançamento em extrato bancário costuma corresponder a uma operação real.",
+      "sentido": "apoia"
+    },
+    {
+      "id": "p3",
+      "conclui": "transferencia",
+      "de": [
+        "E1004.1"
+      ],
+      "regra": "O relatório policial costuma reproduzir com fidelidade o que foi declarado.",
+      "sentido": "apoia"
+    },
+    {
+      "id": "p4",
+      "conclui": "engano",
+      "de": [
+        "E1002.1",
+        "E1002.2"
+      ],
+      "regra": "Quem transfere logo após a ligação de alguém que se diz gerente costuma agir por acreditar nele.",
+      "sentido": "apoia"
+    },
+    {
+      "id": "p5",
+      "conclui": "engano",
+      "de": [
+        "E1007.1"
+      ],
+      "regra": "Quem confirma em juízo ter transferido depois da ligação de um suposto gerente costuma ter agido por acreditar nele.",
+      "sentido": "apoia"
+    },
+    {
+      "id": "p6",
+      "conclui": "conta-do-reu",
+      "de": [
+        "E1003.1"
+      ],
+      "regra": "O titular indicado pelo banco no extrato costuma ser o titular da conta.",
+      "sentido": "apoia"
+    },
+    {
+      "id": "p7",
+      "conclui": "linha-do-reu",
+      "de": [
+        "E1005.1",
+        "E1002.1"
+      ],
+      "regra": "O cadastro da operadora costuma indicar o titular da linha.",
+      "sentido": "apoia"
+    },
+    {
+      "id": "p8",
+      "conclui": "reu-ligou",
+      "de": [
+        "linha-do-reu"
+      ],
+      "regra": "Quem é titular da linha costuma ser quem a usa.",
+      "sentido": "apoia",
+      "objecao": "A titularidade da linha não diz quem a usava no dia; a defesa afirma empréstimo do chip."
+    },
+    {
+      "id": "p9",
+      "conclui": "reu-ligou",
+      "de": [
+        "E1006.1"
+      ],
+      "regra": "Quem admite fato contrário ao próprio interesse costuma dizer a verdade.",
+      "sentido": "apoia"
+    },
+    {
+      "id": "p10",
+      "conclui": "reu-recebeu",
+      "de": [
+        "transferencia",
+        "conta-do-reu",
+        "E1003.3"
+      ],
+      "regra": "Quem é titular da conta costuma ser quem a movimenta e saca.",
+      "sentido": "apoia"
+    },
+    {
+      "id": "p11",
+      "conclui": "reu-conferiu",
+      "de": [
+        "E1009.1",
+        "conta-do-reu"
+      ],
+      "regra": "Quem se apresenta no balcão como titular da conta costuma ser o titular.",
+      "sentido": "apoia"
+    },
+    {
+      "id": "p12",
+      "conclui": "reu-sabia",
+      "de": [
+        "reu-ligou",
+        "reu-recebeu"
+      ],
+      "regra": "Quem provoca a transferência e saca o valor no mesmo dia costuma saber de onde ele vem.",
+      "sentido": "apoia"
+    },
+    {
+      "id": "p13",
+      "conclui": "primo-usava",
+      "de": [
+        "E1007.3"
+      ],
+      "regra": "Testemunha compromissada que relata empréstimo de chip e cartão costuma relatar o que presenciou.",
+      "sentido": "apoia"
+    },
+    {
+      "id": "p14",
+      "conclui": "primo-usava",
+      "de": [
+        "E1007.4"
+      ],
+      "regra": "O réu pode dizer a verdade ao indicar quem usava seus bens.",
+      "sentido": "apoia"
+    },
+    {
+      "id": "c1",
+      "conclui": "reu-ligou",
+      "de": [
+        "E1007.3",
+        "E1007.4"
+      ],
+      "regra": "Se a linha estava com outra pessoa no período, o titular não costuma ser quem ligou.",
+      "sentido": "contraria"
+    },
+    {
+      "id": "c2",
+      "conclui": "primo-usava",
+      "de": [
+        "E1006.1"
+      ],
+      "regra": "Quem admite ter feito a ligação não tinha entregado a linha a outra pessoa naquele dia.",
+      "sentido": "contraria"
+    }
+  ],
+  "elementos": [
+    {
+      "id": "materialidade",
+      "nome": "Materialidade do estelionato",
+      "tipo": "materialidade"
+    },
+    {
+      "id": "autoria",
+      "nome": "Autoria de Aurélio",
+      "tipo": "autoria"
+    },
+    {
+      "id": "dolo",
+      "nome": "Dolo de Aurélio",
+      "tipo": "dolo"
+    }
+  ],
+  "hipoteses": [
+    {
+      "id": "h-materialidade",
+      "lado": "acusacao",
+      "elemento": "materialidade",
+      "texto": "A vítima foi enganada e transferiu o valor.",
+      "exige": [
+        "transferencia",
+        "engano"
+      ]
+    },
+    {
+      "id": "h-autoria",
+      "lado": "acusacao",
+      "elemento": "autoria",
+      "texto": "Aurélio ligou para a vítima e ficou com o valor.",
+      "exige": [
+        "reu-ligou",
+        "reu-recebeu"
+      ]
+    },
+    {
+      "id": "h-dolo",
+      "lado": "acusacao",
+      "elemento": "dolo",
+      "texto": "Aurélio agiu sabendo do engano.",
+      "exige": [
+        "reu-sabia",
+        "reu-conferiu"
+      ]
+    },
+    {
+      "id": "h-terceiro",
+      "lado": "defesa",
+      "elemento": "autoria",
+      "texto": "Um terceiro, o primo Dalmo, usou a linha e a conta de Aurélio.",
+      "exige": [
+        "primo-usava"
+      ]
+    }
+  ],
+  "desfechos": [
+    {
+      "id": "condenacao",
+      "nome": "Condenação de Aurélio",
+      "exige": [
+        "h-materialidade",
+        "h-autoria",
+        "h-dolo"
+      ],
+      "condenatorio": true
+    },
+    {
+      "id": "absolvicao-duvida",
+      "nome": "Absolvição por falta de prova da autoria",
+      "exige": [],
+      "bastaFaltar": [
+        "h-autoria"
+      ]
+    },
+    {
+      "id": "absolvicao-terceiro",
+      "nome": "Absolvição por autoria de terceiro",
+      "exige": [
+        "h-terceiro"
+      ]
+    }
+  ],
+  "contradicoes": [
+    {
+      "id": "xc1",
+      "entre": [
+        "E1006.1",
+        "E1007.4"
+      ],
+      "sobre": "Na delegacia o réu disse que ligou; em juízo, que não ligou."
+    }
+  ],
+  "montadaSobre": "1326d38310428d2a",
+  "leituraCetica": true
+}

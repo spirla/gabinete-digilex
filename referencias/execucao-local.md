@@ -17,6 +17,6 @@ Feche imediatamente cada aba ou janela do Chrome, caixa ou Área de Download, do
 
 ## Entrega e limites
 
-Conversa de processo segue `./contrato-caso.md`: a explicação e a proposta ficam no chat, e a peça sai pronta para colar no sistema processual; o Word sai só a pedido. Documento autônomo expressamente pedido preserva o formato de sua skill e usa o adaptador `./ambiente.md`. Não publique autos ou peças em serviço externo. HTML só a pedido expresso, nunca no lugar do Word.
+Conversa de processo segue `./contrato-caso.md`: a explicação e a proposta ficam no chat, e a peça de `minutar`, `minutar-criminal`, `revisar-minuta` e `parecer` sai sempre em Word, anexado na conversa e pronto para colar no sistema processual; os demais produtos têm Word só a pedido. Documento autônomo expressamente pedido preserva o formato de sua skill e usa o adaptador `./ambiente.md`. Não publique autos ou peças em serviço externo. HTML só a pedido expresso, nunca no lugar do Word.
 
 Para gerar Word, leia `./voz-e-formato.md`. Byte/hash e ZIP íntegro não provam conteúdo completo nem formatação visual. Mantenha prova de cada estado separada.

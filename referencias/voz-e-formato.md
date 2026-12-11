@@ -34,7 +34,7 @@ As regras de fecho, sucumbência e liberação de valores estão em `../skills/o
 
 ## Formato da entrega
 
-O relatório prático e a proposta sobre processo concreto são autossuficientes no chat, conforme `./contrato-caso.md`; não geram DOCX de análise por rotina. Sentença, decisão, despacho, peça não decisória, relatório processual, análise e roteiro de audiência saem no chat, prontos para ler e colar no PJe. O Word sai só quando o magistrado pedir. Pedido o Word, aplica-se o formato abaixo. Arquivo Markdown é fonte interna de trabalho, não segunda entrega, salvo quando o próprio produto é uma nota do acervo. Não se entrega arquivo com extensão `.docx` que não seja pacote Word válido. Se o ambiente não permitir criar e validar o artefato pedido, informa-se o impedimento; não se troca por `.md`, bloco de código ou texto solto em silêncio.
+O relatório prático e a proposta sobre processo concreto são autossuficientes no chat, conforme `./contrato-caso.md`; não geram DOCX de análise por rotina. Sentença, decisão e despacho, em `minutar`, `minutar-criminal` e `revisar-minuta`, e a peça não decisória de `parecer` saem sempre em Word, anexado na interface do host sem que o magistrado peça. A peça inteira não vai para o chat, que leva só as alterações e limitações relevantes e o contrato do caso. Relatório processual, análise e roteiro de audiência saem no chat, prontos para ler, com Word só a pedido. Todo Word segue o formato abaixo. Arquivo Markdown é fonte interna de trabalho, não segunda entrega, salvo quando o próprio produto é uma nota do acervo. Não se entrega arquivo com extensão `.docx` que não seja pacote Word válido. Se o ambiente não permitir criar e validar o artefato devido, informa-se o impedimento; não se troca por `.md`, bloco de código ou texto solto em silêncio.
 
 Parâmetros da página no DOCX: A4, Arial 12, margens de 2 cm, texto justificado, entrelinhas 1,15, recuo de primeira linha de 1,5 cm e 8 pt após parágrafo. Citações usam recuo esquerdo de 4 cm, sem primeira linha; títulos internos ficam em negrito. A formatação vai aplicada parágrafo a parágrafo, e não só no estilo do documento. Preservam-se seções, subtítulos, negritos e a ordem do modelo.
 
@@ -60,11 +60,11 @@ Forma dos parágrafos, títulos e caixa: `../skills/orientacoes-judiciais/refere
 
 ### A entrega do Word
 
-Pedido o Word, gere-o depois das conferências da skill do produto e, quando couber, da fase final de prosa de `./fase-final-de-prosa.md`.
+Na peça de `minutar`, `minutar-criminal`, `revisar-minuta` e `parecer`, o Word sai sempre, ao concluir a minuta ou a revisão, sem esperar pedido. Gere-o depois das conferências da skill do produto e, quando couber, da fase final de prosa de `./fase-final-de-prosa.md`: o texto de entrada é o final. Nos demais produtos, o Word sai só a pedido, na mesma ordem.
 
-Sem pedido de Word, a peça entregue no chat passa antes pela trava do conversor, sem gravar arquivo: `../scripts/gerar_docx.py --validar`, com `--inventario` quando houver. Com pedido, o `.docx` é o arquivo que o magistrado lê, confere e cola no PJe, e a versão de trabalho em Markdown não vira segunda entrega.
+O `.docx` é o arquivo que o magistrado lê, confere e cola no PJe. A versão de trabalho em Markdown não vira segunda entrega, e a peça inteira não se repete no chat. Produto que sai no chat sem Word passa antes pela trava do conversor, sem gravar arquivo: `../scripts/gerar_docx.py --validar`, com `--inventario` quando houver.
 
-O arquivo sai de `../scripts/gerar_docx.py`, gravado diretamente em `Entregas/<CNJ>/`, com `--inventario` sempre que existir `Entregas/<CNJ>/material/_inventario-<CNJ>.json`. Sem inventário, confira os `Num.` diretamente nos autos; a ausência da trava automática só precisa ser informada quando material para o resultado.
+O arquivo sai de `../scripts/gerar_docx.py`, gravado diretamente em `Entregas/<CNJ>/<CNJ>__<TIPO>.docx`, com `--inventario` sempre que existir `Entregas/<CNJ>/material/_inventario-<CNJ>.json`. Sem inventário, confira os `Num.` diretamente nos autos; a ausência da trava automática só precisa ser informada quando material para o resultado. O Word da peça nunca sai do gerador da biblioteca de modelos (`biblioteca-modelos/**/_gerador`, `genall.js`), que serve só para criar e regenerar modelos.
 
 #### Saída única em Entregas
 
@@ -79,13 +79,13 @@ Toda peça ou produto de processo grava somente em `Entregas/`; não há `Output
 
 O nome não leva sufixo como `revisada`, `final` ou `refinada`: a nova versão passa a ser a vigente depois que a anterior vai para `historico/`. Temporários seguem `./execucao-local.md`.
 
-A conferência mecânica integra a própria gravação: uma execução de `gerar_docx.py` basta no fluxo normal. O gerador imprime uma linha `BLOQUEIO:` para cada impedimento e uma linha `AVISO:` para cada ponto a rever; havendo bloqueio, recusa o arquivo e termina com código 1. `--validar` aplica a mesma trava sem gravar a saída: é a conferência da peça entregue no chat e não é etapa obrigatória antes da geração do Word. Um `BLOQUEIO:` é diagnóstico a investigar na minuta, no inventário e na ferramenta. Corrija somente o texto ou dado de entrada incorreto; se ambos estiverem certos, delimite ou corrija o defeito do gerador. O script nunca se contorna — nem gerando o Word por outro meio, nem acrescentando `Num.` sem documento, nem alterando fato correto para calar a trava. Aviso se examina no contexto: clichê em texto novo sai; dentro de transcrição conferida, aplica-se `../skills/escrever-prosa/referencias/citacao-de-prova.md`.
+A conferência mecânica integra a própria gravação: uma execução de `gerar_docx.py` basta no fluxo normal. O gerador imprime uma linha `BLOQUEIO:` para cada impedimento e uma linha `AVISO:` para cada ponto a rever; havendo bloqueio, recusa o arquivo e termina com código 1. `--validar` aplica a mesma trava sem gravar a saída: é a conferência do produto entregue no chat e não é etapa obrigatória antes da geração do Word. Um `BLOQUEIO:` é diagnóstico a investigar na minuta, no inventário e na ferramenta. Corrija somente o texto ou dado de entrada incorreto; se ambos estiverem certos, delimite ou corrija o defeito do gerador. O script nunca se contorna — nem gerando o Word por outro meio, nem acrescentando `Num.` sem documento, nem alterando fato correto para calar a trava. Aviso se examina no contexto: clichê em texto novo sai; dentro de transcrição conferida, aplica-se `../skills/escrever-prosa/referencias/citacao-de-prova.md`.
 
 Erro da ferramenta não autoriza alterar dado correto. Confira a fonte e o formato; se a minuta e o inventário estiverem certos, corrija ou delimite o defeito do gerador. Nunca mude fato, `Num.`, citação ou conclusão verdadeira apenas para obter saída verde.
 
-Antes do envio, inspeciona-se o pacote: abre como ZIP, contém `word/document.xml`, passa em `testzip()` e conserva a peça inteira.
+Antes de anexar, inspeciona-se o pacote: abre como ZIP, contém `word/document.xml`, passa em `testzip()` sem erro e conserva a peça inteira.
 
-O Word fica como arquivo local acessível na conversa pela operação definida em `./ambiente.md` para o host atual. Leia apenas esse adaptador de ambiente; não suponha que todo host ofereça anexo nativo nem use o nome de uma ferramenta de outro host. Nunca publique a peça em serviço externo, porque ela leva número de processo, nome de parte e ID de documento.
+O Word aparece anexado na interface da conversa, sem que o magistrado peça, pela operação de arquivo definida em `./ambiente.md` para o host atual. Leia apenas esse adaptador de ambiente; não suponha que todo host ofereça anexo nativo nem use o nome de uma ferramenta de outro host. Nunca publique a peça em serviço externo, porque ela leva número de processo, nome de parte e ID de documento.
 
 Na revisão de minuta, o pedido já autoriza correções demonstráveis e refinamento. Em qualquer rotina, alteração material e risco aberto são resumidos no chat; microcorreção, diff integral, painel lateral e JSON de achados ficam fora da entrega.
 

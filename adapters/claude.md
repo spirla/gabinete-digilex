@@ -4,7 +4,7 @@ Este adaptador trata da entrega local de artefatos e da delegação no Claude Co
 
 ## Entrega
 
-Depois de gravar e conferir o arquivo no destino pedido pelo fluxo, disponibilize-o pela operação local de arquivo oferecida pela sessão do Claude Code. Se a sessão não expuser uma operação de anexo, informe o caminho absoluto do arquivo para abertura local.
+Depois de gravar e conferir o arquivo no destino pedido pelo fluxo, anexe-o com `SendUserFile`, passando o caminho absoluto em `files`, `display: "attach"` e `status: "normal"`. O arquivo aparece na interface sem que o magistrado peça. Se a sessão não expuser `SendUserFile`, informe o caminho absoluto do arquivo para abertura local.
 
 Não publique o arquivo em serviço externo. Se o magistrado não puder acessar o caminho local, registre impedimento real e não declare a entrega concluída.
 

@@ -267,8 +267,10 @@ def test_o_ponteiro_do_formato_continua_resolvendo():
 
 def test_o_docx_e_o_arquivo_final_para_uso_no_pje():
     corpo = secao(VOZ, "## Formato da entrega")
-    assert "Sentença, decisão, despacho, peça não decisória, relatório processual, análise e roteiro de audiência saem no chat" in corpo
-    assert "O Word sai só quando o magistrado pedir" in corpo
+    assert "e a peça não decisória de `parecer` saem sempre em Word, anexado na interface do host sem que o magistrado peça" in corpo
+    assert "A peça inteira não vai para o chat" in corpo
+    assert "Relatório processual, análise e roteiro de audiência saem no chat, prontos para ler, com Word só a pedido" in corpo
+    assert "O Word sai só quando o magistrado pedir" not in corpo
     assert "pronto já na primeira resposta" not in corpo
     assert "pacote Word válido" in corpo
     for parametro in ("A4", "Arial 12", "2 cm", "justificado", "1,15", "1,5 cm"):
@@ -344,9 +346,9 @@ def test_o_readme_reflete_a_rotina_direta():
 
 # ───────────────────── contrato prático das dez rotinas ─────────────────────
 
-def test_sem_pedido_a_peca_sai_no_chat_pela_trava_do_conversor():
+def test_produto_no_chat_sem_word_passa_pela_trava_do_conversor():
     corpo = secao(VOZ, CONFERENCIA)
-    assert "Sem pedido de Word, a peça entregue no chat passa antes pela trava do conversor" in corpo
+    assert "Produto que sai no chat sem Word passa antes pela trava do conversor" in corpo
     assert "`../scripts/gerar_docx.py --validar`" in corpo
     assert "Markdown não vira segunda entrega" in corpo
     assert "sai só em Word" not in corpo
@@ -413,9 +415,11 @@ def test_a_entrega_de_word_aponta_para_o_adaptador_do_host(caminho):
     assert "`../../referencias/ambiente.md`" in corpo
 
 
-def test_minuta_revisao_relatorio_analise_e_audiencia_entregam_no_chat_e_word_a_pedido():
-    assert "entrega no chat a peça pronta para o PJe, com Word só a pedido" in frontmatter(MINUTAR)
-    assert "Entrega a peça revisada no chat, com Word só a pedido" in frontmatter(REVISAR)
+def test_peca_sai_em_word_e_relatorio_analise_e_audiencia_no_chat():
+    assert "entrega a peça pronta para o PJe sempre em Word, anexado na conversa" in frontmatter(MINUTAR)
+    assert "Entrega a peça revisada sempre em Word, anexado na conversa" in frontmatter(REVISAR)
+    for caminho in (MINUTAR, REVISAR, PARECER):
+        assert "Word só a pedido" not in ler(caminho), caminho
     assert "Relatório, cronologia e pendências saem no chat" in frontmatter(RELATORIO)
     assert "relatório prático e avaliação no chat" in frontmatter(ANALISAR)
     assert "DOCX de análise apenas quando pedido" in frontmatter(ANALISAR)
@@ -427,7 +431,7 @@ def test_minuta_revisao_relatorio_analise_e_audiencia_entregam_no_chat_e_word_a_
 def test_parecer_distingue_chat_de_peca_em_word():
     fm = frontmatter(PARECER)
     assert "Consulta sai diretamente no chat" in fm
-    assert "peça sai no chat, pronta para o PJe, com Word só a pedido" in fm
+    assert "peça sai sempre em Word, pronta para o PJe e anexada na conversa" in fm
     assert "gerar_html.py" not in ler(PARECER)
 
 
@@ -723,3 +727,41 @@ def test_composicao_nao_depende_dos_diagnosticos_subordinados():
     assert destinos <= {NUCLEO.resolve(), VOZ.resolve(), FASE_FINAL.resolve()}
     for origem in (MINUTAR, REVISAR, CRIAR, LEITURA_MODELOS, VOZ, NUCLEO, CONTRATO):
         assert "### Primeira versão e critério de conclusão" not in ler(origem)
+
+
+@pytest.mark.parametrize("caminho", [MINUTAR, REVISAR, PARECER])
+def test_a_peca_gera_word_sempre_pelo_conversor_e_anexa_sem_pedido(caminho):
+    corpo = secao(caminho, "## Entregar")
+    assert "`../../scripts/gerar_docx.py`" in corpo
+    assert "sem esperar pedido" in corpo
+    assert "`../../referencias/ambiente.md`" in corpo
+    assert "Pedido o Word" not in corpo
+
+
+def test_minutar_criminal_herda_o_word_sempre_anexado():
+    corpo = ler(CRIMINAL)
+    assert "com o Word sempre gerado e anexado" in corpo
+
+
+def test_a_entrega_do_word_e_sempre_para_a_peca_e_nunca_pelo_gerador_dos_modelos():
+    corpo = secao(VOZ, "### A entrega do Word")
+    assert "o Word sai sempre, ao concluir a minuta ou a revisão, sem esperar pedido" in corpo
+    assert "o texto de entrada é o final" in corpo
+    assert "Nos demais produtos, o Word sai só a pedido" in corpo
+    assert "`genall.js`" in corpo and "serve só para criar e regenerar modelos" in corpo
+    assert "Antes de anexar, inspeciona-se o pacote" in corpo
+    assert "`word/document.xml`" in corpo and "`testzip()` sem erro" in corpo
+    assert "sem que o magistrado peça" in corpo
+
+
+def test_o_adaptador_do_claude_code_anexa_por_sendUserFile():
+    corpo = (RAIZ / "adapters" / "claude.md").read_text(encoding="utf-8")
+    assert "`SendUserFile`" in corpo and '`display: "attach"`' in corpo
+    assert "sem que o magistrado peça" in corpo
+    portatil = ler(REFERENCIAS / "ambiente.md")
+    assert "sem que o magistrado peça" in portatil
+
+
+@pytest.mark.parametrize("caminho", [RELATORIO, AUDIENCIA])
+def test_produtos_nao_decisorios_continuam_com_word_a_pedido(caminho):
+    assert "Word só a pedido" in frontmatter(caminho)

@@ -25,13 +25,16 @@ Cada uma dispara por linguagem natural e também se invoca direto pelo nome qual
 | `configurar-gabinete` | Primeira instalação, troca de vara, de pasta ou de máquina, ou lote novo de modelos: registra nome, cargo e vara, forma o acervo do gabinete, organiza os modelos por matéria, retira dados de partes e processos e, a pedido, revisa os modelos em grill. |
 | `assessor` | A dúvida é de acervo, de direito ou de processo e não é o produto fechado de nenhuma das outras: o que existe na matéria, o que já foi pesquisado, o que ficou decidido, como funciona um instituto, organizar material que já foi fornecido. |
 | `coletar-norma` | Uma norma ainda não está no acervo; coleta, valida e retoma a tarefa jurídica sem nova ordem. |
-| `minutar` | Os autos estão na mesa e o produto é uma peça; entrega no chat a peça pronta para o PJe, com Word só a pedido. |
+| `minutar` | Os autos estão na mesa e o produto é uma peça; entrega a peça pronta para o PJe sempre em Word, anexado na conversa. |
 | `minutar-criminal` | Os autos são criminais: camada sobre a anterior, com padrão de prova, lei penal no tempo, dosimetria, regime e determinações finais. |
 | `escrever-prosa` | O trabalho é o texto: escrever, reescrever ou refinar a prosa própria. É a camada que as demais abrem para escrever. |
 | `relatorio-processual` | Narrativa completa e pendências saem no chat; Word só a pedido. |
 | `analisar-processo` | Panorama, prova, desfechos e riscos no chat; documento autônomo apenas quando pedido. |
-| `parecer` | Consulta pontual sai no chat; ofício, intimação e outra peça não decisória saem no chat, com Word só a pedido. |
-| `revisar-minuta` | Já existe minuta de assessor e o produto é a versão conferida e refinada, entregue no chat com os riscos materiais resumidos; Word só a pedido. |
+| `mapa-de-provas` | O magistrado pede o mapa, ou a prova é extensa ou está em confronto: o que cada prova diz, que fato sustenta, o que se infere e o que falta a cada desfecho, sem grau. Base conferida por código, vista em HTML e cada ponto controvertido levado ao magistrado em pergunta. Autos simples seguem sem mapa. |
+| `mapa-de-provas-criminal` | Os autos são criminais: camada sobre a anterior, com as travas da lei penal e os desfechos do art. 386 do CPP. |
+| `mapa-de-provas-rural` | O pedido depende de tempo rural: camada sobre a comum, que separa prova material de prova pessoal e mostra, ano a ano, o que cobre o período a comprovar. |
+| `parecer` | Consulta pontual sai no chat; ofício, intimação e outra peça não decisória saem sempre em Word, anexado na conversa. |
+| `revisar-minuta` | Já existe minuta de assessor e o produto é a versão conferida e refinada, entregue sempre em Word, anexado na conversa, com os riscos materiais resumidos no chat. |
 | `pesquisar-tema` | Pesquisa completa, citada e gravada numa única passagem; se houver modelo no pedido, continua nele. |
 | `auditar-modelos` | A régua de prosa mudou ou o acervo precisa de conferência: lê os geradores, entrega achados e corrige na fonte quando autorizado. |
 | `criar-modelo` | Cria ou mantém o modelo, gera apenas o alvo, confere e sincroniza. |

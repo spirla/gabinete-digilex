@@ -4,7 +4,7 @@ Este adaptador trata da entrega local de artefatos e da delegação no Codex. El
 
 ## Entrega
 
-Depois de gravar e conferir o arquivo no destino pedido pelo fluxo, apresente-o na conversa pelo recurso local de arquivo do Codex. Quando a resposta aceitar links locais, use um link Markdown com caminho absoluto, como `[minuta.docx](/caminho/absoluto/minuta.docx)`, para que o magistrado possa abrir o artefato.
+Depois de gravar e conferir o arquivo no destino pedido pelo fluxo, anexe-o à conversa pelo recurso local de arquivo do Codex, sem esperar pedido. Quando a resposta aceitar links locais, use um link Markdown com caminho absoluto, como `[minuta.docx](/caminho/absoluto/minuta.docx)`, para que o magistrado possa abrir o artefato.
 
 Não publique o arquivo em serviço externo. Se o recurso local estiver indisponível, informe o caminho absoluto e a limitação; se o magistrado não puder acessar esse caminho, registre impedimento real e não declare a entrega concluída.
 

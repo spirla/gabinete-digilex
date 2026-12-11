@@ -4,7 +4,7 @@ Este adaptador trata da entrega local de artefatos e da delegação no Cursor. E
 
 ## Entrega
 
-Depois de gravar e conferir o arquivo no destino pedido pelo fluxo, apresente o caminho absoluto na conversa e abra o arquivo no workspace quando a sessão oferecer essa operação local.
+Depois de gravar e conferir o arquivo no destino pedido pelo fluxo, apresente o caminho absoluto na conversa e abra o arquivo no workspace, sem esperar pedido, quando a sessão oferecer essa operação local.
 
 Não publique o arquivo em serviço externo. Se o arquivo não puder ser aberto pelo magistrado no workspace, registre impedimento real e não declare a entrega concluída.
 

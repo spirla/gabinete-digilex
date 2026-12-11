@@ -26,7 +26,7 @@ Construa uma tabela curta dos documentos decisivos: **Num./página; titular; dat
 
 Leia visualmente páginas decisivas quando manuscritas, digitalizadas ou quando o texto extraído não permitir conferir data, profissão, empregador ou titular. Examine também as páginas contíguas relevantes da CTPS e confronte CNIS, vínculos simultâneos, rasuras e versões. Registre a divergência que precisa de esclarecimento, sem corrigir datas por plausibilidade. Documento ilegível é limitação de leitura, não ausência de prova.
 
-Indique na preparação quais documentos **podem constituir início material**, por quê e com quais limites. A conclusão sobre suficiência do conjunto depende da instrução. Uma lacuna entre documentos não equivale à ausência absoluta de suporte material.
+Indique na preparação quais documentos **podem constituir início material**, por quê e com quais limites. A conclusão sobre suficiência do conjunto depende da instrução. Uma lacuna entre documentos não equivale à ausência absoluta de suporte material. A pedido do magistrado, ou com prova material e pessoal em confronto, monte antes o mapa por `../mapa-de-provas-rural/SKILL.md` e tire as perguntas dos anos que a linha do tempo mostra só com prova pessoal ou com prova contrária.
 
 ## Transformar as controvérsias em roteiro
 

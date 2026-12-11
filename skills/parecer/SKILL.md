@@ -1,7 +1,7 @@
 ---
 name: parecer
 description: >-
-  Use para consulta pontual sobre tese, cenário, risco ou próximo ato, com ou sem processo, e para peça não decisória sem modelo, como ofício ou intimação. Consulta sai diretamente no chat; peça sai no chat, pronta para o PJe, com Word só a pedido. Panorama integral é analisar-processo; sentença, decisão e despacho decisório vão para minutar.
+  Use para consulta pontual sobre tese, cenário, risco ou próximo ato, com ou sem processo, e para peça não decisória sem modelo, como ofício ou intimação. Consulta sai diretamente no chat; peça sai sempre em Word, pronta para o PJe e anexada na conversa. Panorama integral é analisar-processo; sentença, decisão e despacho decisório vão para minutar.
 ---
 
 # Parecer sobre ponto jurídico
@@ -24,6 +24,6 @@ Ofício, intimação e expediente que transmitam determinação documentada pode
 
 Consulta e comparação saem no chat. Parecer em arquivo, quando pedido: `Entregas/<CNJ>/interno/<CNJ>__PARECER-INTERNO.docx`, com a primeira linha “Parecer de uso interno.”
 
-Peça não decisória sai no chat, sem parecer anexado, conferida pela trava de `../../referencias/voz-e-formato.md`, `### A entrega do Word`. Pedido o Word, grave-o em `Entregas/<CNJ>/<CNJ>__OFICIO.docx` ou `<CNJ>__DESPACHO.docx` e disponibilize por `../../referencias/ambiente.md`. Informe fontes, decisões e limitações materiais; dispense artefatos de conferência e microcorreções.
+Peça não decisória sai sempre em Word, sem parecer anexado, gerado com `../../scripts/gerar_docx.py` a partir do texto final, por `../../referencias/voz-e-formato.md`, `### A entrega do Word`. Grave-o em `Entregas/<CNJ>/<CNJ>__OFICIO.docx` ou `<CNJ>__DESPACHO.docx`, com a versão anterior movida para `historico/`, confira o pacote e anexe-o pela operação de `../../referencias/ambiente.md`, sem esperar pedido. No chat ficam só fontes, decisões e limitações materiais, sem a peça inteira; dispense artefatos de conferência e microcorreções.
 
 Antes de entregar a resposta no chat ou de gerar o DOCX, execute `../../referencias/fase-final-de-prosa.md`.

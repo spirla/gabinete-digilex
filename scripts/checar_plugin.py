@@ -33,6 +33,9 @@ HOST_MANIFESTS = (
 
 PALAVRA_DA_MODALIDADE = {
     "analisar-processo": "análise",
+    "mapa-de-provas": "provas",
+    "mapa-de-provas-criminal": "criminais",
+    "mapa-de-provas-rural": "segurado especial",
     "assessor": "plantão",
     "auditar-modelos": "auditoria",
     "coletar-norma": "norma",

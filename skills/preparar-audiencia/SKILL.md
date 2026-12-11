@@ -30,7 +30,7 @@ A preparação identifica objeto, participantes, questões e pendências em pros
 
 ## Formular o roteiro
 
-Adapte os blocos aos pontos ainda dependentes de prova oral. Cada pergunta específica se apoia no fato documentado; sua vinculação ao `Num.` fica na preparação. Preserve a ordem das oitivas, direitos, advertências, contradita e limitações legais da pessoa ouvida conforme o roteiro. Aberturas e advertências ficam fora da lista numerada de perguntas.
+Adapte os blocos aos pontos ainda dependentes de prova oral. Cada pergunta específica se apoia no fato documentado; sua vinculação ao `Num.` fica na preparação. Preserve a ordem das oitivas, direitos, advertências, contradita e limitações legais da pessoa ouvida conforme o roteiro. Aberturas e advertências ficam fora da lista numerada de perguntas. Em instrução com prova já produzida, tire esses pontos das lacunas do mapa de `../mapa-de-provas/SKILL.md` (nos autos criminais, `../mapa-de-provas-criminal/SKILL.md`): fato sem prova, só com elemento da investigação, de origem única, com objeção ou com contradição aberta.
 
 Escreva fala pronta para a sala: uma pergunta e um fato por linha, aberta antes de fechada, com seguimento condicionado quando a resposta mudar o caminho. Comece a testemunha pela origem de seu conhecimento. Pergunte por percepção, sem induzir, fornecer resposta ou pedir conclusão jurídica. Documento já disponível só motiva pergunta se autenticidade, autoria, contexto ou reconhecimento forem relevantes.
 

@@ -1,5 +1,24 @@
 # Mudanças
 
+## 3.16.0 — 2026-12-11
+
+- Entram três skills de mapa de provas, opcionais: usam-se a pedido do magistrado ou quando a prova é extensa ou está em confronto, e autos simples seguem sem mapa. `mapa-de-provas` é a comum; `mapa-de-provas-criminal` e `mapa-de-provas-rural` são camadas sobre ela, como `minutar-criminal` é de `minutar`.
+- A comum monta a base de prova do processo em quatro camadas (fonte, enunciado, fato, versão e desfecho), com inventário de todos os documentos e trecho literal com página em cada enunciado, e entrega a vista em HTML e o quadro de desfechos: o que cada um exige, tem e falta, o elo fraco com o motivo e as pendências.
+- O cálculo não dá grau a prova. Devolve o estado do fato (`sem_prova`, `nao_contestado`, `controvertido`) e os dados objetivos por extenso: origens independentes, fase em que a prova foi colhida, número de inferências, objeção pendente. A leitura está em `skills/mapa-de-provas/referencias/estado-e-dados.md`.
+- O ponto controvertido vai ao magistrado em pergunta, um por vez, no cível e no criminal: o ponto, o que apoia, o que contraria, o que os autos não respondem, opções e recomendação identificada como proposta. A resposta entra no fato em `valoracao`, e o mapa é recalculado.
+- A criminal traz as travas dos arts. 155, 158 e 197 do CPP e do art. 4º, § 16, da Lei 12.850/2013, o aviso do art. 226 do CPP e os desfechos pelo art. 386, em `referencias/travas-penais.md`.
+- A rural segue o modelo de segurado especial do magistrado: cada fonte é classificada como prova material ou pessoal pelo conteúdo, com os anos que cobre e em nome de quem está, e `scripts/rural.py` gera a linha do tempo do período a comprovar (material da parte, de familiar, só pessoal, sem prova e o que contraria). As regras ficam em `referencias/prova-material-e-pessoal.md`, com a fonte que o modelo cita; nenhuma é aplicada por código.
+- Os scripts são Python padrão, em `skills/mapa-de-provas/scripts/` (`base.py`, `conferir_trechos.py`, `texto_dos_autos.py`, `vista.py`) e `skills/mapa-de-provas-rural/scripts/rural.py`. `scripts/test_mapa_de_provas.py` e `scripts/test_mapa_de_provas_rural.py` rodam sobre processos fictícios; o primeiro confere a base contra o cálculo do Digilex no que os dois têm em comum.
+- `analisar-processo`, `minutar`, `minutar-criminal`, `preparar-audiencia`, `preparar-audiencia-rural` e `revisar-minuta` ganham uma linha que chama o mapa na condição acima.
+- `checar_plugin.py`, os manifests, o README e o inventário de distribuição passam a enumerar as skills. A versão do pacote não muda.
+
+## 3.15.0 — 2026-12-07
+
+- Toda peça de `minutar`, `minutar-criminal`, `revisar-minuta` e `parecer` sai sempre em Word, gerado por `scripts/gerar_docx.py` a partir do texto final e anexado na interface do host sem que o magistrado peça. Fica revogada a regra "peça no chat, Word só a pedido" da 3.6.0. O chat leva só as alterações e limitações relevantes e o contrato do caso; a peça inteira não vai para ele.
+- O Word grava em `Entregas/<CNJ>/<CNJ>__<TIPO>.docx`, com a versão anterior em `historico/`, e o pacote é conferido antes do anexo (ZIP válido, `word/document.xml`, `testzip()` sem erro). O gerador da biblioteca de modelos (`_gerador`, `genall.js`) não produz o Word da peça.
+- `referencias/ambiente.md` e os adaptadores passam a anexar sem esperar pedido; no Claude Code, por `SendUserFile` com `display: "attach"`.
+- `preparar-audiencia`, `preparar-audiencia-rural`, `relatorio-processual` e `analisar-processo` continuam com Word só a pedido.
+
 ## 3.14.0 — 2026-12-04
 
 - O repositório passa a publicar a apostila "IA no trabalho judicial e acadêmico" em `apostila/`, com `versao.json`. A pasta fica fora dos pacotes.

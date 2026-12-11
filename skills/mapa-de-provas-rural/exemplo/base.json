@@ -1,0 +1,578 @@
+{
+  "versao": 1,
+  "processo": "0000002-45.2099.4.03.9999",
+  "area": "civel",
+  "documentos": [
+    {
+      "id": "3001",
+      "arquivo": "001-3001.txt",
+      "hash": "41531660f493ce3b",
+      "paginas": 1,
+      "estado": "lido",
+      "alegacoes": [
+        {
+          "lado": "autor",
+          "texto": "Trabalhou na lavoura em economia familiar de 2084 a 2098."
+        }
+      ]
+    },
+    {
+      "id": "3002",
+      "arquivo": "002-3002.txt",
+      "hash": "3b2350b2a7eda615",
+      "paginas": 1,
+      "estado": "lido"
+    },
+    {
+      "id": "3003",
+      "arquivo": "003-3003.txt",
+      "hash": "c5755adf3837685e",
+      "paginas": 2,
+      "estado": "lido"
+    },
+    {
+      "id": "3004",
+      "arquivo": "004-3004.txt",
+      "hash": "0d414d57b0bede29",
+      "paginas": 1,
+      "estado": "lido"
+    },
+    {
+      "id": "3005",
+      "arquivo": "005-3005.txt",
+      "hash": "1c1b52e5f0bb9e15",
+      "paginas": 1,
+      "estado": "lido"
+    },
+    {
+      "id": "3006",
+      "arquivo": "006-3006.txt",
+      "hash": "fd82fd16b61101ff",
+      "paginas": 1,
+      "estado": "lido"
+    },
+    {
+      "id": "3007",
+      "arquivo": "007-3007.txt",
+      "hash": "a3cd1059902fe3c3",
+      "paginas": 1,
+      "estado": "lido",
+      "alegacoes": [
+        {
+          "lado": "reu",
+          "texto": "Os documentos não cobrem a carência e a família vivia de renda urbana em 2093 e 2094."
+        }
+      ]
+    },
+    {
+      "id": "3008",
+      "arquivo": "008-3008.txt",
+      "hash": "f5cc5021c7fe9dff",
+      "paginas": 2,
+      "estado": "lido"
+    },
+    {
+      "id": "3009",
+      "arquivo": "009-3009.txt",
+      "hash": "921dfeab40f3d32f",
+      "paginas": 1,
+      "estado": "sem_conteudo",
+      "motivo": "certidão de publicação"
+    }
+  ],
+  "fontes": [
+    {
+      "id": "F3002",
+      "documento": "3002",
+      "descricao": "Certidão de casamento de 2085, com o marido qualificado como lavrador",
+      "natureza": "documento",
+      "fase": "juizo",
+      "repetivel": true,
+      "especie": "material",
+      "anos": {
+        "de": 2085,
+        "ate": 2085
+      },
+      "emNomeDe": "pessoa:honorio ficticio"
+    },
+    {
+      "id": "F3003",
+      "documento": "3003",
+      "descricao": "Notas de produtor rural em nome da autora",
+      "natureza": "documento",
+      "fase": "juizo",
+      "repetivel": true,
+      "especie": "material",
+      "anos": {
+        "de": 2088,
+        "ate": 2091
+      },
+      "emNomeDe": "pessoa:marilda inventada"
+    },
+    {
+      "id": "F3004",
+      "documento": "3004",
+      "descricao": "Declaração escrita do vizinho Epaminondas Suposto, de 2099",
+      "natureza": "documento",
+      "fase": "juizo",
+      "repetivel": true,
+      "especie": "pessoal",
+      "anos": {
+        "de": 2084,
+        "ate": 2098
+      },
+      "declarante": "pessoa:epaminondas suposto",
+      "vinculo": "vizinho da autora; declaração feita para o processo"
+    },
+    {
+      "id": "F3005",
+      "documento": "3005",
+      "descricao": "CNIS do marido, com vínculo urbano de motorista",
+      "natureza": "documento",
+      "fase": "juizo",
+      "repetivel": true,
+      "especie": "material",
+      "anos": {
+        "de": 2093,
+        "ate": 2094
+      },
+      "emNomeDe": "pessoa:honorio ficticio",
+      "contrario": "Vínculo urbano do marido da autora"
+    },
+    {
+      "id": "F3006",
+      "documento": "3006",
+      "descricao": "Ficha de filiação ao sindicato rural, de 2095, em nome da autora",
+      "natureza": "documento",
+      "fase": "juizo",
+      "repetivel": true,
+      "especie": "material",
+      "anos": {
+        "de": 2095,
+        "ate": 2095
+      },
+      "emNomeDe": "pessoa:marilda inventada"
+    },
+    {
+      "id": "F3008.1",
+      "documento": "3008",
+      "descricao": "Depoimento da testemunha Deolinda Imaginária em audiência",
+      "natureza": "depoimento",
+      "fase": "juizo",
+      "repetivel": true,
+      "especie": "pessoal",
+      "anos": {
+        "de": 2084,
+        "ate": 2098
+      },
+      "declarante": "pessoa:deolinda imaginaria"
+    },
+    {
+      "id": "F3008.2",
+      "documento": "3008",
+      "descricao": "Depoimento da testemunha Belarmino Hipotético em audiência",
+      "natureza": "depoimento",
+      "fase": "juizo",
+      "repetivel": true,
+      "especie": "pessoal",
+      "anos": {
+        "de": 2090,
+        "ate": 2098
+      },
+      "declarante": "pessoa:belarmino hipotetico"
+    }
+  ],
+  "enunciados": [
+    {
+      "id": "E3002.1",
+      "fonte": "F3002",
+      "pagina": 1,
+      "trecho": "casaram-se Honório Fictício, lavrador, e Marilda Inventada, do lar",
+      "diz": "A certidão de 2085 qualifica o marido como lavrador e a autora como do lar.",
+      "entidades": [
+        "pessoa:honorio ficticio",
+        "pessoa:marilda inventada"
+      ]
+    },
+    {
+      "id": "E3003.1",
+      "fonte": "F3003",
+      "pagina": 1,
+      "trecho": "Nota 0001, de 03/03/2088: venda de 40 sacas de milho",
+      "diz": "Nota de produtor em nome da autora registra venda de milho em 2088.",
+      "entidades": [
+        "pessoa:marilda inventada"
+      ]
+    },
+    {
+      "id": "E3003.2",
+      "fonte": "F3003",
+      "pagina": 2,
+      "trecho": "Nota 0017, de 20/08/2091: venda de 25 sacas de feijão produzidas no Sítio Imaginário",
+      "diz": "Nota de produtor em nome da autora registra venda de feijão em 2091.",
+      "entidades": [
+        "pessoa:marilda inventada"
+      ]
+    },
+    {
+      "id": "E3004.1",
+      "fonte": "F3004",
+      "pagina": 1,
+      "trecho": "Marilda Inventada sempre trabalhou na roça com o marido, desde 2084 até hoje",
+      "diz": "O vizinho declara por escrito que a autora trabalha na roça desde 2084.",
+      "entidades": [
+        "pessoa:marilda inventada",
+        "pessoa:epaminondas suposto"
+      ]
+    },
+    {
+      "id": "E3005.1",
+      "fonte": "F3005",
+      "pagina": 1,
+      "trecho": "Vínculo empregatício com Transportes Hipotéticos Ltda., motorista, de 01/02/2093 a 30/11/2094",
+      "diz": "O CNIS registra emprego urbano do marido de fevereiro de 2093 a novembro de 2094.",
+      "entidades": [
+        "pessoa:honorio ficticio"
+      ]
+    },
+    {
+      "id": "E3006.1",
+      "fonte": "F3006",
+      "pagina": 1,
+      "trecho": "Data de filiação: 15/06/2095. Atividade declarada na filiação: lavradora",
+      "diz": "A ficha sindical registra a filiação da autora em 2095, como lavradora.",
+      "entidades": [
+        "pessoa:marilda inventada"
+      ]
+    },
+    {
+      "id": "E3008.1",
+      "fonte": "F3008.1",
+      "pagina": 1,
+      "trecho": "conheço a Marilda desde 2084, ela planta milho e feijão no sítio com o marido, nunca teve empregado",
+      "diz": "Deolinda diz que a autora planta no sítio com o marido desde 2084, sem empregados.",
+      "entidades": [
+        "pessoa:marilda inventada",
+        "pessoa:deolinda imaginaria"
+      ]
+    },
+    {
+      "id": "E3008.2",
+      "fonte": "F3008.2",
+      "pagina": 2,
+      "trecho": "mudei para a vizinhança em 2090 e desde então vejo a Marilda trabalhando na lavoura",
+      "diz": "Belarmino diz que vê a autora trabalhando na lavoura desde 2090.",
+      "entidades": [
+        "pessoa:marilda inventada",
+        "pessoa:belarmino hipotetico"
+      ]
+    },
+    {
+      "id": "E3008.3",
+      "fonte": "F3008.2",
+      "pagina": 2,
+      "trecho": "quando o marido foi trabalhar de motorista ela continuou tocando o sítio sozinha",
+      "diz": "Belarmino diz que a autora continuou no sítio quando o marido foi trabalhar como motorista.",
+      "entidades": [
+        "pessoa:marilda inventada",
+        "pessoa:honorio ficticio",
+        "pessoa:belarmino hipotetico"
+      ]
+    }
+  ],
+  "entidades": [
+    {
+      "id": "pessoa:marilda inventada",
+      "tipo": "pessoa",
+      "nome": "Marilda Inventada",
+      "grafias": [
+        "Marilda Inventada"
+      ],
+      "papel": "autora"
+    },
+    {
+      "id": "pessoa:honorio ficticio",
+      "tipo": "pessoa",
+      "nome": "Honório Fictício",
+      "grafias": [
+        "Honório Fictício"
+      ],
+      "papel": "marido da autora"
+    },
+    {
+      "id": "pessoa:epaminondas suposto",
+      "tipo": "pessoa",
+      "nome": "Epaminondas Suposto",
+      "grafias": [
+        "Epaminondas Suposto"
+      ],
+      "papel": "vizinho, declarante"
+    },
+    {
+      "id": "pessoa:deolinda imaginaria",
+      "tipo": "pessoa",
+      "nome": "Deolinda Imaginária",
+      "grafias": [
+        "Deolinda Imaginária"
+      ],
+      "papel": "testemunha"
+    },
+    {
+      "id": "pessoa:belarmino hipotetico",
+      "tipo": "pessoa",
+      "nome": "Belarmino Hipotético",
+      "grafias": [
+        "Belarmino Hipotético"
+      ],
+      "papel": "testemunha"
+    }
+  ],
+  "fatos": [
+    {
+      "id": "registro-proprio",
+      "texto": "Há registro de produção rural em nome da autora em 2088 e 2091 e de filiação sindical em 2095."
+    },
+    {
+      "id": "marido-lavrador",
+      "texto": "O marido da autora era lavrador em 2085."
+    },
+    {
+      "id": "trabalho-ate-2087",
+      "texto": "A autora trabalhou na lavoura de 2084 a 2087."
+    },
+    {
+      "id": "trabalho-desde-2088",
+      "texto": "A autora trabalhou na lavoura de 2088 a 2098."
+    },
+    {
+      "id": "sem-empregados",
+      "texto": "O sítio era explorado pela família, sem empregados."
+    },
+    {
+      "id": "marido-urbano",
+      "texto": "O marido da autora teve emprego urbano de fevereiro de 2093 a novembro de 2094."
+    },
+    {
+      "id": "renda-urbana",
+      "texto": "Em 2093 e 2094 o trabalho rural da autora deixou de ser indispensável ao sustento da família."
+    }
+  ],
+  "passos": [
+    {
+      "id": "r1a",
+      "conclui": "registro-proprio",
+      "de": [
+        "E3003.1",
+        "E3003.2"
+      ],
+      "regra": "A nota de produtor registra, na data em que foi emitida, uma venda de produção rural pelo titular.",
+      "sentido": "apoia"
+    },
+    {
+      "id": "r1b",
+      "conclui": "registro-proprio",
+      "de": [
+        "E3006.1"
+      ],
+      "regra": "A ficha de filiação registra, na data em que foi feita, a atividade que o associado declarou ao sindicato.",
+      "sentido": "apoia"
+    },
+    {
+      "id": "r2",
+      "conclui": "marido-lavrador",
+      "de": [
+        "E3002.1"
+      ],
+      "regra": "A profissão lançada no registro civil costuma ser a que a pessoa exercia na data do ato.",
+      "sentido": "apoia"
+    },
+    {
+      "id": "r3",
+      "conclui": "trabalho-ate-2087",
+      "de": [
+        "E3008.1"
+      ],
+      "regra": "Quem convive com o vizinho por anos costuma saber em que ele trabalha.",
+      "sentido": "apoia"
+    },
+    {
+      "id": "r4",
+      "conclui": "trabalho-ate-2087",
+      "de": [
+        "E3004.1"
+      ],
+      "regra": "Quem convive com o vizinho por anos costuma saber em que ele trabalha.",
+      "sentido": "apoia"
+    },
+    {
+      "id": "r5",
+      "conclui": "trabalho-ate-2087",
+      "de": [
+        "marido-lavrador"
+      ],
+      "regra": "Em sítio explorado pela família, a mulher do lavrador costuma trabalhar na mesma lavoura.",
+      "sentido": "apoia",
+      "objecao": "A certidão qualifica a autora como do lar, e os autos não mostram a participação dela no trabalho em 2085."
+    },
+    {
+      "id": "r6",
+      "conclui": "trabalho-desde-2088",
+      "de": [
+        "registro-proprio"
+      ],
+      "regra": "Quem vende a produção em nome próprio e se filia ao sindicato rural costuma trabalhar na lavoura nesse período.",
+      "sentido": "apoia"
+    },
+    {
+      "id": "r7",
+      "conclui": "trabalho-desde-2088",
+      "de": [
+        "E3008.1"
+      ],
+      "regra": "Quem convive com o vizinho por anos costuma saber em que ele trabalha.",
+      "sentido": "apoia"
+    },
+    {
+      "id": "r8",
+      "conclui": "trabalho-desde-2088",
+      "de": [
+        "E3008.2"
+      ],
+      "regra": "Quem convive com o vizinho por anos costuma saber em que ele trabalha.",
+      "sentido": "apoia"
+    },
+    {
+      "id": "r9",
+      "conclui": "sem-empregados",
+      "de": [
+        "E3008.1"
+      ],
+      "regra": "O vizinho de sítio pequeno costuma saber quem trabalha nele.",
+      "sentido": "apoia"
+    },
+    {
+      "id": "r10",
+      "conclui": "marido-urbano",
+      "de": [
+        "E3005.1"
+      ],
+      "regra": "O CNIS registra os vínculos de emprego informados à Previdência.",
+      "sentido": "apoia"
+    },
+    {
+      "id": "r11",
+      "conclui": "renda-urbana",
+      "de": [
+        "marido-urbano"
+      ],
+      "regra": "A família que passa a ter salário urbano pode deixar de depender da lavoura.",
+      "sentido": "apoia"
+    },
+    {
+      "id": "r12",
+      "conclui": "renda-urbana",
+      "de": [
+        "E3008.3"
+      ],
+      "regra": "Quem continua tocando o sítio sozinho mantém o trabalho rural.",
+      "sentido": "contraria"
+    }
+  ],
+  "elementos": [
+    {
+      "id": "inicio-material",
+      "nome": "Início de prova material",
+      "tipo": "constitutivo"
+    },
+    {
+      "id": "atividade",
+      "nome": "Atividade rural no período de carência",
+      "tipo": "constitutivo"
+    },
+    {
+      "id": "economia-familiar",
+      "nome": "Regime de economia familiar",
+      "tipo": "constitutivo"
+    }
+  ],
+  "hipoteses": [
+    {
+      "id": "h-inicio",
+      "lado": "autor",
+      "elemento": "inicio-material",
+      "texto": "Há registro material que liga a autora à atividade rural no período.",
+      "exige": [
+        "registro-proprio"
+      ]
+    },
+    {
+      "id": "h-atividade",
+      "lado": "autor",
+      "elemento": "atividade",
+      "texto": "A autora trabalhou na lavoura de 2084 a 2098.",
+      "exige": [
+        "trabalho-ate-2087",
+        "trabalho-desde-2088"
+      ]
+    },
+    {
+      "id": "h-familiar",
+      "lado": "autor",
+      "elemento": "economia-familiar",
+      "texto": "O trabalho era da família, sem empregados, e indispensável ao sustento.",
+      "exige": [
+        "sem-empregados"
+      ]
+    },
+    {
+      "id": "h-urbana",
+      "lado": "reu",
+      "elemento": "economia-familiar",
+      "texto": "Em 2093 e 2094 a família vivia da renda urbana do marido.",
+      "exige": [
+        "renda-urbana"
+      ]
+    }
+  ],
+  "desfechos": [
+    {
+      "id": "procedencia",
+      "nome": "Procedência",
+      "exige": [
+        "h-inicio",
+        "h-atividade",
+        "h-familiar"
+      ],
+      "padrao": "preponderancia"
+    },
+    {
+      "id": "improcedencia",
+      "nome": "Improcedência por período rural inferior à carência",
+      "exige": [],
+      "bastaFaltar": [
+        "h-atividade",
+        "h-familiar"
+      ]
+    },
+    {
+      "id": "extincao",
+      "nome": "Extinção sem resolução do mérito por ausência de início de prova material",
+      "exige": [],
+      "bastaFaltar": [
+        "h-inicio"
+      ]
+    }
+  ],
+  "contradicoes": [],
+  "leituraCetica": true,
+  "rural": {
+    "periodo": {
+      "de": 2084,
+      "ate": 2098
+    },
+    "segurado": "pessoa:marilda inventada",
+    "grupoFamiliar": [
+      "pessoa:honorio ficticio"
+    ]
+  }
+}

@@ -4,7 +4,7 @@ Este adaptador trata da entrega local de artefatos e da delegação no Antigravi
 
 ## Entrega
 
-Grave e confira o arquivo no destino pedido. Apresente seu caminho absoluto e abra o arquivo no workspace quando houver essa operação disponível. Se a abertura não estiver disponível, informe essa limitação sem confundi-la com falha de geração.
+Grave e confira o arquivo no destino pedido. Apresente seu caminho absoluto e abra o arquivo no workspace, sem esperar pedido, quando houver essa operação disponível. Se a abertura não estiver disponível, informe essa limitação sem confundi-la com falha de geração.
 
 ## Delegação
 

@@ -1,5 +1,12 @@
 # Mudanças
 
+## 3.16.1 — 2026-12-14
+
+- `referencias/fontes-de-modelos.md` ganha `## Metadados e escolha na família`: onde ficam os metadados do modelo (frontmatter do Markdown e propriedades personalizadas do Word, com os campos longos fracionados), quais são, e a escolha entre modelos irmãos pela `hipotese` e pelo `quando_nao_usar` de cada um, inclusive nas pastas que servem a mais de uma matéria. `minutar`, `minutar-criminal`, `revisar-minuta` e `preparar-audiencia-rural` remetem a ela.
+- `scripts/buscar_modelos.py --inspect` passa a ler a propriedade `quando_nao_usar` do Word, que antes descartava; o teste cobre o campo.
+- A execução contra devedor privado passa a ter pasta única, `assessores-ia/EXECUÇÃO/`, comum à execução de título extrajudicial e ao cumprimento de sentença; `referencias/mapa-de-materias.md` e a referência da matéria apontam para ela.
+- `referencias/metodo-de-grill.md`: na revisão, o grill começa automaticamente quando há ponto para o magistrado decidir, com template próprio (explicação, solução do assessor, recomendação); recomendação de manter a solução do assessor humano não vira pergunta; a resposta tem de chegar ao texto da peça antes de o grill terminar.
+
 ## 3.16.0 — 2026-12-11
 
 - Entram três skills de mapa de provas, opcionais: usam-se a pedido do magistrado ou quando a prova é extensa ou está em confronto, e autos simples seguem sem mapa. `mapa-de-provas` é a comum; `mapa-de-provas-criminal` e `mapa-de-provas-rural` são camadas sobre ela, como `minutar-criminal` é de `minutar`.

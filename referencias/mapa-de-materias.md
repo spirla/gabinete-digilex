@@ -10,7 +10,7 @@ Consulte a referência da matéria quando o pedido depender de seu rito, acervo 
 | Previdenciário (rito comum) | `../skills/orientacoes-judiciais/referencias/materia-previdenciario.md` | `biblioteca-modelos/previdenciario/` | `assessores-ia/PREVIDENCIÁRIO/` |
 | Criminal | `../skills/orientacoes-judiciais/referencias/materia-criminal.md` | `biblioteca-modelos/criminal/` | `assessores-ia/CRIMINAL/` |
 | Execução penal | `../skills/orientacoes-judiciais/referencias/materia-execucao-penal.md` | `biblioteca-modelos/execucao-penal/` | `assessores-ia/EXECUÇÃO PENAL/` |
-| Execução extrajudicial | `../skills/orientacoes-judiciais/referencias/materia-execucao-extrajudicial.md` | `biblioteca-modelos/execucao-extrajudicial/` | `assessores-ia/EXECUÇÃO EXTRAJUDICIAL/` |
+| Execução extrajudicial | `../skills/orientacoes-judiciais/referencias/materia-execucao-extrajudicial.md` | `biblioteca-modelos/execucao-extrajudicial/` | `assessores-ia/EXECUÇÃO/` |
 | Cumprimento de sentença | `../skills/orientacoes-judiciais/referencias/materia-cumprimento-de-sentenca.md` | `biblioteca-modelos/cumprimento-de-sentenca/` | `assessores-ia/CUMPRIMENTO DE SENTENÇA/` |
 | Cível (procedimento comum) | `../skills/orientacoes-judiciais/referencias/materia-civel.md` | `biblioteca-modelos/civel/` | `assessores-ia/CÍVEL/` |
 | Atos comuns (ritos cíveis) | `../skills/orientacoes-judiciais/referencias/materia-atos-comuns.md` | `biblioteca-modelos/atos-comuns/` | `assessores-ia/ATOS COMUNS/` |

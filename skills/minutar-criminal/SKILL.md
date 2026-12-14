@@ -6,7 +6,7 @@ description: >-
 
 # Minutar peça criminal
 
-Use o percurso de `../minutar/SKILL.md` uma vez e acrescente somente os critérios penais pertinentes abaixo. A seleção segue `../orientacoes-judiciais/referencias/materia-criminal.md` e o `AGENTS.md` da matéria. Valem `../../referencias/nucleo-do-gabinete.md` e a preservação de blocos de `../../referencias/voz-e-formato.md`.
+Use o percurso de `../minutar/SKILL.md` uma vez e acrescente somente os critérios penais pertinentes abaixo. A seleção segue `../orientacoes-judiciais/referencias/materia-criminal.md`, o `AGENTS.md` da matéria e a comparação dos irmãos da família pelos metadados (`../../referencias/fontes-de-modelos.md`, `## Metadados e escolha na família`). Valem `../../referencias/nucleo-do-gabinete.md` e a preservação de blocos de `../../referencias/voz-e-formato.md`.
 
 ## Prova e lei aplicável
 

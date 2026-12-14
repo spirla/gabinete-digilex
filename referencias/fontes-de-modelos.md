@@ -12,6 +12,15 @@ Se o modelo não estiver identificado ou for incompatível, consulte primeiro a 
 
 Não exija correspondência exata nem um único arquivo: adaptação, composição e falta de base seguem a regra 1 do núcleo e `./contrato-caso.md`, `## Sem modelo suficiente`. Reaproveite buscas válidas e pare quando a questão estiver resolvida. Busca parcial só sustenta conclusão no recorte conferido. A busca ampliada continua necessária antes de afirmar ausência nos demais repositórios; o catálogo vazio ou um arquivo inacessível não provam inexistência.
 
+## Metadados e escolha na família
+
+Todo modelo publicado traz metadados de uso fora do corpo da peça. Leia-os antes de escolher o modelo e antes de preenchê-lo.
+
+- **Onde estão.** No Markdown, no frontmatter de `assessores-ia/<MATÉRIA>/<GÊNERO>/<NOME>.md`. No Word, nas propriedades personalizadas do pacote (`docProps/custom.xml`), presentes também nas cópias do Gabinete e da Secretaria; o campo com mais de 255 caracteres vem fracionado em `nome.1`, `nome.2`… A leitura do Word segue `## Disponibilidade e leitura de DOCX`.
+- **Campos.** `hipotese` (gatilho, alternativas, exclusões e modelo vizinho), `quando_nao_usar` (exclusões e remissões ao vizinho), `origem`, `aprovado`, `relatorio`, `caso_concreto` e, quando houver, `modelo`, `mpf`, `analise_ia`, `destinacao_bens` e `revisao_pendente`.
+- **Escolha entre irmãos.** O nome localiza o candidato; a hipótese decide. Antes de fixar o modelo, liste os da mesma família: mesmo tema no início do nome, na pasta da matéria e nas pastas que servem a mais de uma matéria (`ATOS COMUNS`; `EXECUÇÃO`, comum à execução de título extrajudicial e ao cumprimento de sentença contra particular). Compare a `hipotese` e o `quando_nao_usar` de cada um com o caso: rito, fase, pedido, resultado, regime temporal e prova exigida. Leia também o modelo vizinho que a hipótese indicar. Escolha o irmão cuja hipótese cobre o caso; se nenhum cobrir inteiro, componha pela regra 1 do núcleo.
+- **Destino.** Os metadados orientam a escolha e o preenchimento e ficam fora da peça e do Word gerado para o processo.
+
 ## Inventário e busca ampliada
 
 Use esta etapa nas condições acima ou quando o pedido for inventariar o acervo; limite-a ao alcance dessa pergunta. Resolva a raiz real do vault e do OneDrive e amplie a busca pelo tema e pela lacuna, nesta ordem de prioridade. Pare ao obter base suficiente; inventário de todas as raízes cabe somente a levantamento amplo pedido ou à afirmação de ausência nesse alcance:
@@ -39,7 +48,7 @@ Antes de abrir ou calcular hash, examine flags do arquivo. `dataless` significa 
 
 DOCX exige extração do pacote, não `rg` sobre os bytes: confira `word/document.xml`, texto e tabelas/estrutura relevantes. Examine `docProps/core.xml` (`creator`, `lastModifiedBy`, datas) e SHA-256 quando a questão envolver proveniência, identidade ou comparação de versões. Metadados são indícios editáveis: criador, último editor e pasta atribuída ao magistrado são evidências distintas e não equivalem, isoladamente, a autoria ou aprovação. O trecho curto do JSON serve à triagem; leia o candidato integral antes de escolhê-lo.
 
-Para ler a orientação do modelo Word, execute `scripts/buscar_modelos.py --inspect "<modelo.docx>" --timeout 5` com Python 3. O JSON separa `text` de `metadados_modelo` e recompõe os campos longos das propriedades personalizadas. Consulte a hipótese, a origem, a aprovação, o relatório, o caso concreto e as orientações específicas disponíveis, como `modelo` e `analise_ia`. Essas propriedades ficam fora do texto, da impressão e da cópia da minuta. Um extrator que leia só o corpo não as encontra.
+Para ler a orientação do modelo Word, execute `scripts/buscar_modelos.py --inspect "<modelo.docx>" --timeout 5` com Python 3. O JSON separa `text` de `metadados_modelo` e recompõe os campos longos das propriedades personalizadas. Consulte a hipótese, o quando não usar, a origem, a aprovação, o relatório, o caso concreto e as orientações específicas disponíveis, como `modelo` e `analise_ia`. Essas propriedades ficam fora do texto, da impressão e da cópia da minuta. Um extrator que leia só o corpo não as encontra.
 
 Confira o Markdown atual correspondente quando disponível. Se o Word estiver sem os campos necessários ou houver divergência, reconcilie com o gerador da família e com o Markdown correspondente antes de aplicar a orientação. A propriedade de aprovação é informativa e precisa corresponder à versão usada. Mantenha as instruções e metadados fora do texto da peça e do Word final gerado para o processo.
 

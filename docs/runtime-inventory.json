@@ -106,7 +106,7 @@
     "Compatibilidade nativa do host depende da validação própria; o build prova apenas composição, links locais e hashes."
   ],
   "package_name": "gabinete-digilex",
-  "plugin_version": "3.16.0",
+  "plugin_version": "3.16.1",
   "purpose": "Allowlist explícita para materializar distribuições isoladas do gabinete por host, sem acervo, testes, históricos ou registros de execução.",
   "schema_version": 1,
   "source_exclusions": {

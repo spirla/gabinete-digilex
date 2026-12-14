@@ -98,6 +98,7 @@ def test_inspect_docx_separa_propriedades_do_texto_e_recompoe_partes(tmp_path):
     docx(p, 'Texto do modelo.')
     values = [
         ('hipotese', 'Hipótese do modelo'),
+        ('quando_nao_usar', 'Outro rito: MODELO VIZINHO'),
         ('analise_ia.2', 'cial"}'),
         ('analise_ia.1', '{"familia":"previden'),
         ('aprovado', 'false'),
@@ -114,7 +115,7 @@ def test_inspect_docx_separa_propriedades_do_texto_e_recompoe_partes(tmp_path):
     result = bm.inspect_file(p)
     assert result['text'] == 'Texto do modelo.'
     assert result['metadados_modelo'] == {
-        'hipotese': 'Hipótese do modelo', 'analise_ia': {'familia': 'previdencial'}, 'aprovado': False,
+        'hipotese': 'Hipótese do modelo', 'quando_nao_usar': 'Outro rito: MODELO VIZINHO', 'analise_ia': {'familia': 'previdencial'}, 'aprovado': False,
     }
 
 

@@ -18,7 +18,7 @@ Distinga desde o início:
 - **Segurado especial:** categoria previdenciária sujeita à forma de exploração e ao regime legal da época.
 - **Tempo especial:** atividade sob condições nocivas; pode ocorrer no meio rural e exige exame próprio da função, do período e da prova técnica.
 
-Leia `./references/prova-rural.md` e o recorte pertinente de `./references/beneficios-e-modelos.md`. Localize os modelos atuais pelo catálogo do vault e leia integralmente o Markdown dos selecionados, incluindo `hipotese`, `origem`, `aprovado`, `relatorio`, `caso_concreto` e `modelo`. Os metadados orientam a seleção e ficam fora do Word. Em pedido cumulativo, leia as famílias correspondentes e preserve a delimitação do saneamento. A condição de segurado especial não é pressuposto de toda averbação rural.
+Leia `./references/prova-rural.md` e o recorte pertinente de `./references/beneficios-e-modelos.md`. Localize os modelos atuais pelo catálogo do vault e leia integralmente o Markdown dos selecionados, incluindo `hipotese`, `quando_nao_usar`, `origem`, `aprovado`, `relatorio`, `caso_concreto` e `modelo`. Os metadados orientam a seleção entre os modelos da família, conforme `../../referencias/fontes-de-modelos.md`, `## Metadados e escolha na família`, e ficam fora do Word. Em pedido cumulativo, leia as famílias correspondentes e preserve a delimitação do saneamento. A condição de segurado especial não é pressuposto de toda averbação rural.
 
 ## Formar a base documental das perguntas
 

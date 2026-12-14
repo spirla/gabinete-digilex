@@ -16,7 +16,7 @@ import xml.etree.ElementTree as ET
 import zipfile
 
 
-PROPRIEDADES_MODELO = {'hipotese', 'origem', 'aprovado', 'relatorio', 'caso_concreto',
+PROPRIEDADES_MODELO = {'hipotese', 'quando_nao_usar', 'origem', 'aprovado', 'relatorio', 'caso_concreto',
                        'modelo', 'mpf', 'analise_ia', 'destinacao_bens', 'revisao_pendente'}
 PROPRIEDADE_DOCX = '{http://schemas.openxmlformats.org/officeDocument/2006/custom-properties}property'
 

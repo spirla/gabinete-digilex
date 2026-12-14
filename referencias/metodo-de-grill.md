@@ -10,9 +10,13 @@ A razão de ele existir é uma só: a decisão dos pontos controvertidos é dele
 
 ## Perguntas na minuta e na revisão
 
-Faça primeiro o trabalho verificável e mapeie os pontos pendentes. Antes de redigir ou fechar sentença, decisão ou despacho com o magistrado na conversa, levante só as dúvidas que mudam o resultado e que os autos e o acervo não resolvem: a solução do caso, o modelo quando dois servem com resultados diferentes, o fato controvertido não esclarecido e o pedido ambíguo. Havendo, pergunte todas de uma vez, em lista curta, cada uma com a resposta recomendada, e aguarde. Não havendo, entregue direto. Em execução automática, sem o magistrado na conversa, não pergunte; anote a dúvida no relato.
+Faça primeiro o trabalho verificável e mapeie os pontos pendentes. Antes de redigir ou fechar sentença, decisão ou despacho com o magistrado na conversa, levante só as dúvidas que mudam o resultado e que os autos e o acervo não resolvem: a solução do caso, o modelo quando dois servem com resultados diferentes, o fato controvertido não esclarecido e o pedido ambíguo. Havendo, pergunte cada uma com a resposta recomendada e aguarde. Não havendo, entregue direto. Em execução automática, sem o magistrado na conversa, não pergunte; anote a dúvida no relato.
 
-Nas demais rotinas que usam este método, apresente uma pergunta por vez após o relatório prático, mesmo que as questões sejam independentes, e aguarde a resposta antes da seguinte. Em qualquer caso, ordene por dependência e impacto. Submeta tese não prevalente proposta para adoção e controvérsia jurídica ou probatória material ainda dependente de escolha, inclusive quando a minuta do assessor já tenha tomado posição. Tese contrária superada por orientação aplicável ou prova não cria pergunta automática. Ponto já decidido pelo magistrado não se pergunta novamente.
+**Na revisão, o grill começa automaticamente.** Toda revisão que tenha coisa para o magistrado decidir — dúvida de modelo, alerta da entrega que pede conferência, fundamento que muda a solução, contradição entre autos e minuta, pedido omitido, ou valoração em que a sua recomendação diverge da minuta do assessor — inicia o grill na mesma conversa, um ponto por vez, antes de a revisão ser dada por concluída para assinatura. Não encerre a revisão só listando dúvidas no relato havendo o magistrado na conversa: a dúvida que precisa da decisão dele vira ponto do grill, no template abaixo. Se a resposta mudar a solução, ajuste a minuta e reentregue; o relato final registra a decisão.
+
+**Recomendação de manter a solução do assessor humano não vira pergunta.** Se, depois do cotejo com autos e modelo, a sua recomendação for confirmar o que o assessor fez, não pergunte: corrija só o erro demonstrável, mantenha a solução e diga no relato, em uma linha, que a solução foi mantida e por quê. O grill na revisão só abre quando a recomendação for **não manter** a solução do assessor (erro demonstrável contra os autos, contradição interna da minuta, fundamentação superada pelo modelo atual), quando o assessor não tratou do ponto e a escolha muda a solução, quando um modelo irmão recomendado muda o resultado, ou quando o modelo indicado pelo magistrado não casa com os autos. Ponto já decidido não se pergunta novamente, e ponto respondido só volta a pedido expresso de reexame.
+
+Nas demais rotinas que usam este método, apresente uma pergunta por vez após o relatório prático, mesmo que as questões sejam independentes, e aguarde a resposta antes da seguinte. Em qualquer caso, ordene por dependência e impacto. Submeta tese não prevalente proposta para adoção e controvérsia jurídica ou probatória material ainda dependente de escolha. Tese contrária superada por orientação aplicável ou prova não cria pergunta automática.
 
 Falta operacional de documento, data ou `Num.` não é escolha judicial: peça o material ausente junto com os demais itens faltantes. Quando a instrução estiver encerrada ou o magistrado determinar julgamento no estado atual, leia `./julgamento-prova-e-onus.md` antes de chamar a prova de ausente: insuficiência do acervo completo é questão de valoração, ônus e mérito; documento existente que o assistente não conseguiu ler exige acesso ao próprio documento. Fonte jurídica sem lastro também não vira opção; trate-a como `#a-verificar` ou bloqueio de fonte conforme `./fontes-do-vault.md`.
 
@@ -36,7 +40,13 @@ Divergência que se resolva sozinha não sobe: se o modelo e o tribunal dizem a 
 
 Depois do relatório prático exigido por `./nucleo-do-gabinete.md`, explique apenas a questão da rodada, sem repetir todo o caso nem antecipar as demais. Cada pergunta vem depois da explicação que a torna decidível, com posições das partes e do assessor, prova ou fundamento relevante e motivo concreto da controvérsia.
 
-Na minuta e na revisão, cada item da lista traz, em poucas linhas, o fato com `Num.`, as opções com sua consequência e a resposta recomendada. Nas demais rotinas, use três blocos curtos antes da pergunta:
+Na minuta, cada item da lista traz, em poucas linhas, o fato com `Num.`, as opções com sua consequência e a resposta recomendada. **Na revisão, cada ponto do grill segue o template, dentro do próprio texto da pergunta e antes da interrogativa final, nesta ordem:**
+
+1. **explicação didática:** o que está em jogo, em linguagem simples — o ponto, a prova com `Num.` e página e o que muda na prática com cada desfecho.
+2. **solução do assessor:** o que a minuta do assessor humano decidiu no ponto, com o efeito concreto na peça (se ele não tratou do ponto, diga isso expressamente).
+3. **recomendação:** manter ou não manter a solução do assessor, e por quê — o fato dos autos, a regra do modelo atual ou a fonte que sustenta a mudança. Clareza, estilo ou preferência não são motivo.
+
+As opções já trazem a solução e o seu efeito prático, com “(Recomendado)” no rótulo clicável da alternativa recomendada. Nas demais rotinas, use três blocos curtos antes da pergunta:
 
 1. **Contexto:** o fato documentado, com `Num.` e página, e por que a escolha muda o produto.
 2. **Opções:** duas ou três alíneas, cada uma com fonte localizada e consequência concreta na peça. Caminho sem fundamento não vira alínea.
@@ -49,6 +59,8 @@ A pergunta fecha o bloco e é sobre as alíneas, nunca um "confirma?".
 Fora da minuta e da revisão, cada mensagem de grill contém uma questão e sua explicação prévia. Os demais pontos podem ser anunciados numa linha, sem desenvolver suas opções ainda.
 
 Aguarde a resposta efetiva, registre a decisão e seus efeitos e só então apresente a próxima questão. A exposição aprofunda o ponto atual o suficiente para decidir, sem transformar a rodada em parecer geral.
+
+**A resposta vira texto.** Decidida a questão, aplique a decisão à peça: se o juiz trocou o modelo, monte a minuta sobre o modelo escolhido; se mudou enquadramento, período, fundamento ou dispositivo, ajuste o caso concreto, a fundamentação e o comando no ponto decidido (e a DIB/cálculo, quando afetados). Antes de reentregar ou de dar o grill por encerrado, confira a peça final ponto a ponto contra as respostas registradas: decisão não refletida no texto é revisão incompleta — corrija antes de concluir. Grill que termina só em resumo do conversado, sem a minuta adequada ao que foi decidido, não terminou.
 
 Enquanto a resposta não vem, siga no que não depende dela.
 

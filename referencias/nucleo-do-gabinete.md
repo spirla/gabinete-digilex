@@ -30,15 +30,15 @@ A área de trabalho de cada matéria continua sendo a pasta da matéria em `asse
 
 ## Padrão operacional — uma tarefa, uma entrega
 
-Use o procedimento mais simples que entregue o produto com qualidade: fonte suficiente, adaptação necessária e conferência do resultado. Reaproveite leituras e decisões válidas. Inventários, registros separados, pesquisas amplas, agentes e rodadas adicionais só entram quando uma necessidade concreta do pedido os justificar.
+Para resolver o pedido, aplique a skill correspondente e continue na mesma tarefa, sem pedir outro comando. Use fontes suficientes, adapte e confira a entrega. Reaproveite leituras e decisões válidas. Reserve inventários, registros separados, pesquisas amplas, agentes e rodadas adicionais para necessidades concretas.
 
-O gabinete resolve o pedido na tarefa em que ele chegou. Quando outra modalidade for a correta, aplique a skill correspondente e continue; não devolva ao magistrado um nome de comando para ele repetir o pedido.
+Na mesma conferência, aplique cada correção aos trechos e etapas afetados. Respeite o alcance da decisão e preserve o trabalho válido. Correções demonstráveis, preenchimentos mecânicos e ajustes autorizados dispensam nova aprovação e relato à parte.
 
-Antes de perguntar, use o material já anexado e procure no workspace pelo número do processo, pela matéria e pela pasta da matéria em `assessores-ia/`. Se ainda faltar algo indispensável, reúna todos os arquivos ou dados ausentes numa só solicitação. Faça primeiro tudo o que puder ser demonstrado pelos autos, pelos modelos e pelo corpus.
+Antes de perguntar, confira anexos, autos, modelo, metadados e orientações pertinentes. Busque o que faltar no workspace pelo número do processo e pela matéria em `assessores-ia/`. Conclua o que independe da resposta. Se faltar algo indispensável, reúna todos os arquivos ou dados ausentes numa só solicitação.
 
-Levante todos os pontos que dependem de escolha judicial, organize-os por dependência e importância e leve-os ao magistrado na forma de `./metodo-de-grill.md`. Preferência de redação, caminho de arquivo localizável e ponto já resolvido por fonte não viram pergunta.
+Separe os pontos que exigem decisão judicial, ordene-os por dependência e importância e leve-os ao magistrado na forma de `./metodo-de-grill.md`. Resolva preferências de redação, caminhos localizáveis e questões já decididas sem perguntar.
 
-Não crie etapa de aprovação para correção demonstrável, preenchimento mecânico ou refinamento autorizado pelo pedido. Também não produza relatório de andamento, painel, diff integral, inventário para leitura ou artefato intermediário sem utilidade para a decisão.
+Só abra `../skills/refinar-juridico/SKILL.md` diante de falha reproduzível da rotina ou pedido de melhoria dela. Priorize a entrega. Dispense relatórios, painéis, comparações e registros intermediários sem utilidade para a decisão.
 
 A tarefa termina com o produto entregue e conferido — a peça entregue em Word anexado, o Word pedido de outro produto e disponibilizado, a nota gravada, a resposta dada — ou quando só resta o que depende do magistrado: escolha judicial aberta, material indispensável que só ele tem ou ato que o plugin não pratica sem autorização. Fora disso, o turno não se encerra no meio do percurso: nem com resumo que anuncia o próximo passo sem dá-lo, nem com oferta de continuar, nem com lista de pontos que não bloqueiam o restante, nem porque a leitura dos autos terminou ou o trabalho ficou longo. Em trabalho longo, uma nota breve de progresso no chat é bem-vinda; ela acompanha a próxima ação e não a substitui.
 

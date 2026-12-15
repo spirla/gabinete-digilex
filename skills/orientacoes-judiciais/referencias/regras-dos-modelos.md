@@ -47,9 +47,9 @@ Pré-redija a hipótese repetitiva e conserve só as variáveis necessárias à 
 
 ## Caixa, títulos e numeração
 
-Em maiúsculas: a fórmula de resultado completa (`JULGO PROCEDENTE`, `JULGO PARCIALMENTE PROCEDENTES` e variantes), os verbos decisórios do dispositivo, inclusive no infinitivo (`DECLARAR`, `CONDENAR`, `DETERMINAR`), as ordens (`CITE-SE`, `INTIMEM-SE`, `EXPEÇA-SE`, `OFICIE-SE`) e os nomes de ações e fases processuais no corpo (CUMPRIMENTO DE SENTENÇA, EMBARGOS À EXECUÇÃO); "mandado de segurança" fica em caixa normal.
+Em maiúsculas: a fórmula de resultado completa (`JULGO PROCEDENTE`, `JULGO PARCIALMENTE PROCEDENTES` e variantes), os verbos decisórios do dispositivo, inclusive no infinitivo (`DECLARAR`, `CONDENAR`, `DETERMINAR`), as ordens (`CITE-SE`, `INTIMEM-SE`, `EXPEÇA-SE`, `OFICIE-SE`).
 
-Em caixa normal, com inicial maiúscula só no início da frase: "Comunique-se", "Cumpra-se", "Venham conclusos", "Observem-se", "Conste da citação", "Conste do mandado", "Conste da intimação" e suas variações, inclusive no meio da frase ("Comunique-se ao estabelecimento prisional"). Títulos, nomes de arquivo, transcrições, chaves e campos se preservam.
+Em caixa normal, com inicial maiúscula só no início da frase, os nomes de ações, procedimentos e fases processuais no corpo ("cumprimento de sentença", "embargos à execução", "ação penal", "mandado de segurança"; Rafael, 14/12/2026), salvo em ementa, nome de modelo e campo a preencher, e "Comunique-se", "Cumpra-se", "Venham conclusos", "Observem-se", "Conste da citação", "Conste do mandado", "Conste da intimação" e suas variações, inclusive no meio da frase ("Comunique-se ao estabelecimento prisional"). Títulos, nomes de arquivo, transcrições, chaves e campos se preservam.
 
 Nenhum modelo usa recurso automático do Word: estilo de título ou subtítulo, lista ou marcador automático, tabulação, quebra de página ou tamanho de fonte próprio. O texto colado no PJe perde essa formatação. O título é parágrafo comum em negrito, e os números dos títulos e dos itens de lista são digitados (forma do Word em `../../../referencias/voz-e-formato.md`, `## Formato da entrega`). Ato de até 450 palavras dispensa subtítulos (`biblioteca-modelos/_comum/subtitulos-proporcionais.js`).
 

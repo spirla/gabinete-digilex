@@ -18,11 +18,12 @@ A regra que organiza tudo é uma só: **a fundamentação vem de modelo seu ou d
 
 ## As skills
 
-Cada uma dispara por linguagem natural e também se invoca direto pelo nome qualificado — `/gabinete:minutar`, por exemplo. Não há comandos de atalho: eles duplicavam a listagem e disputavam o gatilho com as próprias skills.
+Cada uma dispara por linguagem natural e também se invoca direto pelo nome qualificado — `/gabinete-digilex:minutar`, por exemplo. Não há comandos de atalho: eles duplicavam a listagem e disputavam o gatilho com as próprias skills.
 
 | Skill | Use quando |
 |---|---|
 | `configurar-gabinete` | Primeira instalação, troca de vara, de pasta ou de máquina, ou lote novo de modelos: registra nome, cargo e vara, forma o acervo do gabinete, organiza os modelos por matéria, retira dados de partes e processos e, a pedido, revisa os modelos em grill. |
+| `refinar-juridico` | Uma rotina repete um erro ou demora demais. O gabinete já aproveita correções na própria entrega. Só compara versões para corrigir a rotina, com exemplos fictícios. |
 | `assessor` | A dúvida é de acervo, de direito ou de processo e não é o produto fechado de nenhuma das outras: o que existe na matéria, o que já foi pesquisado, o que ficou decidido, como funciona um instituto, organizar material que já foi fornecido. |
 | `coletar-norma` | Uma norma ainda não está no acervo; coleta, valida e retoma a tarefa jurídica sem nova ordem. |
 | `minutar` | Os autos estão na mesa e o produto é uma peça; entrega a peça pronta para o PJe sempre em Word, anexado na conversa. |
@@ -231,7 +232,7 @@ Os hashes determinísticos ficam em recibos externos ao pacote, para que o recib
 Duas portas de entrada, e o produto é o mesmo pelas duas:
 
 - **Pedido em linguagem natural.** "Minuta a sentença desse MS", "dá uma conferida nessa minuta antes de eu assinar". O Codex escolhe a skill pela `description`. É o caminho normal.
-- **Invocação direta pelo nome qualificado.** `/gabinete:minutar`, `/gabinete:revisar-minuta` e as demais da tabela acima, quando se quer fixar a modalidade sem depender da escolha automática. O que vier depois do nome é o alvo.
+- **Invocação direta pelo nome qualificado.** `/gabinete-digilex:minutar`, `/gabinete-digilex:revisar-minuta` e as demais da tabela acima, quando se quer fixar a modalidade sem depender da escolha automática. O que vier depois do nome é o alvo.
 
 Os autos chegam do magistrado; o plugin não opera o PJe. Autos em PDF são fracionados automaticamente em `minutar` e `revisar-minuta`, pela regra de `referencias/fracionamento-de-autos.md`. Para análise, relatório prático, origem do modelo, proposta concreta e interação com o magistrado, consulte `referencias/contrato-caso.md`.
 

@@ -1,0 +1,12 @@
+[
+  {"id":"pergunta-aberta","grupo":"desenvolvimento","esperado":{"acao":"duvida"}},
+  {"id":"filha-liberada","grupo":"desenvolvimento","esperado":{"acao":"pronto"}},
+  {"id":"texto-conferido","grupo":"desenvolvimento","esperado":{"acao":"revisar"}},
+  {"id":"sem-movimento","grupo":"desenvolvimento","esperado":{"acao":"aguardar"}},
+  {"id":"sem-conferencia","grupo":"desenvolvimento","esperado":{"acao":"aguardar"}},
+  {"id":"transicao-indevida","grupo":"controle","esperado":{"acao":"aguardar"}},
+  {"id":"outra-filha","grupo":"controle","esperado":{"acao":"pronto"}},
+  {"id":"pergunta-em-revisao","grupo":"controle","esperado":{"acao":"duvida"}},
+  {"id":"sem-etiqueta","grupo":"controle","esperado":{"acao":"aguardar"}},
+  {"id":"fora-de-minutar","grupo":"controle","esperado":{"acao":"aguardar"}}
+]

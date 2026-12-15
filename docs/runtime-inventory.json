@@ -76,6 +76,10 @@
     "skills/preparar-audiencia/references/previdenciario-pensao-por-morte.md",
     "skills/preparar-audiencia/references/previdenciario-reclamatoria-trabalhista.md",
     "skills/preparar-audiencia/references/previdenciario-rural.md",
+    "skills/refinar-juridico/SKILL.md",
+    "skills/refinar-juridico/casos.json",
+    "skills/refinar-juridico/scripts/avaliar.mjs",
+    "skills/refinar-juridico/scripts/digilex.ts",
     "skills/relatorio-processual/SKILL.md",
     "skills/revisar-minuta/SKILL.md",
     "skills/orientacoes-judiciais/referencias/composicao-danos-morais.md",
@@ -106,7 +110,7 @@
     "Compatibilidade nativa do host depende da validação própria; o build prova apenas composição, links locais e hashes."
   ],
   "package_name": "gabinete-digilex",
-  "plugin_version": "3.16.1",
+  "plugin_version": "3.17.0",
   "purpose": "Allowlist explícita para materializar distribuições isoladas do gabinete por host, sem acervo, testes, históricos ou registros de execução.",
   "schema_version": 1,
   "source_exclusions": {
@@ -116,6 +120,7 @@
       "referencias/_mapa-claude-md-2026-08-05.md",
       "referencias/ambiente.md",
       "scripts/build_distribution.py",
+      "skills/refinar-juridico/scripts/avaliar.test.mjs",
       ".DS_Store",
       ".gitignore"
     ],

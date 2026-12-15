@@ -11,3 +11,7 @@ Se o host não oferecer uma operação local de entrega, informe o caminho absol
 ## Delegação
 
 Sem adaptador do host, não delegue: a conversa principal faz o trabalho do redator, do advisor e do mecânico descritos em `./orquestracao.md`, `## Delegação`, e a dúvida que o redator não resolver pelas fontes vai ao magistrado. Instrução do usuário no ambiente prevalece sobre este padrão.
+
+## Extensão do PJe e entraves operacionais
+
+Em host local com a extensão do PJe e o serviço local do Digilex ativos, opere e verifique salvamento, etiqueta e encaminhamento no PJe diretamente pela ponte local (`scripts/pje-cli.ts` ou ferramentas `digilex_*`), seguindo `./orquestracao.md`, `## Resolução autônoma de entraves operacionais`. Em ambiente em nuvem (sem PJe autenticado), conclua a entrega localmente em `Entregas/<CNJ>/` e registre a limitação caso o fluxo peça envio ao PJe.

@@ -1,7 +1,7 @@
 ---
 name: minutar
 description: >-
-  Use quando o magistrado entregar os autos e quiser sentença, decisão, despacho decisório, com ou sem modelo exato, ou outra peça coberta por modelo do vault; entrega a peça pronta para o PJe sempre em Word, anexado na conversa, e, antes de redigir, pergunta de uma vez só as dúvidas que mudam o resultado e que os autos e o acervo não resolvem. Autos criminais somam minutar-criminal. Peça não decisória sem modelo vai para parecer; minuta já escrita, para revisar-minuta.
+  Minutar sentença, decisão, despacho decisório, com ou sem modelo exato, ou outra peça coberta por modelo do vault a partir dos autos; entrega a peça pronta para o PJe sempre em Word, anexado na conversa, reunindo em bloco único as escolhas judiciais pendentes antes da redação. Autos criminais somam minutar-criminal. Peça não decisória sem modelo vai para parecer; minuta já escrita, para revisar-minuta.
 ---
 
 # Minutar a peça

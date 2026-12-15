@@ -48,6 +48,7 @@ PALAVRA_DA_MODALIDADE = {
     "pesquisar-tema": "pesquisa",
     "preparar-audiencia": "audiência",
     "preparar-audiencia-rural": "rurais",
+    "refinar-juridico": "refinamento de rotinas",
     "relatorio-processual": "relatório",
     "revisar-minuta": "revisão",
     "orientacoes-judiciais": "orientações",

@@ -21,6 +21,7 @@ Aplique `../../referencias/nucleo-do-gabinete.md`. Responda diretamente à dúvi
 | Pesquisa para o acervo | `../pesquisar-tema/SKILL.md` |
 | Criar ou manter modelo | `../criar-modelo/SKILL.md` |
 | Auditoria da prosa da biblioteca | `../auditar-modelos/SKILL.md` |
+| Melhorar uma rotina do gabinete ou do Digilex | `../refinar-juridico/SKILL.md` |
 | Redação de trecho | `../escrever-prosa/SKILL.md` |
 | Norma faltante ou atualização normativa | `../coletar-norma/SKILL.md` |
 

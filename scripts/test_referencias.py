@@ -765,3 +765,23 @@ def test_o_adaptador_do_claude_code_anexa_por_sendUserFile():
 @pytest.mark.parametrize("caminho", [RELATORIO, AUDIENCIA])
 def test_produtos_nao_decisorios_continuam_com_word_a_pedido(caminho):
     assert "Word só a pedido" in frontmatter(caminho)
+
+
+def test_rotinas_reaproveitam_o_nucleo_sem_chamar_avaliador_na_entrega():
+    refinar = SKILLS / "refinar-juridico" / "SKILL.md"
+    padrao = secao(NUCLEO, "## Padrão operacional — uma tarefa, uma entrega")
+    assert "../skills/refinar-juridico/SKILL.md" in padrao
+    assert "falha reproduzível" in padrao
+    assert "mesma conferência" in padrao
+    assert "../refinar-juridico/SKILL.md" in ler(ASSESSOR)
+    assert "scripts/avaliar.mjs" in ler(refinar)
+    assert "avaliar.mjs" not in ler(NUCLEO)
+    for skill in SKILLS.glob("*/SKILL.md"):
+        if skill == refinar:
+            continue
+        texto = ler(skill)
+        assert "avaliar.mjs" not in texto and "digilex.ts" not in texto
+        if "../../referencias/nucleo-do-gabinete.md" not in texto:
+            bases = re.findall(r"`\.\./([a-z-]+)/SKILL.md`", texto)
+            assert any("../../referencias/nucleo-do-gabinete.md" in ler(SKILLS / base / "SKILL.md")
+                       for base in bases if base != "refinar-juridico"), skill

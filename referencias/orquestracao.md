@@ -49,3 +49,12 @@ Sem inventário, a conferência documental continua obrigatória. Explique a aus
 ## Rodadas
 
 O fluxo normal termina na primeira entrega. Nova rodada só existe se o magistrado responder a decisão bloqueante ou pedir ajuste. Correção demonstrável, preenchimento, pesquisa necessária e refinamento já autorizados pelo pedido entram na primeira passagem.
+
+## Resolução autônoma de entraves operacionais
+
+Resolva entraves operacionais e técnicos de forma autônoma em qualquer harness que opere o plugin do gabinete e a extensão do PJe, mantendo o trabalho mecânico com o agente:
+
+- **Diagnosticar antes de repetir:** quando um salvamento, preparo, classificação de movimentos, etiqueta ou transição de tarefa falhar ou estagnar, inspecione o estado real e os registros (`pje.json`, `salvos-no-pje.jsonl`, `extensao-pje.log`, `registro.json`, `repasse/`) até identificar a causa concreta. Em vez de repetir em loop a chamada parada, aja sobre a causa (por exemplo, use `preparar_marcados` somente para preparar itens novos e atue na fila ou na ponte quando o salvamento estagnar).
+- **Mudar de estratégia e destravar o que é mecânico:** limpe ou reinicie fila presa, alinhe divergência de título × tarefa do PJe, resolva pontos já cobertos por metadados ou modelos aprovados e retente apenas o item afetado depois de remover o bloqueio.
+- **Corrigir na raiz quando houver acesso ao código:** quando o harness tiver acesso ao repositório do Digilex ou da extensão e identificar defeito recorrente no código, siga `../skills/refinar-juridico/SKILL.md` para reproduzir o defeito em teste e corrigir a causa no código autorizado. Em todos os casos, preserve `src/decider.ts` e os modelos de decisão aprovados, editando-os apenas com autorização expressa.
+- **Escalar ao magistrado apenas o que depende dele:** leve por `./metodo-de-grill.md` somente escolhas judiciais abertas (sem definição nas fontes, modelos ou metadados) e bloqueios externos de ação humana direta (login no PJe, CAPTCHA, janela de permissão ou navegador offline).

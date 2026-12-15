@@ -1,5 +1,13 @@
 # Mudanças
 
+## 3.17.0 — 2026-12-15
+
+- As rotinas aproveitam cada correção na conferência da entrega. Para falhas reproduzíveis ou pedidos de melhoria, `refinar-juridico` compara a solução com a versão anterior em casos fictícios. O uso comum dispensa comandos, testes e relatos adicionais.
+
+## 3.16.2 — 2026-12-14
+
+- `skills/orientacoes-judiciais/referencias/regras-dos-modelos.md`, `## Caixa, títulos e numeração`: os nomes de ações, procedimentos e fases processuais no corpo ("cumprimento de sentença", "embargos à execução", "ação penal") passam a ficar em caixa normal, com inicial maiúscula só no início da frase, salvo em ementa, nome de modelo e campo a preencher (Rafael, 14/12/2026). A biblioteca de modelos aplica a regra na geração (`_comum/numeracao-paragrafos.js`).
+
 ## 3.16.1 — 2026-12-14
 
 - `referencias/fontes-de-modelos.md` ganha `## Metadados e escolha na família`: onde ficam os metadados do modelo (frontmatter do Markdown e propriedades personalizadas do Word, com os campos longos fracionados), quais são, e a escolha entre modelos irmãos pela `hipotese` e pelo `quando_nao_usar` de cada um, inclusive nas pastas que servem a mais de uma matéria. `minutar`, `minutar-criminal`, `revisar-minuta` e `preparar-audiencia-rural` remetem a ela.

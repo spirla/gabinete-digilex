@@ -14,7 +14,7 @@ Os papéis e quando delegar estão em `./orquestracao.md`, `## Delegação`. Nes
 
 | Papel | Onde roda | Modelo | Esforço |
 |---|---|---|---|
-| redator | conversa principal | GPT-6 Astra (`gpt-6-astra`) | `medium` |
+| redator | conversa principal | GPT-6.3 Astra (`gpt-6.3-astra`) | `medium` |
 | advisor | agente `gabinete-advisor`, `sandbox_mode = "read-only"` | GPT-6.2 Astra (`gpt-6.2-astra`) | `high` |
 | mecânico | agente `gabinete-mecanico` | GPT-6.1 Terra (`gpt-6.1-terra`) | `medium` |
 | prosa final | agente `revisor-de-prosa`, da skill `humanizer` | GPT-6.1 Sol (`gpt-6.1-sol`) | `medium` |

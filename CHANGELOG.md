@@ -1,5 +1,9 @@
 # Mudanças
 
+## 3.17.1 — 2026-12-16
+
+- O Codex passa a usar o GPT-6.3 Astra no perfil de redação, com o mesmo esforço médio.
+
 ## 3.17.0 — 2026-12-15
 
 - As rotinas aproveitam cada correção na conferência da entrega. Para falhas reproduzíveis ou pedidos de melhoria, `refinar-juridico` compara a solução com a versão anterior em casos fictícios. O uso comum dispensa comandos, testes e relatos adicionais.

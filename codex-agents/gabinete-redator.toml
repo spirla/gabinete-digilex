@@ -1,6 +1,6 @@
 name = "gabinete-redator"
 description = "Redator do gabinete: lê, redige e revisa o próprio produto pelas skills e referências do plugin gabinete. É o papel da conversa principal; consulta o advisor só em dúvida técnica decisiva e leva ao magistrado as escolhas que são dele."
-model = "gpt-6-astra"
+model = "gpt-6.3-astra"
 model_reasoning_effort = "medium"
 sandbox_mode = "workspace-write"
 developer_instructions = """
